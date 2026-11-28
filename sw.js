@@ -1,7 +1,7 @@
 // Adhan Home service worker: lets the desktop/browser version open offline and load fast.
 // App files have hashed names, so they're cached forever; the page itself is
 // fetched fresh when online and served from cache when offline.
-const VERSION = 'adhan-home-v88';
+const VERSION = 'adhan-home-v89';
 const BASE = '/adhan-home-app';
 const SHELL = [BASE + '/', BASE + '/manifest.webmanifest', BASE + '/icons/icon-192.png', BASE + '/icons/icon-512.png'];
 
@@ -18,7 +18,8 @@ self.addEventListener('activate', (event) => {
   event.waitUntil(
     caches
       .keys()
-      .then((keys) => Promise.all(keys.filter((k) => k !== VERSION && k !== ASSETS).map((k) => caches.delete(k))))
+      // Only old app shells. Saved books, voices and audio live in their own caches and must survive updates.
+      .then((keys) => Promise.all(keys.filter((k) => k.startsWith('adhan-home-v') && k !== VERSION).map((k) => caches.delete(k))))
       // Old versions' files pile up; keep the newest few hundred.
       .then(() => caches.open(ASSETS))
       .then((c) => c.keys().then((reqs) => Promise.all(reqs.slice(0, Math.max(0, reqs.length - KEEP_ASSETS)).map((r) => c.delete(r)))))

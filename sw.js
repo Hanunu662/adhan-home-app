@@ -1,7 +1,7 @@
 // Adhan Home service worker: lets the desktop/browser version open offline and load fast.
 // App files have hashed names, so they're cached forever; the page itself is
 // fetched fresh when online and served from cache when offline.
-const VERSION = 'adhan-home-v101';
+const VERSION = 'adhan-home-v102';
 const BASE = '/adhan-home-app';
 const SHELL = [BASE + '/', BASE + '/manifest.webmanifest', BASE + '/icons/icon-192.png', BASE + '/icons/icon-512.png'];
 
@@ -27,11 +27,43 @@ self.addEventListener('activate', (event) => {
   );
 });
 
+// Quran audio the person saved for offline (see src/lib/offlineAudio.ts). Saved files play from
+// here, with byte ranges so seeking works; everything else goes to the network as usual.
+const AUDIO_CACHE = 'adhan-home-quran-audio';
+const AUDIO_HOSTS = ['download.quranicaudio.com', 'mirrors.quranicaudio.com', 'everyayah.com', 'verses.quran.com', 'cdn.islamic.network', 'audio.qurancdn.com'];
+
+async function savedAudio(req) {
+  const cache = await caches.open(AUDIO_CACHE);
+  const hit = await cache.match(req.url);
+  if (!hit) return fetch(req);
+  const range = req.headers.get('range');
+  if (!range) return hit;
+  const buf = await hit.arrayBuffer();
+  const m = /bytes=(\d*)-(\d*)/.exec(range);
+  const size = buf.byteLength;
+  const start = m && m[1] ? Number(m[1]) : 0;
+  const end = Math.min(m && m[2] ? Number(m[2]) : size - 1, size - 1);
+  if (start >= size) return new Response(null, { status: 416, headers: { 'Content-Range': `bytes */${size}` } });
+  return new Response(buf.slice(start, end + 1), {
+    status: 206,
+    headers: {
+      'Content-Type': hit.headers.get('Content-Type') || 'audio/mpeg',
+      'Content-Range': `bytes ${start}-${end}/${size}`,
+      'Content-Length': String(end - start + 1),
+      'Accept-Ranges': 'bytes',
+    },
+  });
+}
+
 self.addEventListener('fetch', (event) => {
   const req = event.request;
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
-  if (url.origin !== self.location.origin) return; // Quran text and audio handle their own caching
+  if (AUDIO_HOSTS.includes(url.host)) {
+    event.respondWith(savedAudio(req).catch(() => fetch(req)));
+    return;
+  }
+  if (url.origin !== self.location.origin) return; // Quran text handles its own caching
 
   // Pages: the newest page if the network answers quickly, otherwise the saved one straight away
   // (so a slow connection never leaves a blank screen), updating the saved copy in the background.

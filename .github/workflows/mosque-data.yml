@@ -1,0 +1,40 @@
+name: Mosque data
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['data-pipeline/**', '.github/workflows/mosque-data.yml']
+  schedule:
+    - cron: '23 7 * * 1'   # Mondays, 07:23 UTC
+permissions:
+  contents: write
+concurrency:
+  group: mosque-data
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install 'duckdb>=1.1'
+      - name: Overture Maps mosques (worldwide)
+        run: python data-pipeline/overture_mosques.py --format json --out-dir out/overture
+      - name: Wikidata mosques (worldwide)
+        run: python data-pipeline/wikidata_mosques.py --out-dir out/wikidata
+        continue-on-error: true
+      - name: Publish to the data branch
+        run: |
+          cp data-pipeline/README.md out/README.md
+          cd out
+          git init -q -b data
+          git config user.name "adhan-home-data"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Mosque data $(date -u +%Y-%m-%d)"
+          git push -q -f "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" data
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

@@ -1,0 +1,29 @@
+name: Quran text check
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['data-pipeline/quran_text_check.py', '.github/workflows/quran-check.yml']
+permissions:
+  contents: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: mkdir -p out && python data-pipeline/quran_text_check.py out/quran_check.json
+      - name: Publish the report
+        run: |
+          cd out
+          git init -q -b quran-check
+          git config user.name "adhan-home-data"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Quran text check $(date -u +%Y-%m-%d)"
+          git push -q -f "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" quran-check
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

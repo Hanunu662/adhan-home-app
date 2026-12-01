@@ -34,8 +34,11 @@ def letters(s):
 
 report = {"compared": 0, "identical_letters": 0, "differences": [], "missing": []}
 for sura in range(1, 115):
-    a = get(f"https://api.quran.com/api/v4/verses/by_chapter/{sura}?fields=text_qpc_hafs&per_page=300")
-    qf = {v["verse_key"]: v.get("text_qpc_hafs", "") for v in a.get("verses", [])}
+    qf, page = {}, 1
+    while page:
+        a = get(f"https://api.quran.com/api/v4/verses/by_chapter/{sura}?fields=text_qpc_hafs&per_page=50&page={page}")
+        qf.update({v["verse_key"]: v.get("text_qpc_hafs", "") for v in a.get("verses", [])})
+        page = (a.get("pagination") or {}).get("next_page")
     b = get(f"https://quranenc.com/api/v1/translation/sura/english_saheeh/{sura}")
     enc = {f"{int(x['sura'])}:{int(x['aya'])}": x.get("arabic_text", "") for x in b.get("result", [])}
     for key in sorted(set(qf) | set(enc), key=lambda k: int(k.split(":")[1])):

@@ -62,6 +62,12 @@
       if ('serviceWorker' in navigator && location.protocol === 'https:' && !/claudeusercontent|claude\.ai/.test(location.host)) {
         window.addEventListener('load', function () {
           navigator.serviceWorker.register('/adhan-home-app/sw.js', { scope: '/adhan-home-app/' }).catch(function () {});
+          // After 20 seconds, save every screen for offline use, unless the connection is slow or Data Saver is on.
+          setTimeout(function () {
+            var c = navigator.connection;
+            if (c && (c.saveData || /2g/.test(c.effectiveType || ''))) return;
+            navigator.serviceWorker.ready.then(function (r) { if (r.active) r.active.postMessage('warm'); });
+          }, 20000);
         });
       }
       // Remember the install prompt until the app asks for it.
@@ -71,6 +77,6 @@
         window.dispatchEvent(new Event('ah-installable'));
       });
     </script>
-  <script src="/adhan-home-app/_expo/static/js/web/__expo-metro-runtime-ed4c1cfa6193d76fc294130e42bd1916.js" defer></script><script src="/adhan-home-app/_expo/static/js/web/__common-781d912662dea245633be9f931e4acd9.js" defer></script><script src="/adhan-home-app/_expo/static/js/web/entry-fef9d0128aea8b81aa85f5d902f185e9.js" defer></script>
+  <script src="/adhan-home-app/_expo/static/js/web/__expo-metro-runtime-ed4c1cfa6193d76fc294130e42bd1916.js" defer></script><script src="/adhan-home-app/_expo/static/js/web/__common-40d27ef5f20d3aaa92cdc0d481501174.js" defer></script><script src="/adhan-home-app/_expo/static/js/web/entry-c3af610b83fcb7354c1aa9e0fffa0901.js" defer></script>
 </body>
 </html>

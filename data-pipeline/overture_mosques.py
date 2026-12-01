@@ -99,6 +99,15 @@ def main() -> int:
     else:
         sys.exit("this release has neither taxonomy nor categories")
 
+    if a.format == "json":
+        os.makedirs(a.out_dir, exist_ok=True)
+        try:
+            desc = con.execute(f"describe select * from read_parquet('{src}', hive_partitioning=1) limit 0").fetchall()
+            with open(os.path.join(a.out_dir, "schema.txt"), "w", encoding="utf-8") as fh:
+                fh.write("\n".join(f"{r[0]}: {r[1]}" for r in desc))
+        except Exception as e:  # noqa: BLE001 - diagnostics only
+            print(f"schema check failed: {e}", file=sys.stderr)
+
     if a.list_categories:
         rows = con.execute(
             f"select {cat} c, count(*) n from read_parquet('{src}', hive_partitioning=1) "
@@ -109,7 +118,11 @@ def main() -> int:
         return 0
 
     if a.category == "mosque":
-        where = [f"regexp_matches(coalesce({cat}, ''), '^(mosque|masjid|musalla|islamic_place_of_worship)$')", "coalesce(confidence, 0) >= ?"]
+        # Match the category wherever this release keeps it (primary, alternates, hierarchy, basic
+        # category), never the place's name: "Mosque Street Bakery" isn't a mosque.
+        fields = [f"coalesce(cast({c} as varchar), '')" for c in ("taxonomy", "categories", "basic_category") if c in cols]
+        blob = " || ' ' || ".join(fields) if fields else "''"
+        where = [f"regexp_matches(lower({blob}), '(^|[^a-z])(mosque|masjid|musalla|islamic_place_of_worship|islamic_center)([^a-z]|$)')", "coalesce(confidence, 0) >= ?"]
         params: list = [a.min_confidence]
     else:
         where = [f"{cat} = ?", "coalesce(confidence, 0) >= ?"]
@@ -142,7 +155,7 @@ def main() -> int:
              confidence,
              (select max(x.update_time) from unnest(sources) as t(x)) as updated,
              (select list(distinct x.dataset) from unnest(sources) as t(x)) as datasets,
-             {cat} as category,
+             cast({cat} as varchar) as category,
              {"socials" if "socials" in cols else "null"} as socials,
              {"emails" if "emails" in cols else "null"} as emails
       from read_parquet('{src}', hive_partitioning=1)
@@ -152,6 +165,17 @@ def main() -> int:
     rows = con.execute(sql, params).fetchall()
 
     os.makedirs(a.out_dir, exist_ok=True)
+    if a.format == "json" and not rows and a.category == "mosque":
+        # Nothing matched: record what the category fields hold for mosque-like places, to fix the filter.
+        try:
+            diag = con.execute(
+                f"select {cat}::varchar c, count(*) n, avg(confidence) conf from read_parquet('{src}', hive_partitioning=1) "
+                f"where {where[0]} group by 1 order by 2 desc limit 40"
+            ).fetchall()
+            with open(os.path.join(a.out_dir, "diagnostics.txt"), "w", encoding="utf-8") as fh:
+                fh.write("\n".join(f"{n}\t{conf}\t{c}" for c, n, conf in diag) or "no category mentions mosque")
+        except Exception as e:  # noqa: BLE001
+            print(f"diagnostics failed: {e}", file=sys.stderr)
     if a.format == "json":
         return write_json(a, rows, release, src, cat)
     head = f"insert into mosque_import ({COLS}) values\n"

@@ -24,23 +24,37 @@ import urllib.parse
 import urllib.request
 from collections import Counter
 
-ENDPOINT = "https://query.wikidata.org/sparql"
+ENDPOINTS = ["https://query.wikidata.org/sparql", "https://qlever.cs.uni-freiburg.de/api/wikidata"]
 UA = "AdhanHomeData/1.0 (https://hanunu662.github.io/adhan-home-app/; open-data mosque directory)"
 MOSQUE = "Q32815"
 
 
-def sparql(query: str, tries: int = 4) -> list[dict]:
-    url = ENDPOINT + "?" + urllib.parse.urlencode({"query": query, "format": "json"})
-    for i in range(tries):
-        try:
-            req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/sparql-results+json"})
-            with urllib.request.urlopen(req, timeout=90) as r:
-                return json.load(r)["results"]["bindings"]
-        except Exception as e:  # noqa: BLE001 - retry on timeouts and 429s, then give up on this query
-            wait = 10 * (i + 1)
-            print(f"  query failed ({e}); retrying in {wait}s", file=sys.stderr)
-            time.sleep(wait)
-    raise RuntimeError("query kept failing")
+PREFIXES = """PREFIX wd: <http://www.wikidata.org/entity/>
+PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+PREFIX p: <http://www.wikidata.org/prop/>
+PREFIX ps: <http://www.wikidata.org/prop/statement/>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+"""
+
+
+def sparql(query: str, tries: int = 3) -> list[dict]:
+    """The Wikidata query service first; QLever's copy of the same CC0 data if it refuses or times out."""
+    last = None
+    for endpoint in ENDPOINTS:
+        url = endpoint + "?" + urllib.parse.urlencode({"query": PREFIXES + query, "format": "json"})
+        for i in range(tries):
+            try:
+                req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/sparql-results+json"})
+                with urllib.request.urlopen(req, timeout=120) as r:
+                    return json.load(r)["results"]["bindings"]
+            except Exception as e:  # noqa: BLE001 - retry on timeouts and 429s, then try the next endpoint
+                last = e
+                wait = 10 * (i + 1)
+                print(f"  {endpoint} failed ({e}); retrying in {wait}s", file=sys.stderr)
+                time.sleep(wait)
+    raise RuntimeError(f"query kept failing: {last}")
 
 
 def val(b: dict, k: str) -> str | None:

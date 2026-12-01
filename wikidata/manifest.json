@@ -1,0 +1,481 @@
+{
+ "provider": "wikidata",
+ "source": "Wikidata",
+ "licence": "CC0 1.0",
+ "generated_at": "2026-12-01T14:57:38+00:00",
+ "kept": 230668,
+ "countries": {
+  "SA": 72676,
+  "EG": 65577,
+  "YE": 36660,
+  "MA": 26870,
+  "DZ": 19177,
+  "TR": 3795,
+  "ID": 876,
+  "NG": 446,
+  "IN": 417,
+  "IR": 401,
+  "MY": 246,
+  "BA": 230,
+  "RU": 200,
+  "AZ": 199,
+  "MK": 181,
+  "CN": 150,
+  "UZ": 147,
+  "BD": 143,
+  "TN": 122,
+  "AE": 113,
+  "GB": 105,
+  "GR": 98,
+  "IQ": 95,
+  "US": 95,
+  "PS": 92,
+  "FR": 91,
+  "DE": 82,
+  "SY": 73,
+  "ET": 73,
+  "PK": 63,
+  "SG": 60,
+  "UA": 59,
+  "IL": 58,
+  "LY": 55,
+  "ES": 52,
+  "AL": 40,
+  "KZ": 36,
+  "XK": 33,
+  "TH": 33,
+  "JP": 31,
+  "BG": 29,
+  "LB": 28,
+  "AU": 25,
+  "CY": 19,
+  "SN": 19,
+  "JO": 19,
+  "GH": 19,
+  "CA": 17,
+  "NE": 17,
+  "SE": 16,
+  "AF": 16,
+  "BN": 16,
+  "ZA": 16,
+  "MV": 16,
+  "ML": 13,
+  "MN": 13,
+  "RO": 12,
+  "TW": 12,
+  "GE": 11,
+  "CI": 11,
+  "PH": 11,
+  "RS": 10,
+  "DK": 10,
+  "AM": 10,
+  "BE": 10,
+  "ME": 10,
+  "OM": 10,
+  "SD": 9,
+  "MR": 9,
+  "BY": 8,
+  "SO": 8,
+  "TZ": 8,
+  "KW": 8,
+  "HU": 8,
+  "BF": 8,
+  "TM": 7,
+  "NO": 7,
+  "KE": 7,
+  "ER": 7,
+  "NZ": 7,
+  "TD": 6,
+  "BJ": 6,
+  "KH": 6,
+  "LK": 6,
+  "BH": 6,
+  "PL": 6,
+  "KR": 6,
+  "VN": 6,
+  "IE": 6,
+  "GM": 5,
+  "CH": 5,
+  "LT": 5,
+  "TT": 5,
+  "KG": 4,
+  "PT": 4,
+  "UG": 4,
+  "BW": 4,
+  "HR": 4,
+  "QA": 4,
+  "IT": 3,
+  "CM": 3,
+  "BR": 3,
+  "AT": 3,
+  "SL": 3,
+  "AR": 3,
+  "DJ": 3,
+  "KM": 3,
+  "GN": 3,
+  "FI": 3,
+  "BB": 3,
+  "TJ": 3,
+  "SI": 3,
+  "LA": 2,
+  "SC": 2,
+  "FJ": 2,
+  "NA": 2,
+  "HT": 2,
+  "CL": 2,
+  "PG": 2,
+  "VE": 2,
+  "NP": 2,
+  "MM": 2,
+  "CO": 2,
+  "MZ": 2,
+  "TL": 2,
+  "SR": 2,
+  "PE": 2,
+  "LU": 1,
+  "GA": 1,
+  "PA": 1,
+  "TV": 1,
+  "CR": 1,
+  "TO": 1,
+  "SV": 1,
+  "CW": 1,
+  "MH": 1,
+  "BZ": 1,
+  "CU": 1,
+  "DO": 1,
+  "HK": 1,
+  "MT": 1,
+  "DM": 1,
+  "CZ": 1,
+  "AW": 1,
+  "EE": 1,
+  "IS": 1,
+  "BS": 1,
+  "MF": 1,
+  "SZ": 1,
+  "BT": 1,
+  "GT": 1,
+  "JM": 1,
+  "RW": 1,
+  "BO": 1,
+  "MX": 1,
+  "EC": 1,
+  "MU": 1,
+  "GW": 1,
+  "GY": 1,
+  "PY": 1,
+  "GQ": 1,
+  "KP": 1
+ },
+ "files": [
+  {
+   "file": "wikidata_0001.json",
+   "rows": 3000
+  },
+  {
+   "file": "wikidata_0002.json",
+   "rows": 3000
+  },
+  {
+   "file": "wikidata_0003.json",
+   "rows": 3000
+  },
+  {
+   "file": "wikidata_0004.json",
+   "rows": 3000
+  },
+  {
+   "file": "wikidata_0005.json",
+   "rows": 3000
+  },
+  {
+   "file": "wikidata_0006.json",
+   "rows": 3000
+  },
+  {
+   "file": "wikidata_0007.json",
+   "rows": 3000
+  },
+  {
+   "file": "wikidata_0008.json",
+   "rows": 3000
+  },
+  {
+   "file": "wikidata_0009.json",
+   "rows": 3000
+  },
+  {
+   "file": "wikidata_0010.json",
+   "rows": 3000
+  },
+  {
+   "file": "wikidata_0011.json",
+   "rows": 3000
+  },
+  {
+   "file": "wikidata_0012.json",
+   "rows": 3000
+  },
+  {
+   "file": "wikidata_0013.json",
+   "rows": 3000
+  },
+  {
+   "file": "wikidata_0014.json",
+   "rows": 3000
+  },
+  {
+   "file": "wikidata_0015.json",
+   "rows": 3000
+  },
+  {
+   "file": "wikidata_0016.json",
+   "rows": 3000
+  },
+  {
+   "file": "wikidata_0017.json",
+   "rows": 3000
+  },
+  {
+   "file": "wikidata_0018.json",
+   "rows": 3000
+  },
+  {
+   "file": "wikidata_0019.json",
+   "rows": 3000
+  },
+  {
+   "file": "wikidata_0020.json",
+   "rows": 3000
+  },
+  {
+   "file": "wikidata_0021.json",
+   "rows": 3000
+  },
+  {
+   "file": "wikidata_0022.json",
+   "rows": 3000
+  },
+  {
+   "file": "wikidata_0023.json",
+   "rows": 3000
+  },
+  {
+   "file": "wikidata_0024.json",
+   "rows": 3000
+  },
+  {
+   "file": "wikidata_0025.json",
+   "rows": 3000
+  },
+  {
+   "file": "wikidata_0026.json",
+   "rows": 3000
+  },
+  {
+   "file": "wikidata_0027.json",
+   "rows": 3000
+  },
+  {
+   "file": "wikidata_0028.json",
+   "rows": 3000
+  },
+  {
+   "file": "wikidata_0029.json",
+   "rows": 3000
+  },
+  {
+   "file": "wikidata_0030.json",
+   "rows": 3000
+  },
+  {
+   "file": "wikidata_0031.json",
+   "rows": 3000
+  },
+  {
+   "file": "wikidata_0032.json",
+   "rows": 3000
+  },
+  {
+   "file": "wikidata_0033.json",
+   "rows": 3000
+  },
+  {
+   "file": "wikidata_0034.json",
+   "rows": 3000
+  },
+  {
+   "file": "wikidata_0035.json",
+   "rows": 3000
+  },
+  {
+   "file": "wikidata_0036.json",
+   "rows": 3000
+  },
+  {
+   "file": "wikidata_0037.json",
+   "rows": 3000
+  },
+  {
+   "file": "wikidata_0038.json",
+   "rows": 3000
+  },
+  {
+   "file": "wikidata_0039.json",
+   "rows": 3000
+  },
+  {
+   "file": "wikidata_0040.json",
+   "rows": 3000
+  },
+  {
+   "file": "wikidata_0041.json",
+   "rows": 3000
+  },
+  {
+   "file": "wikidata_0042.json",
+   "rows": 3000
+  },
+  {
+   "file": "wikidata_0043.json",
+   "rows": 3000
+  },
+  {
+   "file": "wikidata_0044.json",
+   "rows": 3000
+  },
+  {
+   "file": "wikidata_0045.json",
+   "rows": 3000
+  },
+  {
+   "file": "wikidata_0046.json",
+   "rows": 3000
+  },
+  {
+   "file": "wikidata_0047.json",
+   "rows": 3000
+  },
+  {
+   "file": "wikidata_0048.json",
+   "rows": 3000
+  },
+  {
+   "file": "wikidata_0049.json",
+   "rows": 3000
+  },
+  {
+   "file": "wikidata_0050.json",
+   "rows": 3000
+  },
+  {
+   "file": "wikidata_0051.json",
+   "rows": 3000
+  },
+  {
+   "file": "wikidata_0052.json",
+   "rows": 3000
+  },
+  {
+   "file": "wikidata_0053.json",
+   "rows": 3000
+  },
+  {
+   "file": "wikidata_0054.json",
+   "rows": 3000
+  },
+  {
+   "file": "wikidata_0055.json",
+   "rows": 3000
+  },
+  {
+   "file": "wikidata_0056.json",
+   "rows": 3000
+  },
+  {
+   "file": "wikidata_0057.json",
+   "rows": 3000
+  },
+  {
+   "file": "wikidata_0058.json",
+   "rows": 3000
+  },
+  {
+   "file": "wikidata_0059.json",
+   "rows": 3000
+  },
+  {
+   "file": "wikidata_0060.json",
+   "rows": 3000
+  },
+  {
+   "file": "wikidata_0061.json",
+   "rows": 3000
+  },
+  {
+   "file": "wikidata_0062.json",
+   "rows": 3000
+  },
+  {
+   "file": "wikidata_0063.json",
+   "rows": 3000
+  },
+  {
+   "file": "wikidata_0064.json",
+   "rows": 3000
+  },
+  {
+   "file": "wikidata_0065.json",
+   "rows": 3000
+  },
+  {
+   "file": "wikidata_0066.json",
+   "rows": 3000
+  },
+  {
+   "file": "wikidata_0067.json",
+   "rows": 3000
+  },
+  {
+   "file": "wikidata_0068.json",
+   "rows": 3000
+  },
+  {
+   "file": "wikidata_0069.json",
+   "rows": 3000
+  },
+  {
+   "file": "wikidata_0070.json",
+   "rows": 3000
+  },
+  {
+   "file": "wikidata_0071.json",
+   "rows": 3000
+  },
+  {
+   "file": "wikidata_0072.json",
+   "rows": 3000
+  },
+  {
+   "file": "wikidata_0073.json",
+   "rows": 3000
+  },
+  {
+   "file": "wikidata_0074.json",
+   "rows": 3000
+  },
+  {
+   "file": "wikidata_0075.json",
+   "rows": 3000
+  },
+  {
+   "file": "wikidata_0076.json",
+   "rows": 3000
+  },
+  {
+   "file": "wikidata_0077.json",
+   "rows": 2668
+  }
+ ]
+}

@@ -42,7 +42,25 @@
         function stale(m) {
           return /AsyncRequireError|Loading module .* failed|dynamically imported module|ChunkLoadError/i.test(String(m || ''));
         }
+        // Offline, and this screen's code was never saved: say so instead of reloading into a blank page,
+        // and open it by itself once the connection is back.
+        function offlineNote() {
+          if (document.getElementById('ah-offline')) return;
+          var m = document.querySelector('link[rel=manifest]');
+          var home = m ? m.href.replace(/manifest\.webmanifest.*$/, '') : '/';
+          var d = document.createElement('div');
+          d.id = 'ah-offline';
+          d.setAttribute('role', 'alert');
+          d.style.cssText = 'position:fixed;inset:0;z-index:99999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:24px;background:#F7F2EF;color:#221520;font:17px/1.5 system-ui,-apple-system,sans-serif;text-align:center';
+          d.innerHTML = '<p style="margin:0;max-width:340px">You’re offline, and this screen hasn’t been saved on this device yet. It opens by itself when you’re back online.</p>' +
+            '<button type="button" style="min-height:48px;padding:0 28px;border:0;border-radius:24px;background:#6A2C5A;color:#fff;font:600 16px system-ui,sans-serif">Try again</button>' +
+            '<a style="min-height:44px;display:flex;align-items:center;color:#6A2C5A;font-weight:600" href="' + home + '">Go to Home</a>';
+          d.querySelector('button').onclick = function () { location.reload(); };
+          window.addEventListener('online', function () { location.reload(); });
+          document.body.appendChild(d);
+        }
         function again() {
+          if (navigator.onLine === false) return offlineNote();
           try {
             var t = Number(sessionStorage.getItem('ah-reloaded')) || 0;
             if (Date.now() - t < 30000) return;
@@ -77,6 +95,6 @@
         window.dispatchEvent(new Event('ah-installable'));
       });
     </script>
-  <script src="/adhan-home-app/_expo/static/js/web/__expo-metro-runtime-ed4c1cfa6193d76fc294130e42bd1916.js" defer></script><script src="/adhan-home-app/_expo/static/js/web/__common-368a42e8fa1d6da998d5aae160d1024f.js" defer></script><script src="/adhan-home-app/_expo/static/js/web/entry-4d93ea034023efacb533d872ce3890bf.js" defer></script>
+  <script src="/adhan-home-app/_expo/static/js/web/__expo-metro-runtime-ed4c1cfa6193d76fc294130e42bd1916.js" defer></script><script src="/adhan-home-app/_expo/static/js/web/__common-7036a5c42ff4323df869caceafc90702.js" defer></script><script src="/adhan-home-app/_expo/static/js/web/entry-192d93d8f32e6d1980459c1c7fb7cc5e.js" defer></script>
 </body>
 </html>

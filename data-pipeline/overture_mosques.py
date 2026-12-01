@@ -167,15 +167,24 @@ def main() -> int:
     os.makedirs(a.out_dir, exist_ok=True)
     if a.format == "json" and not rows and a.category == "mosque":
         # Nothing matched: record what the category fields hold for mosque-like places, to fix the filter.
-        try:
-            diag = con.execute(
-                f"select {cat}::varchar c, count(*) n, avg(confidence) conf from read_parquet('{src}', hive_partitioning=1) "
-                f"where {where[0]} group by 1 order by 2 desc limit 40"
-            ).fetchall()
-            with open(os.path.join(a.out_dir, "diagnostics.txt"), "w", encoding="utf-8") as fh:
-                fh.write("\n".join(f"{n}\t{conf}\t{c}" for c, n, conf in diag) or "no category mentions mosque")
-        except Exception as e:  # noqa: BLE001
-            print(f"diagnostics failed: {e}", file=sys.stderr)
+        # Two looks, for fixing the filter only (never to import by name): the religious categories this
+        # release uses, and how places whose name says masjid or mosque are categorised.
+        out = []
+        bc = "basic_category" if "basic_category" in cols else "null"
+        for title, q in (
+            ("religious categories", f"select {cat}::varchar c, {bc}::varchar b, count(*) n from read_parquet('{src}', hive_partitioning=1) "
+             f"where regexp_matches(lower(coalesce(cast({cat} as varchar), '') || ' ' || coalesce(cast({bc} as varchar), '')), '(worship|relig|islam|muslim|church|temple|mosq|masj)') group by 1, 2 order by 3 desc limit 60"),
+            ("categories of places named masjid or mosque", f"select {cat}::varchar c, {bc}::varchar b, count(*) n from read_parquet('{src}', hive_partitioning=1) "
+             f"where regexp_matches(lower(names.primary), '(masjid|mosque|mosquée|moschee|cami|مسجد)') group by 1, 2 order by 3 desc limit 40"),
+        ):
+            try:
+                rows_ = con.execute(q).fetchall()
+                out.append(f"## {title}")
+                out += [f"{n}\t{b}\t{c}" for c, b, n in rows_]
+            except Exception as e:  # noqa: BLE001
+                out.append(f"## {title}: failed: {e}")
+        with open(os.path.join(a.out_dir, "diagnostics.txt"), "w", encoding="utf-8") as fh:
+            fh.write("\n".join(out))
     if a.format == "json":
         return write_json(a, rows, release, src, cat)
     head = f"insert into mosque_import ({COLS}) values\n"

@@ -26,7 +26,9 @@ jobs:
       - name: Wikidata mosques (worldwide)
         run: python data-pipeline/wikidata_mosques.py --out-dir out/wikidata 2>&1 | tail -40
         continue-on-error: true
+        timeout-minutes: 45
       - name: Publish to the data branch
+        if: always()
         run: |
           cp data-pipeline/README.md out/README.md
           cd out

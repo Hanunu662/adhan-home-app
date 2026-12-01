@@ -1,0 +1,12 @@
+name: Events sync
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '41 */6 * * *'   # every 6 hours; the function itself skips feeds read in the last 6 hours
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Ask the events function to read due feeds and archive old events
+        run: curl -fsS -m 150 -X POST "https://abtiudomhnrahbpgsrom.supabase.co/functions/v1/events-sync" | head -c 2000

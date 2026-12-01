@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['data-pipeline/**', '.github/workflows/mosque-data.yml']
+    paths: ['data-pipeline/overture_mosques.py', 'data-pipeline/wikidata_mosques.py', '.github/workflows/mosque-data.yml']
   schedule:
     - cron: '23 7 * * 1'   # Mondays, 07:23 UTC
 permissions:

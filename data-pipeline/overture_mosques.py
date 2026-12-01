@@ -119,10 +119,11 @@ def main() -> int:
 
     if a.category == "mosque":
         # Match the category wherever this release keeps it (primary, alternates, hierarchy, basic
-        # category), never the place's name: "Mosque Street Bakery" isn't a mosque.
+        # category), never the place's name: "Mosque Street Bakery" isn't a mosque. Since the September
+        # 2026 taxonomy, mosques are "muslim_place_of_worship" (128,353 places in the 2026-11 diagnostics).
         fields = [f"coalesce(cast({c} as varchar), '')" for c in ("taxonomy", "categories", "basic_category") if c in cols]
         blob = " || ' ' || ".join(fields) if fields else "''"
-        where = [f"regexp_matches(lower({blob}), '(^|[^a-z])(mosque|masjid|musalla|islamic_place_of_worship|islamic_center)([^a-z]|$)')", "coalesce(confidence, 0) >= ?"]
+        where = [f"regexp_matches(lower({blob}), '(^|[^a-z])(mosque|masjid|musalla|muslim_place_of_worship|islamic_place_of_worship|islamic_center)([^a-z]|$)')", "coalesce(confidence, 0) >= ?"]
         params: list = [a.min_confidence]
     else:
         where = [f"{cat} = ?", "coalesce(confidence, 0) >= ?"]

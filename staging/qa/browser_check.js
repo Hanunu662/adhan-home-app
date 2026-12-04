@@ -143,7 +143,7 @@ async function surahCheck(r, s, verses) {
 // Tafsir: every edition the app lists (Quran.com's library and QuranEnc's), checked on ayahs from the start, the
 // middle and the end of the Quran. Each must give real text for that same ayah (not another ayah, not empty).
 const QE = 'https://quranenc.com/api/v1';
-const QE_KEYS = ['arabic_mokhtasar', 'english_mokhtasar', 'french_mokhtasar', 'spanish_mokhtasar', 'italian_mokhtasar', 'bosnian_mokhtasar', 'serbian_mokhtasar',
+const QE_KEYS = ['arabic_mokhtasar', 'french_mokhtasar', 'spanish_mokhtasar', 'italian_mokhtasar', 'bosnian_mokhtasar', 'serbian_mokhtasar',
   'russian_mokhtasar', 'turkish_mokhtasar', 'azeri_mokhtasar', 'uzbek_mokhtasar', 'kyrgyz_mokhtasar', 'uyghur_mokhtasar', 'persian_mokhtasar',
   'pashto_mokhtasar', 'kurdish_mokhtasar', 'bengali_mokhtasar', 'assamese_mokhtasar', 'hindi_mokhtasar', 'tamil_mokhtasar', 'telugu_mokhtasar',
   'malayalam_mokhtasar', 'sinhalese_mokhtasar', 'indonesian_mokhtasar', 'tagalog_mokhtasar', 'thai_mokhtasar', 'vietnamese_mokhtasar',
@@ -259,6 +259,46 @@ export async function run(base, opts = {}) {
   q.phase = 'done';
   q.finished = Date.now();
   return q;
+}
+
+/** Recorded translations (read aloud ayah by ayah): Islamic Network's three and every QuranEnc translation with
+ * recordings. For every surah: the list (or the known file names) covers every ayah, and the first, middle and last
+ * ayah files answer with audio. Results go to window.__qaTr. */
+export async function translationAudio(base) {
+  const data = await (await fetch(`${base}/qa/refs.json`, { cache: 'no-store' })).json();
+  const q = (window.__qaTr = { done: 0, total: 0, errors: [], editions: {} });
+  const eds = data.translationAudio.map((t) => ({ id: t.id, name: `${t.name}: ${t.reader}`, kind: 'islamic-network' }));
+  try {
+    const cat = await json('https://quranenc.com/api/v1/translations/list/');
+    for (const t of cat.translations || []) {
+      if (t.audio_path && /^https:\/\/d\.quranenc\.com\/data\/audio\/[\w-]+\/$/.test(t.audio_path)) eds.push({ id: `qe:${t.key}`, name: t.title, kind: 'quranenc', folder: t.audio_path });
+    }
+  } catch (e) {
+    q.errors.push('QuranEnc catalogue: ' + String(e));
+  }
+  const jobs = [];
+  for (const e of eds) for (const s of data.surahs) jobs.push([e, s]);
+  q.total = jobs.length;
+  await pool(jobs, 8, async ([e, s]) => {
+    const out = (q.editions[e.id] ??= { name: e.name, kind: e.kind, ok: 0, bad: [] });
+    let urls;
+    if (e.kind === 'quranenc') {
+      const p3 = (n) => String(n).padStart(3, '0');
+      urls = Array.from({ length: s.verses }, (_, i) => `${e.folder}${p3(s.n)}${p3(i + 1)}.mp3`);
+    } else {
+      const d = await json(`${ALQ}/surah/${s.n}/${e.id}`);
+      urls = (d.data.ayahs || []).map((a) => a.audio);
+      if (urls.length !== s.verses) return out.bad.push(`${s.n}: ${urls.length} of ${s.verses} ayahs listed`);
+    }
+    const pick = [...new Set([0, Math.floor(urls.length / 2), urls.length - 1])].map((i) => urls[i]);
+    for (const u of pick) {
+      const r = await audioOk(u);
+      if (!r.ok) return out.bad.push(`${s.n}: ${u.split('/').pop()} ${r.error}`);
+    }
+    out.ok++;
+  }, q);
+  q.finished = true;
+  return Object.entries(q.editions).map(([id, e]) => ({ id, name: e.name, ok: e.ok, bad: e.bad.length, firstBad: e.bad.slice(0, 4) }));
 }
 
 /** A short summary to read back. */

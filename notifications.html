@@ -18,7 +18,13 @@
       html,
       body {
         height: 100%;
-        background: #06101f;
+        background: #f7f2ef;
+      }
+      @media (prefers-color-scheme: dark) {
+        html,
+        body {
+          background: #06101f;
+        }
       }
       body {
         overflow: hidden;
@@ -30,11 +36,13 @@
       }
     </style>
   <link rel="icon" href="/adhan-home-app/favicon.ico"/><link rel="preload" href="/adhan-home-app/_expo/static/css/leaflet-df687fead8c4838a4e6b8bcb2f176a0e.css" as="style">
-<link rel="stylesheet" href="/adhan-home-app/_expo/static/css/leaflet-df687fead8c4838a4e6b8bcb2f176a0e.css"></head>
+<link rel="stylesheet" href="/adhan-home-app/_expo/static/css/leaflet-df687fead8c4838a4e6b8bcb2f176a0e.css"><link rel="preload" as="script" href="/adhan-home-app/_expo/static/js/web/_layout-4fe13ce75aa559f182633e9303fef1b6.js"><link rel="preload" as="script" href="/adhan-home-app/_expo/static/js/web/notifications-ba5d776ac40a253beb830104f7a58b8c.js"></head>
 
   <body>
     <noscript>You need to turn on JavaScript to run Adhan Home.</noscript>
-    <div id="root"></div>
+    <!-- Shown the moment the page arrives, while the app's code loads (the app replaces it when it starts). -->
+    <div id="root"><div id="ah-boot" role="status" aria-label="Adhan Home is opening" style="flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;font:600 20px/1.3 Georgia,'Times New Roman',serif;color:#6a2c5a"><svg width="56" height="56" viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="27" fill="#6a2c5a"/><path d="M33 15a13 13 0 1 0 8 23 11 11 0 1 1-8-23z" fill="#f7f2ef"/></svg><span>Adhan Home</span><span style="width:120px;height:3px;border-radius:2px;background:linear-gradient(90deg,#6a2c5a 0 30%,#e8d9e2 30%);background-size:200% 100%;animation:ahb 1.2s linear infinite"></span></div></div>
+    <style>@keyframes ahb{from{background-position:100% 0}to{background-position:-100% 0}}@media (prefers-reduced-motion:reduce){#ah-boot span{animation:none}}@media (prefers-color-scheme:dark){#ah-boot{color:#eadce4}}</style>
     <script>
       // After an update, a page that was already open can ask for a file from the old version.
       // If a screen fails to load that way, load the page again once to pick up the new version.
@@ -95,6 +103,6 @@
         window.dispatchEvent(new Event('ah-installable'));
       });
     </script>
-  <script src="/adhan-home-app/_expo/static/js/web/__expo-metro-runtime-ed4c1cfa6193d76fc294130e42bd1916.js" defer></script><script src="/adhan-home-app/_expo/static/js/web/__common-8b187382f0a9aa156221b46523a4a0e0.js" defer></script><script src="/adhan-home-app/_expo/static/js/web/entry-905f04ce404811c1251527b5fd9c15bc.js" defer></script>
+  <script src="/adhan-home-app/_expo/static/js/web/__expo-metro-runtime-ed4c1cfa6193d76fc294130e42bd1916.js" defer></script><script src="/adhan-home-app/_expo/static/js/web/__common-aadc9bd56af6c90ec1490cdcf27181a7.js" defer></script><script src="/adhan-home-app/_expo/static/js/web/entry-0df972a0f243ca767a18ab11a5c8253a.js" defer></script>
 </body>
 </html>

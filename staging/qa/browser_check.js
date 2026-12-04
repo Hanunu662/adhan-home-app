@@ -215,27 +215,46 @@ export async function run(base, opts = {}) {
   for (const r of reciters) for (const s of data.surahs) jobs.push([r, s]);
   q.total = jobs.length;
   await pool(jobs, opts.parallel || 10, async ([r, s]) => {
-    const out = (q.reciters[r.id] ??= { name: r.name, kind: r.src.kind, ok: 0, bad: [], hidden: 0, sizes: [] });
+    const out = (q.reciters[r.id] ??= { name: r.name, kind: r.src.kind, ok: 0, bad: [], hidden: 0, notOffered: [], hiddenFilesAnswer: [], sizes: [] });
     let res;
     try {
       res = await surahCheck(r, s.n, s.verses);
     } catch (e) {
       res = { ok: false, error: String(e).slice(0, 100) };
     }
+    // Surahs the app doesn't offer for this reciter (reciters.ts "missing"): still checked, to confirm they should be hidden.
+    if ((r.missing || []).includes(s.n)) {
+      if (res.ok && !(res.size && res.lastEnd)) out.hiddenFilesAnswer.push(s.n);  // files answer: hidden for another reason, or could come back
+      else if (res.ok) out.sizes.push([s.n, res.size, res.lastEnd, res.url, true]);
+      else out.notOffered.push(s.n);
+      return;
+    }
     if (res.ok) {
       out.ok++;
-      if (res.size && res.lastEnd) out.sizes.push([s.n, res.size, res.lastEnd]);
+      if (res.size && res.lastEnd) out.sizes.push([s.n, res.size, res.lastEnd, res.url, false]);
     } else if (res.hidden) out.hidden++;
     else out.bad.push(`${s.n}: ${res.error}`);
   }, q);
-  // Whole-surah files cut short: bytes per second of each file against that reciter's usual rate.
+  // Whole-surah files that may be cut short: bytes per second well below that reciter's usual rate. Each one is then
+  // opened like a player opens it, and is cut short only if the file is shorter than the last ayah's timing.
+  q.phase = 'short files';
+  const suspects = [];
   for (const r of Object.values(q.reciters)) {
-    if (r.sizes.length < 5) continue;
+    if (!r.sizes.length) continue;
     const rates = r.sizes.map(([, b, t]) => b / t).sort((a, b) => a - b);
     const median = rates[Math.floor(rates.length / 2)];
-    r.short = r.sizes.filter(([, b, t]) => b / t < 0.8 * median).map(([n]) => n);
-    delete r.sizes;
+    for (const x of r.sizes) if (x[4] || x[1] / x[2] < 0.8 * median) suspects.push([r, ...x]);
+    r.short = [];
+    r.lowBitrate = 0;
   }
+  q.total += suspects.length;
+  await pool(suspects, 6, async ([r, n, , lastEnd, url, missing]) => {
+    const m = await meta(url, 40000);
+    if (m.ok && m.duration + 1 < lastEnd) (missing ? r.notOffered : r.short).push(`${n} (${Math.round(m.duration)} s of ${Math.round(lastEnd)} s)`);
+    else if (missing) r.hiddenFilesAnswer.push(n);
+    else r.lowBitrate++;
+  }, q);
+  for (const r of Object.values(q.reciters)) delete r.sizes;
   q.phase = 'streams';
   const streams = data.refs.filter((x) => /^https?:/.test(x.url) && !x.url.includes('hanunu662.github.io'));
   q.total += streams.length;
@@ -305,10 +324,14 @@ export async function translationAudio(base) {
 export function summary() {
   const q = window.__qa;
   if (!q) return null;
-  const rec = Object.entries(q.reciters).map(([id, r]) => ({ id, name: r.name, kind: r.kind, ok: r.ok, hidden: r.hidden, bad: r.bad.length, firstBad: r.bad.slice(0, 3), short: r.short || [] }));
+  const rec = Object.entries(q.reciters).map(([id, r]) => ({ id, name: r.name, kind: r.kind, ok: r.ok, hidden: r.hidden, bad: r.bad.length, firstBad: r.bad.slice(0, 3), short: r.short || [],
+    notOffered: r.notOffered.length, hiddenFilesAnswer: r.hiddenFilesAnswer, lowBitrateButComplete: r.lowBitrate || 0 }));
   return {
     phase: q.phase, done: q.done, total: q.total, minutes: Math.round(((q.finished || Date.now()) - q.started) / 6000) / 10,
-    recitersChecked: rec.length, surahChecks: rec.reduce((n, r) => n + r.ok + r.bad + r.hidden, 0), surahOk: rec.reduce((n, r) => n + r.ok, 0),
+    recitersChecked: rec.length, surahChecks: rec.reduce((n, r) => n + r.ok + r.bad + r.hidden + r.notOffered + r.hiddenFilesAnswer.length, 0),
+    surahOk: rec.reduce((n, r) => n + r.ok, 0), notOfferedConfirmed: rec.reduce((n, r) => n + r.notOffered, 0),
+    hiddenFilesAnswer: rec.filter((r) => r.hiddenFilesAnswer.length).map((r) => `${r.id}: ${r.hiddenFilesAnswer.join(',')}`),
+    lowBitrateButComplete: rec.reduce((n, r) => n + r.lowBitrateButComplete, 0),
     recitersWithProblems: rec.filter((r) => r.bad || r.short.length),
     hiddenSurahs: rec.filter((r) => r.hidden).map((r) => `${r.id}: ${r.hidden}`),
     streams: { n: q.streams.length, ok: q.streams.filter((x) => x.ok).length, bad: q.streams.filter((x) => !x.ok).slice(0, 10) },

@@ -1,0 +1,73 @@
+{
+  "name": "Adhan Home",
+  "short_name": "Adhan Home",
+  "description": "Prayer times, the adhan for your whole home, the Quran with 24 sheikhs, and Arabic for kids and grown-ups.",
+  "id": "/adhan-home-app/staging/",
+  "start_url": "/adhan-home-app/staging/",
+  "scope": "/adhan-home-app/staging/",
+  "display": "standalone",
+  "display_override": [
+    "window-controls-overlay",
+    "standalone"
+  ],
+  "orientation": "any",
+  "background_color": "#F7F2EF",
+  "theme_color": "#F7F2EF",
+  "categories": [
+    "lifestyle",
+    "education",
+    "books"
+  ],
+  "icons": [
+    {
+      "src": "/adhan-home-app/staging/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/adhan-home-app/staging/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/adhan-home-app/staging/icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Quran",
+      "url": "/adhan-home-app/staging/quran",
+      "icons": [
+        {
+          "src": "/adhan-home-app/staging/icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Arabic path",
+      "url": "/adhan-home-app/staging/course",
+      "icons": [
+        {
+          "src": "/adhan-home-app/staging/icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "My masjid",
+      "url": "/adhan-home-app/staging/masjid",
+      "icons": [
+        {
+          "src": "/adhan-home-app/staging/icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Adhan Home</title>
+<!-- Alexa account linking lands here (Supabase OAuth authorization path). Until v168 is released, the consent
+     page lives on staging, so this forwards there with the request intact. The v168 release replaces this file. -->
+<script>location.replace('/adhan-home-app/staging/oauth/consent' + location.search + location.hash);</script>
+</head>
+<body style="font-family:system-ui,sans-serif;padding:24px">
+<p>Opening Adhan Home… <a id="go" href="/adhan-home-app/staging/oauth/consent">Continue</a></p>
+<script>document.getElementById('go').href += location.search;</script>
+</body>
+</html>

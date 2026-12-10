@@ -1,6 +1,6 @@
 {
-  "name": "Adhan Home",
-  "short_name": "Adhan Home",
+  "name": "Wafi",
+  "short_name": "Wafi",
   "description": "Prayer times, the adhan for your whole home, the Quran with 24 sheikhs, and Arabic for kids and grown-ups.",
   "id": "/adhan-home-app/staging/",
   "start_url": "/adhan-home-app/staging/",
@@ -11,8 +11,8 @@
     "standalone"
   ],
   "orientation": "any",
-  "background_color": "#F7F2EF",
-  "theme_color": "#F7F2EF",
+  "background_color": "#F4EDE0",
+  "theme_color": "#F4EDE0",
   "categories": [
     "lifestyle",
     "education",

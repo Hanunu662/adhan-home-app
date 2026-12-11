@@ -1,9 +1,0 @@
-Tajweed check in Wafi
-
-Model: HisnLabs Tajweed v2 (onnx/model-int8.onnx), Apache-2.0, https://huggingface.co/HisnLabs/tajweed-v2 and
-https://github.com/HisnLabs/tajweed. Built on tarteel-ai/whisper-base-ar-quran (Apache-2.0), distilled from
-obadx/muaalem-model-v3_2 (MIT). The rule engine (imam.py) is ported to TypeScript in Wafi (app/src/lib/tajweed).
-
-Expected sounds of each ayah (tajweed/refs): made with quran-transcript by obadx (MIT).
-
-Unchanged model file. A learning aid, not a teacher: it can be wrong and does not certify a reciter.

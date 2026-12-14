@@ -100,10 +100,49 @@ def geocode(out):
     print(len(places), 'places,', sum(1 for p in places if p['_lat']), 'with a map point')
 
 
-TOURISM = {
-    'restaurants': 'https://media.taiwan.net.tw/XMLReleaseALL_public/restaurant_C_f.json',
-    'hotels': 'https://media.taiwan.net.tw/XMLReleaseALL_public/hotel_C_f.json',
-}
+TOURISM = {'restaurants': '7779', 'hotels': '7780'}  # data.gov.tw: 餐飲 / 旅館民宿 - 觀光資訊資料庫 (Open Government Data License 1.0)
+
+
+def tourism_rows(dataset):
+    """Rows with a map point from one of the Tourism Administration's databases, found through data.gov.tw's own API."""
+    meta = json.loads(get(f'https://data.gov.tw/api/v2/rest/dataset/{dataset}', 60))
+    urls = [u for u in re.findall(r'https?://[^"\s]+', json.dumps(meta)) if re.search(r'(json|zip)(\?|$)', u, re.I) and 'data.gov.tw' not in u]
+    rows = []
+    for url in urls[:4]:
+        try:
+            raw = get(url, 120)
+        except Exception as e:  # noqa: BLE001
+            print('could not read', url, e)
+            continue
+        blobs = []
+        if raw[:2] == b'PK':
+            import zipfile
+            with zipfile.ZipFile(io.BytesIO(raw)) as z:
+                blobs = [z.read(n) for n in z.namelist() if n.lower().endswith('.json')]
+        else:
+            blobs = [raw]
+        for b in blobs:
+            try:
+                data = json.loads(b.decode('utf-8-sig'))
+            except Exception:  # noqa: BLE001
+                continue
+            stack = [data]
+            while stack:
+                v = stack.pop()
+                if isinstance(v, list):
+                    stack.extend(v)
+                elif isinstance(v, dict):
+                    lat, lng = v.get('PositionLat', v.get('Py')), v.get('PositionLon', v.get('Px'))
+                    if lat is not None and lng is not None:
+                        pa = v.get('PostalAddress')
+                        addr = ''.join(str(pa.get(k) or '') for k in ('City', 'Town', 'StreetAddress')) if isinstance(pa, dict) else str(v.get('Add') or pa or '')
+                        name = v.get('RestaurantName') or v.get('HotelName') or v.get('Name') or ''
+                        rows.append((addr, lat, lng, name))
+                    else:
+                        stack.extend(x for x in v.values() if isinstance(x, (list, dict)))
+        if rows:
+            break
+    return rows
 
 
 def norm_addr(a: str) -> str:
@@ -118,26 +157,25 @@ def match(out):
     for places whose address matches one there exactly (after tidying 台/臺, postcodes and floors)."""
     data = json.load(open(os.path.join(out, 'places.json')))
     index = {}
-    for kind, url in TOURISM.items():
+    for kind, dataset in TOURISM.items():
         try:
-            raw = json.loads(decode(get(url, 90)))
+            rows = tourism_rows(dataset)
         except Exception as e:  # noqa: BLE001
             print('could not read', kind, e)
             continue
-        rows = raw.get('XML_Head', {}).get('Infos', {}).get('Info', []) if isinstance(raw, dict) else raw
         n = 0
-        for r in rows if isinstance(rows, list) else []:
+        for addr, lat, lng, name in rows:
             try:
-                x, y = float(r.get('Px')), float(r.get('Py'))
+                y, x = float(lat), float(lng)
             except (TypeError, ValueError):
                 continue
             if not (119 < x < 123 and 21 < y < 26.5):
                 continue
-            key = norm_addr(r.get('Add', ''))
+            key = norm_addr(addr)
             if key:
-                index.setdefault(key, (y, x, f"{kind}: {r.get('Name', '')}"))
+                index.setdefault(key, (y, x, f'{kind}: {name}'))
                 n += 1
-        print(kind, n, 'with a point')
+        print(kind, len(rows), 'rows,', n, 'with a point')
     got = 0
     for p in data['places']:
         if p.get('_precision') == 'address':

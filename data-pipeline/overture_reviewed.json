@@ -1,0 +1,87 @@
+[
+ {
+  "id": "1973c5be-5ef0-4a4f-b9b2-c2a2c7bfa6a9",
+  "name": "ハラル食堂",
+  "why": "only explains what halal means"
+ },
+ {
+  "id": "f7336626-f59d-44e1-92e0-e220af0e3fec",
+  "name": "五・八・五 食堂 難波ocat店（Halal Diner 585 namba）",
+  "why": "a restaurant directory (Gurunavi)"
+ },
+ {
+  "id": "6ddf24ac-eb31-4d23-9351-b4c403cf3913",
+  "name": "Ibadah Food Palace",
+  "why": "an online shop, not clearly the same business"
+ },
+ {
+  "id": "ad5358c8-49e4-4beb-b346-47aa68d8b04a",
+  "name": "東京ハラルデリ&カフェ 御茶ノ水店",
+  "why": "the operating company's general page, no claim about this branch"
+ },
+ {
+  "id": "da2c95cc-5330-4604-b3bc-643ff9631c03",
+  "name": "一般社団法人メイドインジャパン・ハラール支援協議会",
+  "why": "a halal support association, not a restaurant"
+ },
+ {
+  "id": "a932e729-1ab0-4acb-a4cd-86e5d94de3ae",
+  "name": "Bombay Spices View",
+  "why": "a blog about another shop"
+ },
+ {
+  "id": "91522c94-d8f5-4c62-8e7b-031c925fee58",
+  "name": "Bangboo halal food",
+  "why": "a travel directory"
+ },
+ {
+  "id": "683fa316-65e8-46c2-a3aa-069ac975fdbf",
+  "name": "ริสกี ฮาลาลฟู้ด Rizki",
+  "why": "a review site"
+ },
+ {
+  "id": "8f901f0e-6dbd-42ae-9ee1-1ee3cf3382a2",
+  "name": "Cuisine En Ville",
+  "why": "a restaurant directory"
+ },
+ {
+  "id": "c4787f64-be96-4a0f-b10d-b0eb654f7fea",
+  "name": "Eerkins Uyghur Cuisine",
+  "why": "a different restaurant's website"
+ },
+ {
+  "id": "96ee0f9e-d1b0-4d9c-9c3c-e1e4f2309bf1",
+  "name": "Ali's fine uyghur cuisine",
+  "why": "a different restaurant's website"
+ },
+ {
+  "id": "bef053e5-02b2-48a3-81be-216ad9716ca9",
+  "name": "Chicken's World",
+  "why": "not clearly the business's own site"
+ },
+ {
+  "id": "aec70854-8331-419d-90d8-ed04b5fe90cd",
+  "name": "Jordan",
+  "why": "a local directory"
+ },
+ {
+  "id": "4ef48796-3ec5-46b5-8904-0ae46a90c324",
+  "name": "Halal Food Authority",
+  "why": "the certifier itself, not a place to eat"
+ },
+ {
+  "id": "786af3a6-7bac-4fbb-b51a-9eb1495c134d",
+  "name": "Segar",
+  "why": "no halal claim about this place"
+ },
+ {
+  "id": "1b4169cf-2980-429b-a5d0-2643b7c82ec6",
+  "name": "Daily Dish Halal Fast Food",
+  "why": "a different business's website"
+ },
+ {
+  "id": "da1cd6d6-70bd-4da0-bdae-25b207464bae",
+  "name": "Le Stanois",
+  "why": "a halal directory"
+ }
+]

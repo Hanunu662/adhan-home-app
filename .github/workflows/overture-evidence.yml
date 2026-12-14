@@ -28,6 +28,8 @@ jobs:
           python3 -c "import json; print(len(json.load(open('halal.json'))['items']), 'places')"
       - name: Check their own websites
         run: python3 -u data-pipeline/overture_evidence.py --places halal.json --out out/evidence
+      - name: Pick the ones Adhanest lists (own site, more than the name, not set aside on review)
+        run: python3 -I data-pipeline/overture_pick.py out/evidence/evidence.json out/evidence/import.json
       - name: Publish to the overture-evidence branch
         run: |
           cat > out/README.md <<'MD'

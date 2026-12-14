@@ -6,6 +6,11 @@ name: Timetable pictures (OCR)
 # reader does the checking. Daily (only new pictures, or ones read over 6 days ago), and when asked. Public repo, so the minutes are free.
 on:
   workflow_dispatch:
+    inputs:
+      rerender:
+        description: 'Read browser-shown pages again even if read today'
+        type: boolean
+        default: false
   push:
     branches: [main]
     paths: ['data-pipeline/ocr_timetables.py', '.github/workflows/timetable-ocr.yml']
@@ -41,7 +46,7 @@ jobs:
           if git fetch -q origin ocr-data 2>/dev/null && git archive FETCH_HEAD ocr > old.tar 2>/dev/null; then tar -xf old.tar -C out; else echo "Nothing read before"; fi
           ls out/ocr | wc -l
       - name: Read them
-        run: python3 -u data-pipeline/ocr_timetables.py --queue queue.json --out out/ocr
+        run: python3 -u data-pipeline/ocr_timetables.py --queue queue.json --out out/ocr ${{ inputs.rerender && '--rerender' || '' }}
       - name: Publish to the ocr-data branch
         run: |
           cat > out/README.md <<'MD'

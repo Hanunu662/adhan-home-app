@@ -181,6 +181,7 @@ def main():
     ap.add_argument('--queue', required=True)
     ap.add_argument('--out', required=True)
     ap.add_argument('--limit', type=int, default=400)
+    ap.add_argument('--rerender', action='store_true', help='read browser-shown pages again even if read today (after a reader fix)')
     a = ap.parse_args()
     queue = json.loads(pathlib.Path(a.queue).read_text())
     out = pathlib.Path(a.out)
@@ -200,7 +201,7 @@ def main():
         if prev.exists():  # a picture read in the last 6 days is left (a changed one is read again next week); a page shown by a browser, daily
             try:
                 when = datetime.datetime.strptime(json.loads(prev.read_text())['read'], '%Y-%m-%dT%H:%M:%SZ').replace(tzinfo=datetime.timezone.utc)
-                if datetime.datetime.now(datetime.timezone.utc) - when < (datetime.timedelta(hours=20) if render else datetime.timedelta(days=6)):
+                if not (render and a.rerender) and datetime.datetime.now(datetime.timezone.utc) - when < (datetime.timedelta(hours=20) if render else datetime.timedelta(days=6)):
                     continue
             except Exception:
                 pass

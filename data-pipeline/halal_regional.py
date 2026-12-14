@@ -111,11 +111,13 @@ def main(argv=None):
         }
         (out / f"{area['key']}.json").write_text(json.dumps(body, ensure_ascii=False, separators=(',', ':')))
         summary.append({'key': area['key'], 'country': area['country'], 'places': len(inside)})
-    # The whole country: places outside every city circle too (a town, a motorway services). The database keeps these
+    # The rest of the country: places outside every city circle (a town, a motorway services). The database keeps these
     # under the area <cc>-all, which its refresh job never asks Overpass about (it's far too big for Overpass).
     stamp = newest or datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
+    # Only places outside every city circle: the ones inside are already in their city's file (and keep its name).
+    in_city = {(e['type'], e['id']) for area in areas for e in els.values() if km(area['lat'], area['lng'], *point(e)) <= area['km']}
     for cc, got in sorted(whole.items()):
-        every = sorted(got.values(), key=lambda e: (e['type'], e['id']))
+        every = sorted((e for e in got.values() if (e['type'], e['id']) not in in_city), key=lambda e: (e['type'], e['id']))
         body = {'version': 0.6, 'generator': f'Adhanest regional import ({a.source})', 'osm3s': {'timestamp_osm_base': stamp, 'copyright': COPYRIGHT}, 'elements': every}
         (out / f"{cc.lower()}-all.json").write_text(json.dumps(body, ensure_ascii=False, separators=(',', ':')))
         summary.append({'key': f'{cc.lower()}-all', 'country': cc, 'places': len(every)})

@@ -8,7 +8,7 @@ The certificates themselves come from the Chinese Muslim Association and other c
   python taiwan_halal.py geocode out/taiwan      adds lat/lng from OpenStreetMap's Nominatim, one address a
                                                  second, with a cache (places.json)
 """
-import csv, io, json, os, sys, time, urllib.parse, urllib.request
+import csv, io, json, os, re, sys, time, urllib.parse, urllib.request
 
 URL = 'https://media.taiwan.net.tw/od/05_IAD/%E7%A9%86%E6%96%AF%E6%9E%97%E5%8F%8B%E5%96%84%E9%A4%90%E5%BB%B3.csv'
 DATASET = 'https://data.gov.tw/dataset/41629'
@@ -51,26 +51,50 @@ def col(item, *names):
     return ''
 
 
+def _search(q, cache):
+    if q not in cache:
+        url = 'https://nominatim.openstreetmap.org/search?' + urllib.parse.urlencode({'q': q, 'format': 'jsonv2', 'limit': 1, 'countrycodes': 'tw', 'accept-language': 'zh-TW'})
+        try:
+            hits = json.loads(get(url, 30))
+            cache[q] = [float(hits[0]['lat']), float(hits[0]['lon']), hits[0].get('display_name', ''), hits[0].get('addresstype') or hits[0].get('type', '')] if hits else None
+        except Exception as e:  # noqa: BLE001
+            print('geocode failed', q, e)
+            cache[q] = None
+        time.sleep(1.1)  # Nominatim's policy: at most one request a second
+    return cache[q]
+
+
 def geocode(out):
+    """Each address, most exact first: the full address, then its lane (巷, short in Taiwan, so still within
+    a street or two), then the English address. A road on its own is too long to pin a restaurant, so a place
+    found only that way gets no map point."""
     raw = json.load(open(os.path.join(out, 'raw.json')))
     cache_p = os.path.join(out, 'geocache.json')
     cache = json.load(open(cache_p)) if os.path.exists(cache_p) else {}
     places = []
     for it in raw['items']:
-        addr = col(it, '地址', 'Address')
-        if not addr:
-            continue
-        if addr not in cache:
-            q = urllib.parse.urlencode({'q': addr, 'format': 'jsonv2', 'limit': 1, 'countrycodes': 'tw', 'accept-language': 'zh-TW'})
-            try:
-                hits = json.loads(get('https://nominatim.openstreetmap.org/search?' + q, 30))
-                cache[addr] = [float(hits[0]['lat']), float(hits[0]['lon']), hits[0].get('display_name', '')] if hits else None
-            except Exception as e:  # noqa: BLE001
-                print('geocode failed', addr, e)
-                cache[addr] = None
-            time.sleep(1.1)  # Nominatim's policy: at most one request a second
-        hit = cache[addr]
-        places.append({**it, '_lat': hit[0] if hit else None, '_lng': hit[1] if hit else None, '_matched': hit[2] if hit else None})
+        zh = col(it, '地址')
+        en = it.get('Address') or ''
+        tries = []
+        if zh:
+            tries.append(('address', zh))
+            lane = re.match(r'^(.*?\d+巷)', zh)
+            if lane:
+                tries.append(('lane', lane.group(1)))
+        if en:
+            tries.append(('address', en))
+        hit, how = None, None
+        for how_, q in tries:
+            h = _search(q, cache)
+            if h and len(h) > 3 and h[3] in ('road', 'city', 'town', 'village', 'suburb', 'county', 'state', 'district', 'city_district', 'quarter', 'neighbourhood') and how_ == 'address':
+                continue  # matched only a road or an area: not exact enough
+            # A lane has to be the lane itself, not the road it comes off.
+            if h and how_ == 'lane' and re.search(r'(\d+巷)$', q).group(1) not in (h[2] or ''):
+                continue
+            if h:
+                hit, how = h, how_
+                break
+        places.append({**it, '_lat': hit[0] if hit else None, '_lng': hit[1] if hit else None, '_matched': hit[2] if hit else None, '_precision': how})
     json.dump(cache, open(cache_p, 'w'), ensure_ascii=False, indent=0)
     json.dump({**{k: v for k, v in raw.items() if k != 'items'}, 'places': places}, open(os.path.join(out, 'places.json'), 'w'), ensure_ascii=False, indent=1)
     print(len(places), 'places,', sum(1 for p in places if p['_lat']), 'with a map point')

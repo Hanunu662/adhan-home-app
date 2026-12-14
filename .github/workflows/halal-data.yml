@@ -23,10 +23,10 @@ concurrency:
 jobs:
   group:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 330
     strategy:
       fail-fast: false
-      max-parallel: 4
+      max-parallel: 3
       matrix:
         group: ${{ fromJSON(inputs.groups != '' && inputs.groups || '["uk-ireland-iberia","italy-alps","france-benelux","germany-denmark","north-east-europe","oceania-east-asia","south-asia-south-east-asia","latin-america-africa","united-states","canada"]') }}
     steps:
@@ -35,13 +35,13 @@ jobs:
         with:
           python-version: '3.12'
       - run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq osmium-tool > /dev/null
+          sudo apt-get update -qq && sudo apt-get install -y -qq osmium-tool moreutils > /dev/null
           pip install -q 'osmium>=4'
           sudo mkdir -p /mnt/work && sudo chown "$USER" /mnt/work
       - name: Read and filter
         run: |
           set -o pipefail
-          python data-pipeline/halal_regional_run.py --group ${{ matrix.group }} --out out/halal --work /mnt/work 2>&1 | tail -80
+          python -u data-pipeline/halal_regional_run.py --group ${{ matrix.group }} --out out/halal --work /mnt/work 2>&1 | ts '[%H:%M:%S]' | tail -120
       - uses: actions/upload-artifact@v4
         with:
           name: halal-${{ matrix.group }}

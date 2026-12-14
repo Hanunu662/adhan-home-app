@@ -112,7 +112,7 @@ for x in keep:
         # A certifier the site names isn't one we checked with: it goes in the note, not the certifier field.
         'menu': menu, 'certifier': None,
         'evidence_url': x['page'][:500],
-        'evidence_note': (f'Their own website: “{q}”.' + (f' They name {x["certifier_named"]} as their certifier (not checked with {x["certifier_named"]}).' if x.get('certifier_named') else '') + ' Place details from Overture Maps (© Overture Maps Foundation, CDLA Permissive 2.0).')[:800],
+        'evidence_note': (f'Their own website: “{q}”.' + (f' They name {x["certifier_named"]} as their certifier (not checked with {x["certifier_named"]}).' if x.get('certifier_named') else '') + (' Place details from Overture Maps (© Overture Maps Foundation; Meta, Microsoft and Foursquare data, CDLA Permissive 2.0 and Apache 2.0).' if 'Apache-2.0' in (x.get('licences') or []) else ' Place details from Overture Maps (© Overture Maps Foundation, CDLA Permissive 2.0).'))[:800],
         'overture_id': x['id'],
     })
 json.dump(rows, open(sys.argv[2], 'w'), ensure_ascii=False, indent=0)

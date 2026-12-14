@@ -1,7 +1,8 @@
 name: Timetable pictures (OCR)
 
-# Reads the words off mosque timetables posted as a picture or a scanned PDF (Tesseract, free), so the timetable
-# reader can find today's iqamah times in them. Only the words and their places on the page are published; the
+# Reads the words off mosque timetables posted as a picture or a scanned PDF (Tesseract, free), and off timetable
+# widgets that only show their times inside a browser (headless Chromium, daily), so the timetable reader can find
+# today's iqamah times in them. Only the words and their places on the page are published; the
 # reader does the checking. Daily (only new pictures, or ones read over 6 days ago), and when asked. Public repo, so the minutes are free.
 on:
   workflow_dispatch:
@@ -27,11 +28,12 @@ jobs:
       - name: Install Tesseract
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq tesseract-ocr tesseract-ocr-eng poppler-utils > /dev/null
-          pip install -q pillow
+          pip install -q pillow playwright
+          python -m playwright install --with-deps chromium > /dev/null
       - name: What to read
         run: |
           curl -fsS https://abtiudomhnrahbpgsrom.supabase.co/functions/v1/ocr-queue -o queue.json || echo '[]' > queue.json
-          python3 -c "import json; print(len(json.load(open('queue.json'))), 'pictures and PDFs to read')"
+          python3 -c "import json; q=json.load(open('queue.json')); print(len(q), 'to read,', sum(i.get('kind')=='render' for i in q), 'of them pages shown by a browser')"
       - name: What was read before
         run: |
           mkdir -p out/ocr

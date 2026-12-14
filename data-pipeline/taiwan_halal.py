@@ -8,7 +8,7 @@ The certificates themselves come from the Chinese Muslim Association and other c
   python taiwan_halal.py geocode out/taiwan      adds lat/lng from OpenStreetMap's Nominatim, one address a
                                                  second, with a cache (places.json)
 """
-import csv, io, json, os, re, sys, time, unicodedata, urllib.parse, urllib.request
+import csv, hashlib, io, json, os, re, sys, time, unicodedata, urllib.parse, urllib.request
 
 URL = 'https://media.taiwan.net.tw/od/05_IAD/%E7%A9%86%E6%96%AF%E6%9E%97%E5%8F%8B%E5%96%84%E9%A4%90%E5%BB%B3.csv'
 DATASET = 'https://data.gov.tw/dataset/41629'
@@ -188,5 +188,56 @@ def match(out):
     print(got, 'places matched by address in the tourism databases;', sum(1 for p in data['places'] if p['_lat']), 'with a map point now')
 
 
+# Restaurant certifications only (hotel, product and environment certificates aren't places to eat on their own).
+FOOD = {'MR': 'Muslim Restaurant (MR): run by Muslims, all food halal',
+        'MFR': 'Muslim-Friendly Restaurant (MFR): certified to serve halal food, not run by Muslims; ask which dishes are halal if it matters to you',
+        'HK': 'Halal kitchen certified', 'HR': 'Halal restaurant certified'}
+CUISINE = {'chinese': 'chinese', 'indian': 'indian', 'thai': 'thai', 'indonesian': 'indonesian', 'malaysian': 'malaysian', 'japanese': 'japanese',
+           'korean': 'korean', 'turkish': 'turkish', 'middle eastern': 'middle_eastern', 'arab': 'arab', 'pakistani': 'pakistani', 'western': 'western',
+           'italian': 'italian', 'vietnamese': 'vietnamese', 'beef noodle': 'noodle', 'noodle': 'noodle', 'burger': 'burger', 'buffet': 'buffet',
+           'bakery': 'bakery', 'cafe': 'coffee_shop', 'coffee': 'coffee_shop'}
+
+
+def slugify(t):
+    return re.sub(r'-+', '-', re.sub(r'[^a-z0-9]+', '-', unicodedata.normalize('NFKD', t).encode('ascii', 'ignore').decode().lower())).strip('-')
+
+
+def pick(out):
+    """Rows ready for halal_places: restaurant certificates with an exact map point (full address, its lane, or the
+    same address in the Tourism Administration's databases)."""
+    data = json.load(open(os.path.join(out, 'places.json')))
+    rows, skipped = [], {'not a restaurant certificate': 0, 'no exact map point': 0}
+    for p in data['places']:
+        codes = [c.strip() for c in p.get('認證別 Type of Certification', '').split('/') if c.strip()]
+        food = [c for c in codes if c in FOOD]
+        if not food:
+            skipped['not a restaurant certificate'] += 1
+            continue
+        if p.get('_lat') is None:
+            skipped['no exact map point'] += 1
+            continue
+        en = (p.get('Name of Restaurant') or '').strip()
+        zh = (p.get('餐廳名稱') or '').strip()
+        name = en if not zh or zh == en else (f'{en} ({zh})' if en and en != '-' else zh)
+        org = (p.get('Certification Organization') or col(p, '認證單位')).strip()
+        typ = (p.get('Type') or '').lower()
+        cuisine = sorted({v for k, v in CUISINE.items() if k in typ})
+        zaddr = col(p, '地址')
+        rows.append({
+            'slug': f"tw:{slugify(en or 'restaurant')[:60]}-{hashlib.sha1(zaddr.encode()).hexdigest()[:6]}",
+            'name': name[:200], 'category': 'restaurant', 'cuisine': cuisine,
+            'address': (p.get('Address') or zaddr)[:300], 'city': (p.get('City / County') or col(p, '縣市'))[:120], 'country': 'TW',
+            'lat': p['_lat'], 'lng': p['_lng'], 'coords_source': 'nominatim' if p.get('_precision') in ('address', 'lane') else None,
+            'status': 'certified', 'certifier': org[:120], 'menu': 'all' if 'MR' in food else 'unknown',
+            'halal_scope': '; '.join(FOOD[c] for c in food)[:300],
+            'evidence_url': 'https://data.gov.tw/dataset/41629',
+            'evidence_note': (f"On Taiwan's official list of Muslim-friendly and halal-certified restaurants (Tourism Administration, "
+                              f"data.gov.tw 41629, Open Government Data License 1.0). Certificate: {', '.join(food)} from {org}. "
+                              f"Map point: {'© OpenStreetMap contributors' if p.get('_precision') in ('address', 'lane') else 'the Tourism Administration database'}.")[:800],
+        })
+    json.dump(rows, open(os.path.join(out, 'import.json'), 'w'), ensure_ascii=False, indent=0)
+    print(len(rows), 'rows;', skipped)
+
+
 if __name__ == '__main__':
-    {'fetch': fetch, 'geocode': geocode, 'match': match}[sys.argv[1]](sys.argv[2])
+    {'fetch': fetch, 'geocode': geocode, 'match': match, 'pick': pick}[sys.argv[1]](sys.argv[2])

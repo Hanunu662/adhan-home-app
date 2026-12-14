@@ -31,6 +31,8 @@ jobs:
         run: python3 -I data-pipeline/taiwan_halal.py geocode out/taiwan
       - name: Map points from the Tourism Administration's restaurant and hotel databases
         run: python3 -I data-pipeline/taiwan_halal.py match out/taiwan
+      - name: Rows for Adhanest (restaurant certificates with an exact map point)
+        run: python3 -I data-pipeline/taiwan_halal.py pick out/taiwan
       - name: Publish to the taiwan-halal branch
         run: |
           cat > out/README.md <<'MD'

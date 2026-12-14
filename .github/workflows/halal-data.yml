@@ -1,0 +1,80 @@
+name: Halal data (regional OpenStreetMap files)
+# Halal places tagged diet:halal in OpenStreetMap, read from Geofabrik's daily country files instead of asking the
+# public Overpass servers one city at a time. One job per group of countries (data-pipeline/halal_extracts.json),
+# then one job publishes every area file to the halal-data branch. The database reads those files with its own
+# halal_osm_ingest (same shape as an Overpass answer). Public data only; no secrets. ODbL: see the data README.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['data-pipeline/halal_regional.py', 'data-pipeline/halal_regional_run.py', 'data-pipeline/halal_extracts.json', 'data-pipeline/halal_areas.json', '.github/workflows/halal-data.yml']
+  schedule:
+    - cron: '41 4 * * 3'   # Wednesdays, 04:41 UTC (Geofabrik asks for no repeated downloads in a short time)
+permissions:
+  contents: write
+concurrency:
+  group: halal-data
+  cancel-in-progress: false
+jobs:
+  group:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        group: [uk-ireland-iberia, italy-alps, france-benelux, germany-denmark, north-east-europe, oceania-east-asia, south-asia-south-east-asia, latin-america-africa, united-states, canada]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq osmium-tool > /dev/null
+          pip install -q 'osmium>=4'
+          sudo mkdir -p /mnt/work && sudo chown "$USER" /mnt/work
+      - name: Read and filter
+        run: python data-pipeline/halal_regional_run.py --group ${{ matrix.group }} --out out/halal --work /mnt/work 2>&1 | tail -60
+      - uses: actions/upload-artifact@v4
+        with:
+          name: halal-${{ matrix.group }}
+          path: out/halal
+          retention-days: 3
+  publish:
+    needs: group
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: halal-*
+          path: parts
+      - name: Publish to the halal-data branch
+        run: |
+          mkdir -p out/halal
+          find parts -name '*.json' -exec cp {} out/halal/ \;
+          python3 - <<'PY'
+          import json, pathlib, datetime
+          d = pathlib.Path('out/halal')
+          areas = sorted(p.stem for p in d.glob('*.json') if not p.stem.startswith('summary-'))
+          s = [json.loads(p.read_text()) for p in d.glob('summary-*.json')]
+          (d / 'manifest.json').write_text(json.dumps({'built': datetime.datetime.utcnow().strftime('%Y-%m-%dT%H:%M:%SZ'), 'areas': areas, 'groups': s}, indent=1))
+          print(len(areas), 'area files')
+          PY
+          cat > out/README.md <<'MD'
+          # Adhanest halal data (OpenStreetMap)
+          One file per Adhanest import area: places mappers tagged `diet:halal=yes|only|limited`, read from
+          Geofabrik's regional OpenStreetMap extracts. © OpenStreetMap contributors, available under the Open
+          Database Licence (ODbL 1.0): https://www.openstreetmap.org/copyright. Built by
+          `.github/workflows/halal-data.yml` on the main branch.
+          MD
+          cd out
+          git init -q -b halal-data
+          git config user.name "adhan-home-data"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Halal data $(date -u +%Y-%m-%d)"
+          git push -q -f "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" halal-data
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

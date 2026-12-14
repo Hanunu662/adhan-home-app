@@ -1,0 +1,2319 @@
+[
+{
+"key": "buenos-aires",
+"country": "AR",
+"lat": -34.6037,
+"lng": -58.3816,
+"km": 15.0
+},
+{
+"key": "graz",
+"country": "AT",
+"lat": 47.0707,
+"lng": 15.4395,
+"km": 8.0
+},
+{
+"key": "linz",
+"country": "AT",
+"lat": 48.3069,
+"lng": 14.2858,
+"km": 8.0
+},
+{
+"key": "vienna",
+"country": "AT",
+"lat": 48.2082,
+"lng": 16.3738,
+"km": 12.0
+},
+{
+"key": "adelaide",
+"country": "AU",
+"lat": -34.9285,
+"lng": 138.6007,
+"km": 12.0
+},
+{
+"key": "auburn-lakemba",
+"country": "AU",
+"lat": -33.885,
+"lng": 151.05,
+"km": 10.0
+},
+{
+"key": "brisbane",
+"country": "AU",
+"lat": -27.4698,
+"lng": 153.0251,
+"km": 15.0
+},
+{
+"key": "broadmeadows",
+"country": "AU",
+"lat": -37.68,
+"lng": 144.92,
+"km": 10.0
+},
+{
+"key": "canberra",
+"country": "AU",
+"lat": -35.2809,
+"lng": 149.13,
+"km": 10.0
+},
+{
+"key": "darwin",
+"country": "AU",
+"lat": -12.4634,
+"lng": 130.8456,
+"km": 8.0
+},
+{
+"key": "gold-coast",
+"country": "AU",
+"lat": -28.0167,
+"lng": 153.4,
+"km": 12.0
+},
+{
+"key": "hobart",
+"country": "AU",
+"lat": -42.8821,
+"lng": 147.3272,
+"km": 6.0
+},
+{
+"key": "melbourne",
+"country": "AU",
+"lat": -37.8136,
+"lng": 144.9631,
+"km": 15.0
+},
+{
+"key": "perth",
+"country": "AU",
+"lat": -31.9505,
+"lng": 115.8605,
+"km": 15.0
+},
+{
+"key": "sydney",
+"country": "AU",
+"lat": -33.8688,
+"lng": 151.2093,
+"km": 15.0
+},
+{
+"key": "antwerp",
+"country": "BE",
+"lat": 51.2194,
+"lng": 4.4025,
+"km": 10.0
+},
+{
+"key": "brussels",
+"country": "BE",
+"lat": 50.8503,
+"lng": 4.3517,
+"km": 12.0
+},
+{
+"key": "ghent",
+"country": "BE",
+"lat": 51.0543,
+"lng": 3.7174,
+"km": 8.0
+},
+{
+"key": "liege",
+"country": "BE",
+"lat": 50.6326,
+"lng": 5.5797,
+"km": 8.0
+},
+{
+"key": "sofia",
+"country": "BG",
+"lat": 42.6977,
+"lng": 23.3219,
+"km": 10.0
+},
+{
+"key": "foz-do-iguacu",
+"country": "BR",
+"lat": -25.5469,
+"lng": -54.5882,
+"km": 8.0
+},
+{
+"key": "rio",
+"country": "BR",
+"lat": -22.9068,
+"lng": -43.1729,
+"km": 12.0
+},
+{
+"key": "sao-paulo",
+"country": "BR",
+"lat": -23.5505,
+"lng": -46.6333,
+"km": 15.0
+},
+{
+"key": "abbotsford",
+"country": "CA",
+"lat": 49.0504,
+"lng": -122.3045,
+"km": 8.0
+},
+{
+"key": "barrie",
+"country": "CA",
+"lat": 44.3894,
+"lng": -79.6903,
+"km": 10.0
+},
+{
+"key": "brampton",
+"country": "CA",
+"lat": 43.7315,
+"lng": -79.7624,
+"km": 12.0
+},
+{
+"key": "brantford",
+"country": "CA",
+"lat": 43.1394,
+"lng": -80.2644,
+"km": 10.0
+},
+{
+"key": "burlington",
+"country": "CA",
+"lat": 43.3255,
+"lng": -79.799,
+"km": 10.0
+},
+{
+"key": "calgary",
+"country": "CA",
+"lat": 51.0447,
+"lng": -114.0719,
+"km": 20.0
+},
+{
+"key": "cambridge-on",
+"country": "CA",
+"lat": 43.3616,
+"lng": -80.3144,
+"km": 10.0
+},
+{
+"key": "charlottetown",
+"country": "CA",
+"lat": 46.2382,
+"lng": -63.1311,
+"km": 6.0
+},
+{
+"key": "durham",
+"country": "CA",
+"lat": 43.8975,
+"lng": -78.9429,
+"km": 14.0
+},
+{
+"key": "edmonton",
+"country": "CA",
+"lat": 53.5461,
+"lng": -113.4938,
+"km": 15.0
+},
+{
+"key": "fort-mcmurray",
+"country": "CA",
+"lat": 56.7264,
+"lng": -111.3803,
+"km": 8.0
+},
+{
+"key": "fredericton",
+"country": "CA",
+"lat": 45.9636,
+"lng": -66.6431,
+"km": 8.0
+},
+{
+"key": "guelph",
+"country": "CA",
+"lat": 43.5448,
+"lng": -80.2482,
+"km": 10.0
+},
+{
+"key": "halifax",
+"country": "CA",
+"lat": 44.6488,
+"lng": -63.5752,
+"km": 12.0
+},
+{
+"key": "hamilton",
+"country": "CA",
+"lat": 43.2557,
+"lng": -79.8711,
+"km": 15.0
+},
+{
+"key": "kelowna",
+"country": "CA",
+"lat": 49.888,
+"lng": -119.496,
+"km": 10.0
+},
+{
+"key": "kingston",
+"country": "CA",
+"lat": 44.2312,
+"lng": -76.486,
+"km": 10.0
+},
+{
+"key": "kitchener",
+"country": "CA",
+"lat": 43.4516,
+"lng": -80.4925,
+"km": 14.0
+},
+{
+"key": "laval",
+"country": "CA",
+"lat": 45.6066,
+"lng": -73.7124,
+"km": 10.0
+},
+{
+"key": "lethbridge",
+"country": "CA",
+"lat": 49.6956,
+"lng": -112.8451,
+"km": 8.0
+},
+{
+"key": "london-on",
+"country": "CA",
+"lat": 42.9849,
+"lng": -81.2453,
+"km": 14.0
+},
+{
+"key": "markham",
+"country": "CA",
+"lat": 43.8561,
+"lng": -79.337,
+"km": 12.0
+},
+{
+"key": "milton",
+"country": "CA",
+"lat": 43.5183,
+"lng": -79.8774,
+"km": 8.0
+},
+{
+"key": "mississauga",
+"country": "CA",
+"lat": 43.589,
+"lng": -79.6441,
+"km": 18.0
+},
+{
+"key": "moncton",
+"country": "CA",
+"lat": 46.0878,
+"lng": -64.7782,
+"km": 8.0
+},
+{
+"key": "montreal",
+"country": "CA",
+"lat": 45.5019,
+"lng": -73.5674,
+"km": 20.0
+},
+{
+"key": "niagara",
+"country": "CA",
+"lat": 43.13,
+"lng": -79.17,
+"km": 15.0
+},
+{
+"key": "oakville",
+"country": "CA",
+"lat": 43.4675,
+"lng": -79.6877,
+"km": 10.0
+},
+{
+"key": "ottawa",
+"country": "CA",
+"lat": 45.4215,
+"lng": -75.6972,
+"km": 18.0
+},
+{
+"key": "peterborough",
+"country": "CA",
+"lat": 44.3091,
+"lng": -78.3197,
+"km": 8.0
+},
+{
+"key": "quebec-city",
+"country": "CA",
+"lat": 46.8139,
+"lng": -71.208,
+"km": 12.0
+},
+{
+"key": "red-deer",
+"country": "CA",
+"lat": 52.2681,
+"lng": -113.8112,
+"km": 8.0
+},
+{
+"key": "regina",
+"country": "CA",
+"lat": 50.4452,
+"lng": -104.6189,
+"km": 10.0
+},
+{
+"key": "sarnia",
+"country": "CA",
+"lat": 42.9745,
+"lng": -82.4066,
+"km": 8.0
+},
+{
+"key": "saskatoon",
+"country": "CA",
+"lat": 52.1332,
+"lng": -106.67,
+"km": 12.0
+},
+{
+"key": "scarborough",
+"country": "CA",
+"lat": 43.7764,
+"lng": -79.2318,
+"km": 10.0
+},
+{
+"key": "sherbrooke",
+"country": "CA",
+"lat": 45.4042,
+"lng": -71.8929,
+"km": 8.0
+},
+{
+"key": "st-johns",
+"country": "CA",
+"lat": 47.5615,
+"lng": -52.7126,
+"km": 8.0
+},
+{
+"key": "sudbury",
+"country": "CA",
+"lat": 46.4917,
+"lng": -80.993,
+"km": 10.0
+},
+{
+"key": "surrey-bc",
+"country": "CA",
+"lat": 49.1913,
+"lng": -122.849,
+"km": 15.0
+},
+{
+"key": "thunder-bay",
+"country": "CA",
+"lat": 48.3809,
+"lng": -89.2477,
+"km": 10.0
+},
+{
+"key": "toronto",
+"country": "CA",
+"lat": 43.6532,
+"lng": -79.3832,
+"km": 20.0
+},
+{
+"key": "vancouver",
+"country": "CA",
+"lat": 49.2827,
+"lng": -123.1207,
+"km": 15.0
+},
+{
+"key": "vaughan",
+"country": "CA",
+"lat": 43.8372,
+"lng": -79.5083,
+"km": 10.0
+},
+{
+"key": "victoria-bc",
+"country": "CA",
+"lat": 48.4284,
+"lng": -123.3656,
+"km": 10.0
+},
+{
+"key": "windsor-on",
+"country": "CA",
+"lat": 42.3149,
+"lng": -83.0364,
+"km": 12.0
+},
+{
+"key": "winnipeg",
+"country": "CA",
+"lat": 49.8951,
+"lng": -97.1384,
+"km": 15.0
+},
+{
+"key": "basel",
+"country": "CH",
+"lat": 47.5596,
+"lng": 7.5886,
+"km": 8.0
+},
+{
+"key": "bern",
+"country": "CH",
+"lat": 46.948,
+"lng": 7.4474,
+"km": 8.0
+},
+{
+"key": "geneva",
+"country": "CH",
+"lat": 46.2044,
+"lng": 6.1432,
+"km": 10.0
+},
+{
+"key": "interlaken",
+"country": "CH",
+"lat": 46.6863,
+"lng": 7.8632,
+"km": 6.0
+},
+{
+"key": "lausanne",
+"country": "CH",
+"lat": 46.5197,
+"lng": 6.6323,
+"km": 8.0
+},
+{
+"key": "lucerne",
+"country": "CH",
+"lat": 47.0502,
+"lng": 8.3093,
+"km": 8.0
+},
+{
+"key": "zurich",
+"country": "CH",
+"lat": 47.3769,
+"lng": 8.5417,
+"km": 12.0
+},
+{
+"key": "abidjan",
+"country": "CI",
+"lat": 5.36,
+"lng": -4.0083,
+"km": 12.0
+},
+{
+"key": "santiago",
+"country": "CL",
+"lat": -33.4489,
+"lng": -70.6693,
+"km": 12.0
+},
+{
+"key": "beijing",
+"country": "CN",
+"lat": 39.9042,
+"lng": 116.4074,
+"km": 15.0
+},
+{
+"key": "chengdu",
+"country": "CN",
+"lat": 30.5728,
+"lng": 104.0668,
+"km": 12.0
+},
+{
+"key": "guangzhou",
+"country": "CN",
+"lat": 23.1291,
+"lng": 113.2644,
+"km": 15.0
+},
+{
+"key": "hangzhou",
+"country": "CN",
+"lat": 30.2741,
+"lng": 120.1551,
+"km": 12.0
+},
+{
+"key": "lanzhou",
+"country": "CN",
+"lat": 36.0611,
+"lng": 103.8343,
+"km": 10.0
+},
+{
+"key": "shanghai",
+"country": "CN",
+"lat": 31.2304,
+"lng": 121.4737,
+"km": 15.0
+},
+{
+"key": "shenzhen",
+"country": "CN",
+"lat": 22.5431,
+"lng": 114.0579,
+"km": 15.0
+},
+{
+"key": "xian",
+"country": "CN",
+"lat": 34.3416,
+"lng": 108.9398,
+"km": 15.0
+},
+{
+"key": "xining",
+"country": "CN",
+"lat": 36.6171,
+"lng": 101.7782,
+"km": 10.0
+},
+{
+"key": "bogota",
+"country": "CO",
+"lat": 4.711,
+"lng": -74.0721,
+"km": 12.0
+},
+{
+"key": "limassol",
+"country": "CY",
+"lat": 34.7071,
+"lng": 33.0226,
+"km": 8.0
+},
+{
+"key": "prague",
+"country": "CZ",
+"lat": 50.0755,
+"lng": 14.4378,
+"km": 12.0
+},
+{
+"key": "berlin",
+"country": "DE",
+"lat": 52.52,
+"lng": 13.405,
+"km": 15.0
+},
+{
+"key": "bremen",
+"country": "DE",
+"lat": 53.0793,
+"lng": 8.8017,
+"km": 10.0
+},
+{
+"key": "cologne",
+"country": "DE",
+"lat": 50.9375,
+"lng": 6.9603,
+"km": 15.0
+},
+{
+"key": "dortmund",
+"country": "DE",
+"lat": 51.5136,
+"lng": 7.4653,
+"km": 12.0
+},
+{
+"key": "dusseldorf",
+"country": "DE",
+"lat": 51.2277,
+"lng": 6.7735,
+"km": 12.0
+},
+{
+"key": "essen",
+"country": "DE",
+"lat": 51.4556,
+"lng": 7.0116,
+"km": 12.0
+},
+{
+"key": "frankfurt",
+"country": "DE",
+"lat": 50.1109,
+"lng": 8.6821,
+"km": 15.0
+},
+{
+"key": "hamburg",
+"country": "DE",
+"lat": 53.5511,
+"lng": 9.9937,
+"km": 15.0
+},
+{
+"key": "hanover",
+"country": "DE",
+"lat": 52.3759,
+"lng": 9.732,
+"km": 12.0
+},
+{
+"key": "leipzig",
+"country": "DE",
+"lat": 51.3397,
+"lng": 12.3731,
+"km": 10.0
+},
+{
+"key": "mannheim",
+"country": "DE",
+"lat": 49.4875,
+"lng": 8.466,
+"km": 10.0
+},
+{
+"key": "munich",
+"country": "DE",
+"lat": 48.1351,
+"lng": 11.582,
+"km": 15.0
+},
+{
+"key": "nuremberg",
+"country": "DE",
+"lat": 49.4521,
+"lng": 11.0767,
+"km": 10.0
+},
+{
+"key": "stuttgart",
+"country": "DE",
+"lat": 48.7758,
+"lng": 9.1829,
+"km": 12.0
+},
+{
+"key": "aarhus",
+"country": "DK",
+"lat": 56.1629,
+"lng": 10.2039,
+"km": 8.0
+},
+{
+"key": "copenhagen",
+"country": "DK",
+"lat": 55.6761,
+"lng": 12.5683,
+"km": 12.0
+},
+{
+"key": "alicante",
+"country": "ES",
+"lat": 38.3452,
+"lng": -0.481,
+"km": 10.0
+},
+{
+"key": "barcelona",
+"country": "ES",
+"lat": 41.3874,
+"lng": 2.1686,
+"km": 15.0
+},
+{
+"key": "granada",
+"country": "ES",
+"lat": 37.1773,
+"lng": -3.5986,
+"km": 8.0
+},
+{
+"key": "madrid",
+"country": "ES",
+"lat": 40.4168,
+"lng": -3.7038,
+"km": 15.0
+},
+{
+"key": "malaga",
+"country": "ES",
+"lat": 36.7213,
+"lng": -4.4214,
+"km": 10.0
+},
+{
+"key": "palma",
+"country": "ES",
+"lat": 39.5696,
+"lng": 2.6502,
+"km": 8.0
+},
+{
+"key": "seville",
+"country": "ES",
+"lat": 37.3891,
+"lng": -5.9845,
+"km": 10.0
+},
+{
+"key": "valencia",
+"country": "ES",
+"lat": 39.4699,
+"lng": -0.3763,
+"km": 10.0
+},
+{
+"key": "addis-ababa",
+"country": "ET",
+"lat": 9.03,
+"lng": 38.74,
+"km": 12.0
+},
+{
+"key": "helsinki",
+"country": "FI",
+"lat": 60.1699,
+"lng": 24.9384,
+"km": 12.0
+},
+{
+"key": "suva",
+"country": "FJ",
+"lat": -18.1248,
+"lng": 178.4501,
+"km": 6.0
+},
+{
+"key": "bordeaux",
+"country": "FR",
+"lat": 44.8378,
+"lng": -0.5792,
+"km": 10.0
+},
+{
+"key": "lille",
+"country": "FR",
+"lat": 50.6292,
+"lng": 3.0573,
+"km": 12.0
+},
+{
+"key": "lyon",
+"country": "FR",
+"lat": 45.764,
+"lng": 4.8357,
+"km": 12.0
+},
+{
+"key": "marseille",
+"country": "FR",
+"lat": 43.2965,
+"lng": 5.3698,
+"km": 15.0
+},
+{
+"key": "montpellier",
+"country": "FR",
+"lat": 43.6108,
+"lng": 3.8767,
+"km": 10.0
+},
+{
+"key": "nantes",
+"country": "FR",
+"lat": 47.2184,
+"lng": -1.5536,
+"km": 10.0
+},
+{
+"key": "nice",
+"country": "FR",
+"lat": 43.7102,
+"lng": 7.262,
+"km": 10.0
+},
+{
+"key": "paris",
+"country": "FR",
+"lat": 48.8566,
+"lng": 2.3522,
+"km": 15.0
+},
+{
+"key": "strasbourg",
+"country": "FR",
+"lat": 48.5734,
+"lng": 7.7521,
+"km": 10.0
+},
+{
+"key": "toulouse",
+"country": "FR",
+"lat": 43.6047,
+"lng": 1.4442,
+"km": 12.0
+},
+{
+"key": "aberdeen",
+"country": "GB",
+"lat": 57.1497,
+"lng": -2.0943,
+"km": 8.0
+},
+{
+"key": "belfast",
+"country": "GB",
+"lat": 54.5973,
+"lng": -5.9301,
+"km": 8.0
+},
+{
+"key": "birmingham",
+"country": "GB",
+"lat": 52.4862,
+"lng": -1.8904,
+"km": 14.0
+},
+{
+"key": "blackburn",
+"country": "GB",
+"lat": 53.7486,
+"lng": -2.4875,
+"km": 8.0
+},
+{
+"key": "bolton",
+"country": "GB",
+"lat": 53.5769,
+"lng": -2.4282,
+"km": 8.0
+},
+{
+"key": "bradford",
+"country": "GB",
+"lat": 53.795,
+"lng": -1.7594,
+"km": 10.0
+},
+{
+"key": "brighton",
+"country": "GB",
+"lat": 50.8225,
+"lng": -0.1372,
+"km": 8.0
+},
+{
+"key": "bristol",
+"country": "GB",
+"lat": 51.4545,
+"lng": -2.5879,
+"km": 10.0
+},
+{
+"key": "burnley",
+"country": "GB",
+"lat": 53.7893,
+"lng": -2.2405,
+"km": 6.0
+},
+{
+"key": "cambridge-uk",
+"country": "GB",
+"lat": 52.2053,
+"lng": 0.1218,
+"km": 6.0
+},
+{
+"key": "cardiff",
+"country": "GB",
+"lat": 51.4816,
+"lng": -3.1791,
+"km": 10.0
+},
+{
+"key": "coventry",
+"country": "GB",
+"lat": 52.4068,
+"lng": -1.5197,
+"km": 8.0
+},
+{
+"key": "derby",
+"country": "GB",
+"lat": 52.9225,
+"lng": -1.4746,
+"km": 8.0
+},
+{
+"key": "edinburgh",
+"country": "GB",
+"lat": 55.9533,
+"lng": -3.1883,
+"km": 10.0
+},
+{
+"key": "glasgow",
+"country": "GB",
+"lat": 55.8642,
+"lng": -4.2518,
+"km": 12.0
+},
+{
+"key": "kirklees",
+"country": "GB",
+"lat": 53.67,
+"lng": -1.7,
+"km": 10.0
+},
+{
+"key": "leeds",
+"country": "GB",
+"lat": 53.8008,
+"lng": -1.5491,
+"km": 12.0
+},
+{
+"key": "leicester",
+"country": "GB",
+"lat": 52.6369,
+"lng": -1.1398,
+"km": 10.0
+},
+{
+"key": "liverpool",
+"country": "GB",
+"lat": 53.4084,
+"lng": -2.9916,
+"km": 10.0
+},
+{
+"key": "london-uk",
+"country": "GB",
+"lat": 51.5072,
+"lng": -0.1276,
+"km": 20.0
+},
+{
+"key": "luton",
+"country": "GB",
+"lat": 51.8787,
+"lng": -0.42,
+"km": 8.0
+},
+{
+"key": "manchester",
+"country": "GB",
+"lat": 53.4808,
+"lng": -2.2426,
+"km": 14.0
+},
+{
+"key": "milton-keynes",
+"country": "GB",
+"lat": 52.0406,
+"lng": -0.7594,
+"km": 8.0
+},
+{
+"key": "newcastle",
+"country": "GB",
+"lat": 54.9783,
+"lng": -1.6178,
+"km": 10.0
+},
+{
+"key": "nottingham",
+"country": "GB",
+"lat": 52.9548,
+"lng": -1.1581,
+"km": 10.0
+},
+{
+"key": "oxford",
+"country": "GB",
+"lat": 51.752,
+"lng": -1.2577,
+"km": 6.0
+},
+{
+"key": "peterborough-uk",
+"country": "GB",
+"lat": 52.5695,
+"lng": -0.2405,
+"km": 8.0
+},
+{
+"key": "preston",
+"country": "GB",
+"lat": 53.7632,
+"lng": -2.7031,
+"km": 8.0
+},
+{
+"key": "reading",
+"country": "GB",
+"lat": 51.4543,
+"lng": -0.9781,
+"km": 8.0
+},
+{
+"key": "rochdale",
+"country": "GB",
+"lat": 53.58,
+"lng": -2.14,
+"km": 8.0
+},
+{
+"key": "sheffield",
+"country": "GB",
+"lat": 53.3811,
+"lng": -1.4701,
+"km": 10.0
+},
+{
+"key": "slough",
+"country": "GB",
+"lat": 51.5105,
+"lng": -0.595,
+"km": 8.0
+},
+{
+"key": "southampton",
+"country": "GB",
+"lat": 50.9097,
+"lng": -1.4044,
+"km": 8.0
+},
+{
+"key": "stoke",
+"country": "GB",
+"lat": 53.0027,
+"lng": -2.1794,
+"km": 8.0
+},
+{
+"key": "swansea",
+"country": "GB",
+"lat": 51.6214,
+"lng": -3.9436,
+"km": 6.0
+},
+{
+"key": "wolverhampton",
+"country": "GB",
+"lat": 52.5862,
+"lng": -2.1288,
+"km": 8.0
+},
+{
+"key": "tbilisi",
+"country": "GE",
+"lat": 41.7151,
+"lng": 44.8271,
+"km": 10.0
+},
+{
+"key": "accra",
+"country": "GH",
+"lat": 5.6037,
+"lng": -0.187,
+"km": 12.0
+},
+{
+"key": "athens",
+"country": "GR",
+"lat": 37.9838,
+"lng": 23.7275,
+"km": 12.0
+},
+{
+"key": "thessaloniki",
+"country": "GR",
+"lat": 40.6401,
+"lng": 22.9444,
+"km": 8.0
+},
+{
+"key": "georgetown",
+"country": "GY",
+"lat": 6.8013,
+"lng": -58.1551,
+"km": 8.0
+},
+{
+"key": "hong-kong",
+"country": "HK",
+"lat": 22.3193,
+"lng": 114.1694,
+"km": 15.0
+},
+{
+"key": "zagreb",
+"country": "HR",
+"lat": 45.815,
+"lng": 15.9819,
+"km": 8.0
+},
+{
+"key": "budapest",
+"country": "HU",
+"lat": 47.4979,
+"lng": 19.0402,
+"km": 12.0
+},
+{
+"key": "cork",
+"country": "IE",
+"lat": 51.8985,
+"lng": -8.4756,
+"km": 8.0
+},
+{
+"key": "dublin",
+"country": "IE",
+"lat": 53.3498,
+"lng": -6.2603,
+"km": 15.0
+},
+{
+"key": "ahmedabad",
+"country": "IN",
+"lat": 23.0225,
+"lng": 72.5714,
+"km": 12.0
+},
+{
+"key": "bangalore",
+"country": "IN",
+"lat": 12.9716,
+"lng": 77.5946,
+"km": 15.0
+},
+{
+"key": "chennai",
+"country": "IN",
+"lat": 13.0827,
+"lng": 80.2707,
+"km": 15.0
+},
+{
+"key": "delhi",
+"country": "IN",
+"lat": 28.6139,
+"lng": 77.209,
+"km": 15.0
+},
+{
+"key": "goa",
+"country": "IN",
+"lat": 15.4909,
+"lng": 73.8278,
+"km": 10.0
+},
+{
+"key": "hyderabad-in",
+"country": "IN",
+"lat": 17.385,
+"lng": 78.4867,
+"km": 15.0
+},
+{
+"key": "jaipur",
+"country": "IN",
+"lat": 26.9124,
+"lng": 75.7873,
+"km": 10.0
+},
+{
+"key": "kochi",
+"country": "IN",
+"lat": 9.9312,
+"lng": 76.2673,
+"km": 10.0
+},
+{
+"key": "kolkata",
+"country": "IN",
+"lat": 22.5726,
+"lng": 88.3639,
+"km": 15.0
+},
+{
+"key": "lucknow",
+"country": "IN",
+"lat": 26.8467,
+"lng": 80.9462,
+"km": 15.0
+},
+{
+"key": "mumbai",
+"country": "IN",
+"lat": 19.076,
+"lng": 72.8777,
+"km": 15.0
+},
+{
+"key": "pune",
+"country": "IN",
+"lat": 18.5204,
+"lng": 73.8567,
+"km": 12.0
+},
+{
+"key": "reykjavik",
+"country": "IS",
+"lat": 64.1466,
+"lng": -21.9426,
+"km": 8.0
+},
+{
+"key": "bologna",
+"country": "IT",
+"lat": 44.4949,
+"lng": 11.3426,
+"km": 8.0
+},
+{
+"key": "florence",
+"country": "IT",
+"lat": 43.7696,
+"lng": 11.2558,
+"km": 8.0
+},
+{
+"key": "milan",
+"country": "IT",
+"lat": 45.4642,
+"lng": 9.19,
+"km": 15.0
+},
+{
+"key": "naples",
+"country": "IT",
+"lat": 40.8518,
+"lng": 14.2681,
+"km": 10.0
+},
+{
+"key": "rome",
+"country": "IT",
+"lat": 41.9028,
+"lng": 12.4964,
+"km": 15.0
+},
+{
+"key": "turin",
+"country": "IT",
+"lat": 45.0703,
+"lng": 7.6869,
+"km": 10.0
+},
+{
+"key": "venice",
+"country": "IT",
+"lat": 45.4408,
+"lng": 12.3155,
+"km": 8.0
+},
+{
+"key": "fukuoka",
+"country": "JP",
+"lat": 33.5902,
+"lng": 130.4017,
+"km": 10.0
+},
+{
+"key": "hiroshima",
+"country": "JP",
+"lat": 34.3853,
+"lng": 132.4553,
+"km": 8.0
+},
+{
+"key": "kobe",
+"country": "JP",
+"lat": 34.6901,
+"lng": 135.1955,
+"km": 8.0
+},
+{
+"key": "kyoto",
+"country": "JP",
+"lat": 35.0116,
+"lng": 135.7681,
+"km": 12.0
+},
+{
+"key": "nagoya",
+"country": "JP",
+"lat": 35.1815,
+"lng": 136.9066,
+"km": 12.0
+},
+{
+"key": "naha",
+"country": "JP",
+"lat": 26.2124,
+"lng": 127.6809,
+"km": 8.0
+},
+{
+"key": "osaka",
+"country": "JP",
+"lat": 34.6937,
+"lng": 135.5023,
+"km": 15.0
+},
+{
+"key": "sapporo",
+"country": "JP",
+"lat": 43.0618,
+"lng": 141.3545,
+"km": 10.0
+},
+{
+"key": "tokyo",
+"country": "JP",
+"lat": 35.6762,
+"lng": 139.6503,
+"km": 25.0
+},
+{
+"key": "yokohama",
+"country": "JP",
+"lat": 35.4437,
+"lng": 139.638,
+"km": 10.0
+},
+{
+"key": "mombasa",
+"country": "KE",
+"lat": -4.0435,
+"lng": 39.6682,
+"km": 10.0
+},
+{
+"key": "nairobi",
+"country": "KE",
+"lat": -1.2921,
+"lng": 36.8219,
+"km": 15.0
+},
+{
+"key": "phnom-penh",
+"country": "KH",
+"lat": 11.5564,
+"lng": 104.9282,
+"km": 10.0
+},
+{
+"key": "siem-reap",
+"country": "KH",
+"lat": 13.3671,
+"lng": 103.8448,
+"km": 6.0
+},
+{
+"key": "busan",
+"country": "KR",
+"lat": 35.1796,
+"lng": 129.0756,
+"km": 15.0
+},
+{
+"key": "incheon",
+"country": "KR",
+"lat": 37.4563,
+"lng": 126.7052,
+"km": 10.0
+},
+{
+"key": "jeju",
+"country": "KR",
+"lat": 33.4996,
+"lng": 126.5312,
+"km": 10.0
+},
+{
+"key": "seoul",
+"country": "KR",
+"lat": 37.5665,
+"lng": 126.978,
+"km": 15.0
+},
+{
+"key": "colombo",
+"country": "LK",
+"lat": 6.9271,
+"lng": 79.8612,
+"km": 12.0
+},
+{
+"key": "luxembourg",
+"country": "LU",
+"lat": 49.6116,
+"lng": 6.1319,
+"km": 8.0
+},
+{
+"key": "macau",
+"country": "MO",
+"lat": 22.1987,
+"lng": 113.5439,
+"km": 6.0
+},
+{
+"key": "valletta",
+"country": "MT",
+"lat": 35.8989,
+"lng": 14.5146,
+"km": 8.0
+},
+{
+"key": "port-louis",
+"country": "MU",
+"lat": -20.1609,
+"lng": 57.5012,
+"km": 10.0
+},
+{
+"key": "cancun",
+"country": "MX",
+"lat": 21.1619,
+"lng": -86.8515,
+"km": 10.0
+},
+{
+"key": "mexico-city",
+"country": "MX",
+"lat": 19.4326,
+"lng": -99.1332,
+"km": 15.0
+},
+{
+"key": "maputo",
+"country": "MZ",
+"lat": -25.9692,
+"lng": 32.5732,
+"km": 8.0
+},
+{
+"key": "abuja",
+"country": "NG",
+"lat": 9.0765,
+"lng": 7.3986,
+"km": 12.0
+},
+{
+"key": "lagos",
+"country": "NG",
+"lat": 6.5244,
+"lng": 3.3792,
+"km": 15.0
+},
+{
+"key": "amsterdam",
+"country": "NL",
+"lat": 52.3676,
+"lng": 4.9041,
+"km": 15.0
+},
+{
+"key": "eindhoven",
+"country": "NL",
+"lat": 51.4416,
+"lng": 5.4697,
+"km": 8.0
+},
+{
+"key": "rotterdam",
+"country": "NL",
+"lat": 51.9244,
+"lng": 4.4777,
+"km": 12.0
+},
+{
+"key": "the-hague",
+"country": "NL",
+"lat": 52.0705,
+"lng": 4.3007,
+"km": 10.0
+},
+{
+"key": "utrecht",
+"country": "NL",
+"lat": 52.0907,
+"lng": 5.1214,
+"km": 10.0
+},
+{
+"key": "oslo",
+"country": "NO",
+"lat": 59.9139,
+"lng": 10.7522,
+"km": 12.0
+},
+{
+"key": "kathmandu",
+"country": "NP",
+"lat": 27.7172,
+"lng": 85.324,
+"km": 10.0
+},
+{
+"key": "auckland",
+"country": "NZ",
+"lat": -36.8485,
+"lng": 174.7633,
+"km": 20.0
+},
+{
+"key": "christchurch",
+"country": "NZ",
+"lat": -43.5321,
+"lng": 172.6362,
+"km": 10.0
+},
+{
+"key": "hamilton-nz",
+"country": "NZ",
+"lat": -37.787,
+"lng": 175.2793,
+"km": 8.0
+},
+{
+"key": "wellington",
+"country": "NZ",
+"lat": -41.2865,
+"lng": 174.7762,
+"km": 10.0
+},
+{
+"key": "panama-city",
+"country": "PA",
+"lat": 8.9824,
+"lng": -79.5199,
+"km": 10.0
+},
+{
+"key": "lima",
+"country": "PE",
+"lat": -12.0464,
+"lng": -77.0428,
+"km": 12.0
+},
+{
+"key": "cebu",
+"country": "PH",
+"lat": 10.3157,
+"lng": 123.8854,
+"km": 10.0
+},
+{
+"key": "manila",
+"country": "PH",
+"lat": 14.5995,
+"lng": 120.9842,
+"km": 15.0
+},
+{
+"key": "krakow",
+"country": "PL",
+"lat": 50.0647,
+"lng": 19.945,
+"km": 8.0
+},
+{
+"key": "warsaw",
+"country": "PL",
+"lat": 52.2297,
+"lng": 21.0122,
+"km": 12.0
+},
+{
+"key": "lisbon",
+"country": "PT",
+"lat": 38.7223,
+"lng": -9.1393,
+"km": 12.0
+},
+{
+"key": "porto",
+"country": "PT",
+"lat": 41.1579,
+"lng": -8.6291,
+"km": 10.0
+},
+{
+"key": "bucharest",
+"country": "RO",
+"lat": 44.4268,
+"lng": 26.1025,
+"km": 12.0
+},
+{
+"key": "belgrade",
+"country": "RS",
+"lat": 44.7866,
+"lng": 20.4489,
+"km": 10.0
+},
+{
+"key": "moscow",
+"country": "RU",
+"lat": 55.7558,
+"lng": 37.6173,
+"km": 20.0
+},
+{
+"key": "st-petersburg",
+"country": "RU",
+"lat": 59.9311,
+"lng": 30.3609,
+"km": 12.0
+},
+{
+"key": "kigali",
+"country": "RW",
+"lat": -1.9441,
+"lng": 30.0619,
+"km": 8.0
+},
+{
+"key": "gothenburg",
+"country": "SE",
+"lat": 57.7089,
+"lng": 11.9746,
+"km": 10.0
+},
+{
+"key": "malmo",
+"country": "SE",
+"lat": 55.605,
+"lng": 13.0038,
+"km": 10.0
+},
+{
+"key": "stockholm",
+"country": "SE",
+"lat": 59.3293,
+"lng": 18.0686,
+"km": 15.0
+},
+{
+"key": "singapore",
+"country": "SG",
+"lat": 1.3521,
+"lng": 103.8198,
+"km": 15.0
+},
+{
+"key": "ljubljana",
+"country": "SI",
+"lat": 46.0569,
+"lng": 14.5058,
+"km": 6.0
+},
+{
+"key": "paramaribo",
+"country": "SR",
+"lat": 5.852,
+"lng": -55.2038,
+"km": 8.0
+},
+{
+"key": "bangkok",
+"country": "TH",
+"lat": 13.7563,
+"lng": 100.5018,
+"km": 15.0
+},
+{
+"key": "chiang-mai",
+"country": "TH",
+"lat": 18.7883,
+"lng": 98.9853,
+"km": 10.0
+},
+{
+"key": "hat-yai",
+"country": "TH",
+"lat": 7.0084,
+"lng": 100.4747,
+"km": 8.0
+},
+{
+"key": "pattaya",
+"country": "TH",
+"lat": 12.9236,
+"lng": 100.8825,
+"km": 8.0
+},
+{
+"key": "phuket",
+"country": "TH",
+"lat": 7.8804,
+"lng": 98.3923,
+"km": 15.0
+},
+{
+"key": "port-of-spain",
+"country": "TT",
+"lat": 10.6549,
+"lng": -61.5019,
+"km": 10.0
+},
+{
+"key": "taipei",
+"country": "TW",
+"lat": 25.033,
+"lng": 121.5654,
+"km": 12.0
+},
+{
+"key": "dar-es-salaam",
+"country": "TZ",
+"lat": -6.7924,
+"lng": 39.2083,
+"km": 12.0
+},
+{
+"key": "kampala",
+"country": "UG",
+"lat": 0.3476,
+"lng": 32.5825,
+"km": 10.0
+},
+{
+"key": "albuquerque",
+"country": "US",
+"lat": 35.0844,
+"lng": -106.6504,
+"km": 12.0
+},
+{
+"key": "anaheim",
+"country": "US",
+"lat": 33.8366,
+"lng": -117.9143,
+"km": 15.0
+},
+{
+"key": "ann-arbor",
+"country": "US",
+"lat": 42.2808,
+"lng": -83.743,
+"km": 8.0
+},
+{
+"key": "atlanta",
+"country": "US",
+"lat": 33.749,
+"lng": -84.388,
+"km": 25.0
+},
+{
+"key": "austin",
+"country": "US",
+"lat": 30.2672,
+"lng": -97.7431,
+"km": 15.0
+},
+{
+"key": "baltimore",
+"country": "US",
+"lat": 39.2904,
+"lng": -76.6122,
+"km": 15.0
+},
+{
+"key": "bay-area",
+"country": "US",
+"lat": 37.5485,
+"lng": -121.9886,
+"km": 15.0
+},
+{
+"key": "boston",
+"country": "US",
+"lat": 42.3601,
+"lng": -71.0589,
+"km": 15.0
+},
+{
+"key": "bridgeview",
+"country": "US",
+"lat": 41.75,
+"lng": -87.8045,
+"km": 10.0
+},
+{
+"key": "bronx",
+"country": "US",
+"lat": 40.8448,
+"lng": -73.8648,
+"km": 8.0
+},
+{
+"key": "buffalo",
+"country": "US",
+"lat": 42.8864,
+"lng": -78.8784,
+"km": 12.0
+},
+{
+"key": "charlotte",
+"country": "US",
+"lat": 35.2271,
+"lng": -80.8431,
+"km": 15.0
+},
+{
+"key": "chicago",
+"country": "US",
+"lat": 41.8781,
+"lng": -87.6298,
+"km": 15.0
+},
+{
+"key": "cincinnati",
+"country": "US",
+"lat": 39.1031,
+"lng": -84.512,
+"km": 12.0
+},
+{
+"key": "cleveland",
+"country": "US",
+"lat": 41.4993,
+"lng": -81.6944,
+"km": 15.0
+},
+{
+"key": "columbus-oh",
+"country": "US",
+"lat": 39.9612,
+"lng": -82.9988,
+"km": 15.0
+},
+{
+"key": "dallas",
+"country": "US",
+"lat": 32.7767,
+"lng": -96.797,
+"km": 30.0
+},
+{
+"key": "dearborn",
+"country": "US",
+"lat": 42.3223,
+"lng": -83.1763,
+"km": 12.0
+},
+{
+"key": "denver",
+"country": "US",
+"lat": 39.7392,
+"lng": -104.9903,
+"km": 15.0
+},
+{
+"key": "fairfax",
+"country": "US",
+"lat": 38.8462,
+"lng": -77.3064,
+"km": 15.0
+},
+{
+"key": "hamtramck",
+"country": "US",
+"lat": 42.3928,
+"lng": -83.0496,
+"km": 8.0
+},
+{
+"key": "hartford",
+"country": "US",
+"lat": 41.7658,
+"lng": -72.6734,
+"km": 12.0
+},
+{
+"key": "honolulu",
+"country": "US",
+"lat": 21.3069,
+"lng": -157.8583,
+"km": 10.0
+},
+{
+"key": "houston",
+"country": "US",
+"lat": 29.7604,
+"lng": -95.3698,
+"km": 15.0
+},
+{
+"key": "indianapolis",
+"country": "US",
+"lat": 39.7684,
+"lng": -86.1581,
+"km": 15.0
+},
+{
+"key": "irvine",
+"country": "US",
+"lat": 33.6846,
+"lng": -117.8265,
+"km": 10.0
+},
+{
+"key": "jacksonville",
+"country": "US",
+"lat": 30.3322,
+"lng": -81.6557,
+"km": 15.0
+},
+{
+"key": "kansas-city",
+"country": "US",
+"lat": 39.0997,
+"lng": -94.5786,
+"km": 15.0
+},
+{
+"key": "katy",
+"country": "US",
+"lat": 29.7858,
+"lng": -95.8245,
+"km": 10.0
+},
+{
+"key": "las-vegas",
+"country": "US",
+"lat": 36.1699,
+"lng": -115.1398,
+"km": 15.0
+},
+{
+"key": "los-angeles",
+"country": "US",
+"lat": 34.0522,
+"lng": -118.2437,
+"km": 15.0
+},
+{
+"key": "louisville",
+"country": "US",
+"lat": 38.2527,
+"lng": -85.7585,
+"km": 12.0
+},
+{
+"key": "memphis",
+"country": "US",
+"lat": 35.1495,
+"lng": -90.049,
+"km": 12.0
+},
+{
+"key": "miami",
+"country": "US",
+"lat": 25.7617,
+"lng": -80.1918,
+"km": 15.0
+},
+{
+"key": "milwaukee",
+"country": "US",
+"lat": 43.0389,
+"lng": -87.9065,
+"km": 12.0
+},
+{
+"key": "minneapolis",
+"country": "US",
+"lat": 44.9778,
+"lng": -93.265,
+"km": 15.0
+},
+{
+"key": "nashville",
+"country": "US",
+"lat": 36.1627,
+"lng": -86.7816,
+"km": 15.0
+},
+{
+"key": "new-orleans",
+"country": "US",
+"lat": 29.9511,
+"lng": -90.0715,
+"km": 12.0
+},
+{
+"key": "new-york",
+"country": "US",
+"lat": 40.7128,
+"lng": -74.006,
+"km": 15.0
+},
+{
+"key": "omaha",
+"country": "US",
+"lat": 41.2565,
+"lng": -95.9345,
+"km": 12.0
+},
+{
+"key": "orlando",
+"country": "US",
+"lat": 28.5384,
+"lng": -81.3789,
+"km": 15.0
+},
+{
+"key": "paterson",
+"country": "US",
+"lat": 40.9168,
+"lng": -74.1718,
+"km": 10.0
+},
+{
+"key": "philadelphia",
+"country": "US",
+"lat": 39.9526,
+"lng": -75.1652,
+"km": 15.0
+},
+{
+"key": "phoenix",
+"country": "US",
+"lat": 33.4484,
+"lng": -112.074,
+"km": 20.0
+},
+{
+"key": "pittsburgh",
+"country": "US",
+"lat": 40.4406,
+"lng": -79.9959,
+"km": 12.0
+},
+{
+"key": "portland-or",
+"country": "US",
+"lat": 45.5152,
+"lng": -122.6784,
+"km": 15.0
+},
+{
+"key": "queens",
+"country": "US",
+"lat": 40.7282,
+"lng": -73.7949,
+"km": 10.0
+},
+{
+"key": "raleigh",
+"country": "US",
+"lat": 35.7796,
+"lng": -78.6382,
+"km": 15.0
+},
+{
+"key": "richmond-va",
+"country": "US",
+"lat": 37.5407,
+"lng": -77.436,
+"km": 12.0
+},
+{
+"key": "sacramento",
+"country": "US",
+"lat": 38.5816,
+"lng": -121.4944,
+"km": 15.0
+},
+{
+"key": "salt-lake-city",
+"country": "US",
+"lat": 40.7608,
+"lng": -111.891,
+"km": 12.0
+},
+{
+"key": "san-antonio",
+"country": "US",
+"lat": 29.4241,
+"lng": -98.4936,
+"km": 15.0
+},
+{
+"key": "san-diego",
+"country": "US",
+"lat": 32.7157,
+"lng": -117.1611,
+"km": 15.0
+},
+{
+"key": "san-francisco",
+"country": "US",
+"lat": 37.7749,
+"lng": -122.4194,
+"km": 12.0
+},
+{
+"key": "san-jose",
+"country": "US",
+"lat": 37.3382,
+"lng": -121.8863,
+"km": 12.0
+},
+{
+"key": "schaumburg",
+"country": "US",
+"lat": 42.0334,
+"lng": -88.0834,
+"km": 10.0
+},
+{
+"key": "seattle",
+"country": "US",
+"lat": 47.6062,
+"lng": -122.3321,
+"km": 15.0
+},
+{
+"key": "st-louis",
+"country": "US",
+"lat": 38.627,
+"lng": -90.1994,
+"km": 15.0
+},
+{
+"key": "sugar-land",
+"country": "US",
+"lat": 29.6197,
+"lng": -95.6349,
+"km": 12.0
+},
+{
+"key": "tampa",
+"country": "US",
+"lat": 27.9506,
+"lng": -82.4572,
+"km": 15.0
+},
+{
+"key": "toledo",
+"country": "US",
+"lat": 41.6528,
+"lng": -83.5379,
+"km": 10.0
+},
+{
+"key": "washington-dc",
+"country": "US",
+"lat": 38.9072,
+"lng": -77.0369,
+"km": 15.0
+},
+{
+"key": "da-nang",
+"country": "VN",
+"lat": 16.0544,
+"lng": 108.2022,
+"km": 8.0
+},
+{
+"key": "hanoi",
+"country": "VN",
+"lat": 21.0278,
+"lng": 105.8342,
+"km": 12.0
+},
+{
+"key": "ho-chi-minh",
+"country": "VN",
+"lat": 10.8231,
+"lng": 106.6297,
+"km": 12.0
+},
+{
+"key": "cape-town",
+"country": "ZA",
+"lat": -33.9249,
+"lng": 18.4241,
+"km": 15.0
+},
+{
+"key": "durban",
+"country": "ZA",
+"lat": -29.8587,
+"lng": 31.0218,
+"km": 15.0
+},
+{
+"key": "gqeberha",
+"country": "ZA",
+"lat": -33.9608,
+"lng": 25.6022,
+"km": 10.0
+},
+{
+"key": "johannesburg",
+"country": "ZA",
+"lat": -26.2041,
+"lng": 28.0473,
+"km": 15.0
+},
+{
+"key": "pretoria",
+"country": "ZA",
+"lat": -25.7479,
+"lng": 28.2293,
+"km": 12.0
+}
+]

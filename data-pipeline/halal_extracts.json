@@ -1,0 +1,269 @@
+{
+ "_about": "Geofabrik extracts (download.geofabrik.de/<path>-latest.osm.pbf) for each country with Adhanest halal import areas, split into groups that run as separate jobs. A country with several files (US states, Canadian provinces) is written only when every one of its files downloaded. Hong Kong, Macau and Trinidad have no separate file there and stay on the Overpass refresh.",
+ "groups": {
+  "uk-ireland-iberia": {
+   "GB": [
+    "europe/great-britain",
+    "europe/ireland-and-northern-ireland"
+   ],
+   "IE": [
+    "europe/ireland-and-northern-ireland"
+   ],
+   "ES": [
+    "europe/spain"
+   ],
+   "PT": [
+    "europe/portugal"
+   ]
+  },
+  "italy-alps": {
+   "IT": [
+    "europe/italy"
+   ],
+   "CH": [
+    "europe/switzerland"
+   ],
+   "AT": [
+    "europe/austria"
+   ],
+   "MT": [
+    "europe/malta"
+   ],
+   "SI": [
+    "europe/slovenia"
+   ],
+   "HR": [
+    "europe/croatia"
+   ]
+  },
+  "france-benelux": {
+   "FR": [
+    "europe/france"
+   ],
+   "BE": [
+    "europe/belgium"
+   ],
+   "NL": [
+    "europe/netherlands"
+   ],
+   "LU": [
+    "europe/luxembourg"
+   ]
+  },
+  "germany-denmark": {
+   "DE": [
+    "europe/germany"
+   ],
+   "DK": [
+    "europe/denmark"
+   ]
+  },
+  "north-east-europe": {
+   "SE": [
+    "europe/sweden"
+   ],
+   "NO": [
+    "europe/norway"
+   ],
+   "FI": [
+    "europe/finland"
+   ],
+   "IS": [
+    "europe/iceland"
+   ],
+   "PL": [
+    "europe/poland"
+   ],
+   "CZ": [
+    "europe/czech-republic"
+   ],
+   "HU": [
+    "europe/hungary"
+   ],
+   "RS": [
+    "europe/serbia"
+   ],
+   "RO": [
+    "europe/romania"
+   ],
+   "BG": [
+    "europe/bulgaria"
+   ],
+   "GR": [
+    "europe/greece"
+   ],
+   "CY": [
+    "europe/cyprus"
+   ],
+   "GE": [
+    "europe/georgia"
+   ],
+   "RU": [
+    "russia/central-fed-district",
+    "russia/northwestern-fed-district"
+   ]
+  },
+  "oceania-east-asia": {
+   "AU": [
+    "australia-oceania/australia"
+   ],
+   "NZ": [
+    "australia-oceania/new-zealand"
+   ],
+   "FJ": [
+    "australia-oceania/fiji"
+   ],
+   "JP": [
+    "asia/japan"
+   ],
+   "KR": [
+    "asia/south-korea"
+   ],
+   "TW": [
+    "asia/taiwan"
+   ]
+  },
+  "south-asia-south-east-asia": {
+   "IN": [
+    "asia/india"
+   ],
+   "LK": [
+    "asia/sri-lanka"
+   ],
+   "NP": [
+    "asia/nepal"
+   ],
+   "TH": [
+    "asia/thailand"
+   ],
+   "VN": [
+    "asia/vietnam"
+   ],
+   "KH": [
+    "asia/cambodia"
+   ],
+   "PH": [
+    "asia/philippines"
+   ],
+   "CN": [
+    "asia/china"
+   ],
+   "SG": [
+    "asia/malaysia-singapore-brunei"
+   ]
+  },
+  "latin-america-africa": {
+   "BR": [
+    "south-america/brazil"
+   ],
+   "AR": [
+    "south-america/argentina"
+   ],
+   "CL": [
+    "south-america/chile"
+   ],
+   "CO": [
+    "south-america/colombia"
+   ],
+   "PE": [
+    "south-america/peru"
+   ],
+   "SR": [
+    "south-america/suriname"
+   ],
+   "GY": [
+    "south-america/guyana"
+   ],
+   "MX": [
+    "north-america/mexico"
+   ],
+   "PA": [
+    "central-america/panama"
+   ],
+   "ZA": [
+    "africa/south-africa"
+   ],
+   "KE": [
+    "africa/kenya"
+   ],
+   "TZ": [
+    "africa/tanzania"
+   ],
+   "UG": [
+    "africa/uganda"
+   ],
+   "NG": [
+    "africa/nigeria"
+   ],
+   "GH": [
+    "africa/ghana"
+   ],
+   "ET": [
+    "africa/ethiopia"
+   ],
+   "CI": [
+    "africa/ivory-coast"
+   ],
+   "MZ": [
+    "africa/mozambique"
+   ],
+   "RW": [
+    "africa/rwanda"
+   ],
+   "MU": [
+    "africa/mauritius"
+   ]
+  },
+  "united-states": {
+   "US": [
+    "north-america/us/new-mexico",
+    "north-america/us/california",
+    "north-america/us/michigan",
+    "north-america/us/georgia",
+    "north-america/us/texas",
+    "north-america/us/maryland",
+    "north-america/us/massachusetts",
+    "north-america/us/illinois",
+    "north-america/us/new-york",
+    "north-america/us/new-jersey",
+    "north-america/us/north-carolina",
+    "north-america/us/ohio",
+    "north-america/us/colorado",
+    "north-america/us/virginia",
+    "north-america/us/district-of-columbia",
+    "north-america/us/connecticut",
+    "north-america/us/hawaii",
+    "north-america/us/indiana",
+    "north-america/us/florida",
+    "north-america/us/missouri",
+    "north-america/us/kansas",
+    "north-america/us/nevada",
+    "north-america/us/kentucky",
+    "north-america/us/tennessee",
+    "north-america/us/wisconsin",
+    "north-america/us/minnesota",
+    "north-america/us/louisiana",
+    "north-america/us/nebraska",
+    "north-america/us/pennsylvania",
+    "north-america/us/arizona",
+    "north-america/us/oregon",
+    "north-america/us/washington",
+    "north-america/us/utah"
+   ]
+  },
+  "canada": {
+   "CA": [
+    "north-america/canada/ontario",
+    "north-america/canada/quebec",
+    "north-america/canada/british-columbia",
+    "north-america/canada/alberta",
+    "north-america/canada/saskatchewan",
+    "north-america/canada/manitoba",
+    "north-america/canada/nova-scotia",
+    "north-america/canada/new-brunswick",
+    "north-america/canada/newfoundland-and-labrador",
+    "north-america/canada/prince-edward-island"
+   ]
+  }
+ }
+}

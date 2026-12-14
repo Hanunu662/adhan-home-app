@@ -16,7 +16,7 @@ Writes out/ocr/<sha1 of the url>.json:
   {"url", "read": ISO time, "sha256", "engine", "pages": [{"words": [{"s", "x", "y", "w"}]}]}
 Coordinates are scaled to a 612-wide page with y going up, like a PDF page, so pdfgrid.readGrid can use them as is.
 """
-import argparse, datetime, hashlib, io, json, pathlib, subprocess, sys, tempfile, time, urllib.parse, urllib.request, urllib.robotparser
+import argparse, datetime, hashlib, io, json, pathlib, re, subprocess, sys, tempfile, time, urllib.parse, urllib.request, urllib.robotparser
 
 UA = 'AdhanestBot/1.0 (+https://hanunu662.github.io/adhan-home-app/; reads mosque timetables)'
 MAX_BYTES = 8 * 1024 * 1024
@@ -132,13 +132,41 @@ def render_words(browser, url):
     read too, placed where the frame sits on the page, the way a visitor sees them."""
     page = browser.new_page(user_agent=UA, viewport={'width': 1280, 'height': 1600})
     try:
-        resp = page.goto(url, wait_until='networkidle', timeout=45000)
+        resp = page.goto(url, wait_until='domcontentloaded', timeout=45000)
         if resp is not None and resp.status >= 400:
             raise ValueError(f'answered {resp.status}')
+        # Quiet network if it comes; a page with something that never finishes loading is read anyway.
+        try:
+            page.wait_for_load_state('networkidle', timeout=20000)
+        except Exception:
+            pass
+
+        # Frames worth reading: real pages that finished loading (ads and trackers are skipped, and a frame that never
+        # loads is never waited on, since a script run in it would wait with no time limit).
+        SKIP = re.compile(r'doubleclick|googlesyndication|google-analytics|googletagmanager|facebook|twitter|youtube|vimeo|recaptcha|stripe|paypal|donorbox|hotjar|maps\.google', re.I)
+        ready, bad = set(), set()
+
+        def frames():
+            out_f = []
+            for f in page.frames[:12]:
+                if f == page.main_frame:
+                    out_f.append(f)
+                    continue
+                if f in bad or f.is_detached() or not f.url.startswith(('http://', 'https://')) or SKIP.search(f.url):
+                    continue
+                if f not in ready:
+                    try:
+                        f.wait_for_load_state('domcontentloaded', timeout=4000)
+                        ready.add(f)
+                    except Exception:
+                        bad.add(f)  # never waited on twice
+                        continue
+                out_f.append(f)
+            return out_f
 
         def times_shown():
             n = 0
-            for f in page.frames:
+            for f in frames():
                 try:
                     n += f.evaluate(TIMES_JS)
                 except Exception:
@@ -153,7 +181,7 @@ def render_words(browser, url):
         page.wait_for_timeout(1500)
         got = page.evaluate(RENDER_JS)
         words = list(got['words'])
-        for f in page.frames:
+        for f in frames():
             if f == page.main_frame:
                 continue
             try:

@@ -37,18 +37,22 @@ def main():
     group = json.loads((HERE / 'halal_extracts.json').read_text())['groups'][a.group]
     work = pathlib.Path(a.work)
     work.mkdir(parents=True, exist_ok=True)
-    got, files = [], []
+    got, files, whole = [], [], []
     for country, paths in group.items():
         small = [fetch(p, work) for p in paths]
         if all(small):
             got.append(country)
             files += [str(s) for s in small if str(s) not in files]
+            # A file that covers more than one country (malaysia-singapore-brunei) isn't written as one country.
+            shared = any(str(s) in [str(x) for c2, ps in group.items() if c2 != country for x in (work / (p.replace('/', '_') + '.halal.osm.pbf') for p in ps)] for s in small)
+            if not shared:
+                whole += [f'{country}={s}' for s in small]
         else:
             print(f'{country}: skipped, a file could not be downloaded', file=sys.stderr)
     if not got:
         sys.exit('nothing downloaded')
     sys.argv = ['halal_regional.py', '--areas', str(HERE / 'halal_areas.json'), '--countries', ','.join(got), '--out', a.out,
-                '--source', f'Geofabrik extracts, group {a.group}', *files]
+                '--source', f'Geofabrik extracts, group {a.group}', *[x for w in whole for x in ('--whole', w)], *files]
     sys.path.insert(0, str(HERE))
     import halal_regional
     halal_regional.main()

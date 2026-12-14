@@ -70,6 +70,8 @@ def main(argv=None):
     ap.add_argument('--countries', required=True, help='comma-separated codes whose areas this run covers')
     ap.add_argument('--out', required=True)
     ap.add_argument('--source', default='Geofabrik regional extracts')
+    ap.add_argument('--whole', action='append', default=[], metavar='CC=FILE',
+                    help='also write <cc>-all.json with every place in this country\'s file(s), not only the city areas')
     ap.add_argument('files', nargs='+')
     a = ap.parse_args(argv)
 
@@ -78,11 +80,18 @@ def main(argv=None):
     if not areas:
         sys.exit(f'no import areas for {sorted(countries)}')
 
+    by_file = {}
+    for w in a.whole:
+        cc, _, f = w.partition('=')
+        by_file.setdefault(f, set()).add(cc.strip().upper())
+    whole = {}
     els, skipped, newest = {}, 0, None
     for f in a.files:
         h = Halal()
         h.apply_file(f, locations=True)
         els.update(h.els)
+        for cc in by_file.get(f, ()):
+            whole.setdefault(cc, {}).update(h.els)
         skipped += h.skipped
         stamp = osmium.io.Reader(f, osmium.osm.osm_entity_bits.NOTHING).header().get('osmosis_replication_timestamp')
         newest = max(filter(None, [newest, stamp])) if stamp else newest
@@ -102,6 +111,14 @@ def main(argv=None):
         }
         (out / f"{area['key']}.json").write_text(json.dumps(body, ensure_ascii=False, separators=(',', ':')))
         summary.append({'key': area['key'], 'country': area['country'], 'places': len(inside)})
+    # The whole country: places outside every city circle too (a town, a motorway services). The database keeps these
+    # under the area <cc>-all, which its refresh job never asks Overpass about (it's far too big for Overpass).
+    stamp = newest or datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
+    for cc, got in sorted(whole.items()):
+        every = sorted(got.values(), key=lambda e: (e['type'], e['id']))
+        body = {'version': 0.6, 'generator': f'Adhanest regional import ({a.source})', 'osm3s': {'timestamp_osm_base': stamp, 'copyright': COPYRIGHT}, 'elements': every}
+        (out / f"{cc.lower()}-all.json").write_text(json.dumps(body, ensure_ascii=False, separators=(',', ':')))
+        summary.append({'key': f'{cc.lower()}-all', 'country': cc, 'places': len(every)})
     (out / f"summary-{'-'.join(sorted(countries))[:60]}.json").write_text(json.dumps({'files': a.files, 'tagged': len(els), 'without_point': skipped, 'areas': summary}, indent=1))
     print(f'{len(areas)} areas written, {len(els)} places tagged halal in all, {skipped} skipped', file=sys.stderr)
 

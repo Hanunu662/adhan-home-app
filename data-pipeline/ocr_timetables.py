@@ -121,7 +121,12 @@ def render_words(browser, url):
         resp = page.goto(url, wait_until='networkidle', timeout=45000)
         if resp is not None and resp.status >= 400:
             raise ValueError(f'answered {resp.status}')
-        page.wait_for_timeout(2500)  # widgets often fill in a moment after the page settles
+        # Widgets often fill in their times a moment after the page settles: wait (up to 12 s) until a few times show.
+        try:
+            page.wait_for_function("() => ((document.body && document.body.innerText) || '').match(/\\b\\d{1,2}[:.]\\d{2}\\b/g)?.length >= 3", timeout=12000)
+        except Exception:
+            pass
+        page.wait_for_timeout(1500)
         got = page.evaluate(RENDER_JS)
     finally:
         page.close()

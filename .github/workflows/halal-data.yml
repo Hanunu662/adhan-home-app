@@ -5,6 +5,11 @@ name: Halal data (regional OpenStreetMap files)
 # halal_osm_ingest (same shape as an Overpass answer). Public data only; no secrets. ODbL: see the data README.
 on:
   workflow_dispatch:
+    inputs:
+      groups:
+        description: 'Only these groups, as a JSON list (for example ["germany-denmark"]). Empty: all.'
+        required: false
+        default: ''
   push:
     branches: [main]
     paths: ['data-pipeline/halal_regional.py', 'data-pipeline/halal_regional_run.py', 'data-pipeline/halal_extracts.json', 'data-pipeline/halal_areas.json', '.github/workflows/halal-data.yml']
@@ -23,7 +28,7 @@ jobs:
       fail-fast: false
       max-parallel: 4
       matrix:
-        group: [uk-ireland-iberia, italy-alps, france-benelux, germany-denmark, north-east-europe, oceania-east-asia, south-asia-south-east-asia, latin-america-africa, united-states, canada]
+        group: ${{ fromJSON(inputs.groups != '' && inputs.groups || '["uk-ireland-iberia","italy-alps","france-benelux","germany-denmark","north-east-europe","oceania-east-asia","south-asia-south-east-asia","latin-america-africa","united-states","canada"]') }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -55,7 +60,9 @@ jobs:
       - name: Publish to the halal-data branch
         run: |
           mkdir -p out/halal
-          find parts -name '*.json' -exec cp {} out/halal/ \;
+          # Keep what earlier runs published, so a group that fails this time (a download refused) keeps last week's files.
+          if git fetch -q origin halal-data 2>/dev/null; then git archive FETCH_HEAD halal | tar -x -C out; fi
+          if [ -d parts ]; then find parts -name '*.json' -exec cp {} out/halal/ \; ; fi
           python3 - <<'PY'
           import json, pathlib, datetime
           d = pathlib.Path('out/halal')

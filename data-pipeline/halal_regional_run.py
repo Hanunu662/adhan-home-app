@@ -17,7 +17,7 @@ def fetch(path, work):
         return small
     # curl -4: GitHub's runners have no IPv6 route, and Python's urllib gave up on Geofabrik's IPv6 address
     # ("Network is unreachable") on 14 Dec instead of falling back to IPv4.
-    r = subprocess.run(['curl', '-4', '-fsSL', '--retry', '3', '--retry-delay', '20', '--connect-timeout', '30', '-A', UA, '-o', str(big), url])
+    r = subprocess.run(['curl', '-4', '-fsSL', '--retry', '5', '--retry-delay', '45', '--retry-connrefused', '--connect-timeout', '30', '-A', UA, '-o', str(big), url])
     if r.returncode != 0 or not big.exists() or big.stat().st_size < 1024:
         print(f'{path}: download failed (curl exit {r.returncode})', file=sys.stderr)
         return None

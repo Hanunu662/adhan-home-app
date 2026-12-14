@@ -31,8 +31,8 @@ rows = con.execute(f"""
          websites[1] AS website, phones[1] AS phone,
          round(confidence, 3) AS confidence,
          operating_status,
-         list_transform(sources, s -> s.dataset) AS datasets,
-         list_transform(sources, s -> s.license) AS licences
+         list_transform(sources, lambda s: s.dataset) AS datasets,
+         list_transform(sources, lambda s: s.license) AS licences
   FROM read_parquet('{src}', hive_partitioning = 1)
   WHERE (taxonomy.primary = 'halal_restaurant' OR list_contains(taxonomy.alternates, 'halal_restaurant'))
     AND coalesce(operating_status, 'open') <> 'permanently_closed'

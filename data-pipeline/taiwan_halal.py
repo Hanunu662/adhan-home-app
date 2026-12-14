@@ -8,7 +8,7 @@ The certificates themselves come from the Chinese Muslim Association and other c
   python taiwan_halal.py geocode out/taiwan      adds lat/lng from OpenStreetMap's Nominatim, one address a
                                                  second, with a cache (places.json)
 """
-import csv, io, json, os, re, sys, time, urllib.parse, urllib.request
+import csv, io, json, os, re, sys, time, unicodedata, urllib.parse, urllib.request
 
 URL = 'https://media.taiwan.net.tw/od/05_IAD/%E7%A9%86%E6%96%AF%E6%9E%97%E5%8F%8B%E5%96%84%E9%A4%90%E5%BB%B3.csv'
 DATASET = 'https://data.gov.tw/dataset/41629'
@@ -100,5 +100,55 @@ def geocode(out):
     print(len(places), 'places,', sum(1 for p in places if p['_lat']), 'with a map point')
 
 
+TOURISM = {
+    'restaurants': 'https://media.taiwan.net.tw/XMLReleaseALL_public/restaurant_C_f.json',
+    'hotels': 'https://media.taiwan.net.tw/XMLReleaseALL_public/hotel_C_f.json',
+}
+
+
+def norm_addr(a: str) -> str:
+    a = unicodedata.normalize('NFKC', a or '').replace('台', '臺').replace(' ', '')
+    a = re.sub(r'^\d{3,6}', '', a)  # postcode in front
+    a = re.sub(r'(號).*$', r'\1', a)  # floor and room after the number
+    return a
+
+
+def match(out):
+    """Map points from the Tourism Administration's own restaurant and hotel databases (same agency, open data),
+    for places whose address matches one there exactly (after tidying 台/臺, postcodes and floors)."""
+    data = json.load(open(os.path.join(out, 'places.json')))
+    index = {}
+    for kind, url in TOURISM.items():
+        try:
+            raw = json.loads(decode(get(url, 90)))
+        except Exception as e:  # noqa: BLE001
+            print('could not read', kind, e)
+            continue
+        rows = raw.get('XML_Head', {}).get('Infos', {}).get('Info', []) if isinstance(raw, dict) else raw
+        n = 0
+        for r in rows if isinstance(rows, list) else []:
+            try:
+                x, y = float(r.get('Px')), float(r.get('Py'))
+            except (TypeError, ValueError):
+                continue
+            if not (119 < x < 123 and 21 < y < 26.5):
+                continue
+            key = norm_addr(r.get('Add', ''))
+            if key:
+                index.setdefault(key, (y, x, f"{kind}: {r.get('Name', '')}"))
+                n += 1
+        print(kind, n, 'with a point')
+    got = 0
+    for p in data['places']:
+        if p.get('_precision') == 'address':
+            continue
+        hit = index.get(norm_addr(col(p, '地址')))
+        if hit:
+            p['_lat'], p['_lng'], p['_matched'], p['_precision'] = hit[0], hit[1], hit[2], 'tourism-db'
+            got += 1
+    json.dump(data, open(os.path.join(out, 'places.json'), 'w'), ensure_ascii=False, indent=1)
+    print(got, 'places matched by address in the tourism databases;', sum(1 for p in data['places'] if p['_lat']), 'with a map point now')
+
+
 if __name__ == '__main__':
-    {'fetch': fetch, 'geocode': geocode}[sys.argv[1]](sys.argv[2])
+    {'fetch': fetch, 'geocode': geocode, 'match': match}[sys.argv[1]](sys.argv[2])

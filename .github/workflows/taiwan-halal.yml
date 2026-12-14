@@ -29,6 +29,8 @@ jobs:
         run: python3 -I data-pipeline/taiwan_halal.py fetch out/taiwan
       - name: Find each address on the map
         run: python3 -I data-pipeline/taiwan_halal.py geocode out/taiwan
+      - name: Map points from the Tourism Administration's restaurant and hotel databases
+        run: python3 -I data-pipeline/taiwan_halal.py match out/taiwan
       - name: Publish to the taiwan-halal branch
         run: |
           cat > out/README.md <<'MD'

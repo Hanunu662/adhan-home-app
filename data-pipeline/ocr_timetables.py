@@ -92,47 +92,88 @@ RENDER_JS = '''() => {
   const out = [];
   const W = Math.max(document.documentElement.scrollWidth, document.body ? document.body.scrollWidth : 0, 1);
   const H = Math.max(document.documentElement.scrollHeight, document.body ? document.body.scrollHeight : 0, 1);
-  const walk = document.createTreeWalker(document.body || document.documentElement, NodeFilter.SHOW_TEXT);
-  let node;
-  while ((node = walk.nextNode())) {
-    const el = node.parentElement;
-    if (!el || /^(SCRIPT|STYLE|NOSCRIPT|TEMPLATE)$/.test(el.tagName)) continue;
-    const st = getComputedStyle(el);
-    if (st.visibility === 'hidden' || st.display === 'none' || Number(st.opacity) === 0) continue;
-    const re = /\\S+/g;
-    let m;
-    while ((m = re.exec(node.textContent))) {
-      const r = document.createRange();
-      r.setStart(node, m.index);
-      r.setEnd(node, m.index + m[0].length);
-      const b = r.getBoundingClientRect();
-      if (!b.width || !b.height) continue;
-      out.push({ s: m[0], x: b.left + window.scrollX, y: b.top + window.scrollY + b.height / 2, w: b.width });
+  // Widgets that draw into a shadow root (web components) are walked too.
+  const roots = [document.body || document.documentElement];
+  for (let i = 0; i < roots.length && i < 200; i++) {
+    const walk = document.createTreeWalker(roots[i], NodeFilter.SHOW_TEXT | NodeFilter.SHOW_ELEMENT);
+    let node;
+    while ((node = walk.nextNode())) {
+      if (node.nodeType === 1) {
+        if (node.shadowRoot) roots.push(node.shadowRoot);
+        continue;
+      }
+      const el = node.parentElement;
+      if (!el || /^(SCRIPT|STYLE|NOSCRIPT|TEMPLATE)$/.test(el.tagName)) continue;
+      const st = getComputedStyle(el);
+      if (st.visibility === 'hidden' || st.display === 'none' || Number(st.opacity) === 0) continue;
+      const re = /\\S+/g;
+      let m;
+      while ((m = re.exec(node.textContent))) {
+        const r = document.createRange();
+        r.setStart(node, m.index);
+        r.setEnd(node, m.index + m[0].length);
+        const b = r.getBoundingClientRect();
+        if (!b.width || !b.height) continue;
+        out.push({ s: m[0], x: b.left + window.scrollX, y: b.top + window.scrollY + b.height / 2, w: b.width });
+      }
     }
   }
   return { W, H, words: out.slice(0, 6000) };
 }'''
 
 
+TIMES_JS = "() => { let t = (document.body && document.body.innerText) || ''; for (const e of document.querySelectorAll('*')) if (e.shadowRoot) t += ' ' + e.shadowRoot.textContent; return (t.match(/\\b\\d{1,2}[:.]\\d{2}\\b/g) || []).length; }"
+
+
 def render_words(browser, url):
-    """The words a browser shows on the page, scaled to a 612-wide page with y going up (as in a PDF)."""
+    """The words a browser shows on the page, scaled to a 612-wide page with y going up (as in a PDF).
+
+    Timetable widgets often sit in an iframe from the timetable service (Masjidal, Masjid Now...): their words are
+    read too, placed where the frame sits on the page, the way a visitor sees them."""
     page = browser.new_page(user_agent=UA, viewport={'width': 1280, 'height': 1600})
     try:
         resp = page.goto(url, wait_until='networkidle', timeout=45000)
         if resp is not None and resp.status >= 400:
             raise ValueError(f'answered {resp.status}')
+
+        def times_shown():
+            n = 0
+            for f in page.frames:
+                try:
+                    n += f.evaluate(TIMES_JS)
+                except Exception:
+                    pass
+            return n
+
         # Widgets often fill in their times a moment after the page settles: wait (up to 12 s) until a few times show.
-        try:
-            page.wait_for_function("() => ((document.body && document.body.innerText) || '').match(/\\b\\d{1,2}[:.]\\d{2}\\b/g)?.length >= 3", timeout=12000)
-        except Exception:
-            pass
+        for _ in range(24):
+            if times_shown() >= 3:
+                break
+            page.wait_for_timeout(500)
         page.wait_for_timeout(1500)
         got = page.evaluate(RENDER_JS)
+        words = list(got['words'])
+        for f in page.frames:
+            if f == page.main_frame:
+                continue
+            try:
+                box = f.frame_element().bounding_box()
+                if not box or box['width'] < 60 or box['height'] < 40:
+                    continue
+                inner = f.evaluate(RENDER_JS)
+            except Exception:
+                continue
+            for w in inner['words']:
+                if w['x'] < 0 or w['x'] > box['width'] + 4 or w['y'] < 0 or w['y'] > box['height'] + 4:
+                    continue  # scrolled out of the frame's window: not on screen
+                words.append({'s': w['s'], 'x': w['x'] + box['x'], 'y': w['y'] + box['y'], 'w': w['w']})
+            if len(words) > 8000:
+                break
     finally:
         page.close()
     k = PAGE_W / got['W']
-    words = [{'s': w['s'], 'x': round(w['x'] * k, 1), 'y': round((got['H'] - w['y']) * k, 1), 'w': round(w['w'] * k, 1)} for w in got['words']]
-    return words, hashlib.sha256(json.dumps(got['words'], ensure_ascii=False).encode()).hexdigest()
+    out = [{'s': w['s'], 'x': round(w['x'] * k, 1), 'y': round((got['H'] - w['y']) * k, 1), 'w': round(w['w'] * k, 1)} for w in words]
+    return out, hashlib.sha256(json.dumps(words, ensure_ascii=False).encode()).hexdigest()
 
 
 def main():

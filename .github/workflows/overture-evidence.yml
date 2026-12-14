@@ -1,0 +1,47 @@
+name: Overture halal places, checked one by one
+
+# For each place Overture Maps labels halal_restaurant that has its own website, reads that website (robots.txt
+# respected, at most four pages) for a plain statement that it serves halal food. Only places whose own site says so
+# are kept, with the quote and the page, for Adhanest to show as "Restaurant says halal". Public repo, so free.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 3 2 * *'   # monthly, after Overture's monthly release
+permissions:
+  contents: write
+concurrency:
+  group: overture-evidence
+  cancel-in-progress: false
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: The Overture list
+        run: |
+          git fetch -q origin overture-halal
+          git show FETCH_HEAD:overture/halal.json > halal.json
+          python3 -c "import json; print(len(json.load(open('halal.json'))['items']), 'places')"
+      - name: Check their own websites
+        run: python3 -u data-pipeline/overture_evidence.py --places halal.json --out out/evidence
+      - name: Publish to the overture-evidence branch
+        run: |
+          cat > out/README.md <<'MD'
+          # Overture halal places whose own website says halal
+          Places from Overture Maps (© Overture Maps Foundation, sources Meta, Microsoft and others, CDLA-Permissive-2.0
+          and other open licences per record) that are labelled halal_restaurant AND whose own website says they serve
+          halal food. Each keeps one short quote and the page it is on. Made by `.github/workflows/overture-evidence.yml`.
+          MD
+          cd out
+          git init -q -b overture-evidence
+          git config user.name "adhan-home-data"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Overture evidence $(date -u +%Y-%m-%d)"
+          git push -q -f "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" overture-evidence
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

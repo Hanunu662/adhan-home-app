@@ -216,9 +216,14 @@ def pick(out):
         if p.get('_lat') is None:
             skipped['no exact map point'] += 1
             continue
-        en = (p.get('Name of Restaurant') or '').strip()
-        zh = (p.get('餐廳名稱') or '').strip()
-        name = en if not zh or zh == en else (f'{en} ({zh})' if en and en != '-' else zh)
+        clean = lambda t: '' if (t or '').strip() in ('', '-') else t.strip()
+        # A hotel certified for its restaurant may give only the hotel's name.
+        en = clean(p.get('Name of Restaurant')) or clean(p.get('Name of Company'))
+        zh = clean(p.get('餐廳名稱')) or clean(p.get('單位名稱'))
+        if not en and not zh:
+            skipped['no exact map point'] += 0
+            continue
+        name = en if not zh or zh == en else (f'{en} ({zh})' if en else zh)
         org = (p.get('Certification Organization') or col(p, '認證單位')).strip()
         typ = (p.get('Type') or '').lower()
         cuisine = sorted({v for k, v in CUISINE.items() if k in typ})

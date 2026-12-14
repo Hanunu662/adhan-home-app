@@ -38,7 +38,7 @@ jobs:
         run: |
           mkdir -p out/ocr
           # Keep what earlier runs read: a picture that can't be fetched today keeps its last words.
-          if git fetch -q origin ocr-data 2>/dev/null; then git archive FETCH_HEAD ocr | tar -x -C out; fi
+          if git fetch -q origin ocr-data 2>/dev/null && git archive FETCH_HEAD ocr > old.tar 2>/dev/null; then tar -xf old.tar -C out; else echo "Nothing read before"; fi
           ls out/ocr | wc -l
       - name: Read them
         run: python3 -u data-pipeline/ocr_timetables.py --queue queue.json --out out/ocr

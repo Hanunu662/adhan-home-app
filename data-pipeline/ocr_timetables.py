@@ -190,6 +190,18 @@ def main():
     done = skipped = failed = 0
     browser = pw = None
     seen = set()
+    now = datetime.datetime.now(datetime.timezone.utc)
+    stamp = lambda d: datetime.datetime.strptime(d, '%Y-%m-%dT%H:%M:%SZ').replace(tzinfo=datetime.timezone.utc)
+    asked_now = {x.get('url') for x in queue if x.get('kind') == 'render'}
+    # A page read through a browser shows today's times, so it's read again every day while the reader still asks
+    # for it (asked in the last 14 days), even on a day its note no longer says "render wanted".
+    for f in sorted(out.glob('*.json')):
+        try:
+            j = json.loads(f.read_text())
+            if str(j.get('engine', '')).startswith('chromium') and j.get('url') not in asked_now and now - stamp(j.get('asked') or j['read']) < datetime.timedelta(days=14):
+                queue.append({'url': j['url'], 'kind': 'render', 'refresh': True})
+        except Exception:
+            pass
     for item in queue[: a.limit]:
         url = item.get('url', '')
         if not url.startswith(('http://', 'https://')) or url in seen:
@@ -222,8 +234,16 @@ def main():
                 with tempfile.TemporaryDirectory() as t:
                     pages = [{'words': words_of(p)} for p in images_of(data, kind, url, pathlib.Path(t))]
                 digest, used = hashlib.sha256(data).hexdigest(), engine
+            asked = None
+            if item.get('refresh') and prev.exists():
+                try:
+                    old = json.loads(prev.read_text())
+                    asked = old.get('asked') or old.get('read')  # a refresh never moves the date the reader last asked
+                except Exception:
+                    asked = None
+            stamp_now = datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
             (out / f'{name}.json').write_text(json.dumps({
-                'url': url, 'read': datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'),
+                'url': url, 'read': stamp_now, 'asked': asked or stamp_now,
                 'sha256': digest, 'engine': used, 'pages': pages,
             }, ensure_ascii=False))
             done += 1

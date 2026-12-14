@@ -34,7 +34,9 @@ jobs:
           pip install -q 'osmium>=4'
           sudo mkdir -p /mnt/work && sudo chown "$USER" /mnt/work
       - name: Read and filter
-        run: python data-pipeline/halal_regional_run.py --group ${{ matrix.group }} --out out/halal --work /mnt/work 2>&1 | tail -60
+        run: |
+          set -o pipefail
+          python data-pipeline/halal_regional_run.py --group ${{ matrix.group }} --out out/halal --work /mnt/work 2>&1 | tail -80
       - uses: actions/upload-artifact@v4
         with:
           name: halal-${{ matrix.group }}

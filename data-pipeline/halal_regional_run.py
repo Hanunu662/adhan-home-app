@@ -3,7 +3,7 @@
 
   python data-pipeline/halal_regional_run.py --group uk-ireland-iberia --out out/halal
 """
-import argparse, json, pathlib, subprocess, sys, time, urllib.request
+import argparse, json, pathlib, subprocess, sys
 
 HERE = pathlib.Path(__file__).resolve().parent
 UA = 'AdhanestBot/1.0 (+https://hanunu662.github.io/adhan-home-app/; weekly halal import)'
@@ -15,17 +15,11 @@ def fetch(path, work):
     small = work / (path.replace('/', '_') + '.halal.osm.pbf')
     if small.exists():
         return small
-    for attempt in range(3):
-        try:
-            req = urllib.request.Request(url, headers={'User-Agent': UA})
-            with urllib.request.urlopen(req, timeout=120) as r, open(big, 'wb') as f:
-                while chunk := r.read(1 << 22):
-                    f.write(chunk)
-            break
-        except Exception as e:  # noqa: BLE001
-            print(f'{path}: download failed ({e}), try {attempt + 1}', file=sys.stderr)
-            time.sleep(20)
-    else:
+    # curl -4: GitHub's runners have no IPv6 route, and Python's urllib gave up on Geofabrik's IPv6 address
+    # ("Network is unreachable") on 14 Dec instead of falling back to IPv4.
+    r = subprocess.run(['curl', '-4', '-fsSL', '--retry', '3', '--retry-delay', '20', '--connect-timeout', '30', '-A', UA, '-o', str(big), url])
+    if r.returncode != 0 or not big.exists() or big.stat().st_size < 1024:
+        print(f'{path}: download failed (curl exit {r.returncode})', file=sys.stderr)
         return None
     mb = big.stat().st_size >> 20
     subprocess.run(['osmium', 'tags-filter', str(big), 'nwr/diet:halal=yes,only,limited', '-o', str(small), '--overwrite'], check=True)

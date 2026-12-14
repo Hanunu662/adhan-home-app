@@ -1,0 +1,43 @@
+name: Overture halal places (look only)
+
+# Lists the places Overture Maps files under the business category halal_restaurant, by country, so we can judge
+# whether they're worth adding as Unverified. Publishes to the overture-halal branch with the licence credit. Nothing
+# goes into the app from here; that's a separate, reviewed step.
+on:
+  workflow_dispatch:
+    inputs:
+      release:
+        description: Overture release (for example 2026-11-18.0)
+        required: true
+        default: '2026-11-18.0'
+permissions:
+  contents: write
+jobs:
+  list:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -q duckdb
+      - run: python -u data-pipeline/overture_halal.py --release "${{ inputs.release }}" --out out/overture
+      - name: Publish to the overture-halal branch
+        run: |
+          cat > out/README.md <<'MD'
+          # Overture Maps places in the halal_restaurant category
+          From Overture Maps Foundation releases (overturemaps.org). Places data comes from Meta, Microsoft and others
+          under CDLA-Permissive-2.0 (https://cdla.dev/permissive-2-0/) and other open licences, listed per record.
+          The category is the business's or provider's own label, not a halal check. Adhanest would only ever show
+          these as Unverified, with this credit.
+          MD
+          cd out
+          git init -q -b overture-halal
+          git config user.name "adhan-home-data"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Overture halal_restaurant places ${{ inputs.release }}"
+          git push -q -f "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" overture-halal
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

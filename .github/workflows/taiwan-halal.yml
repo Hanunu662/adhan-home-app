@@ -1,0 +1,47 @@
+name: Taiwan halal and Muslim-friendly restaurants (open data)
+
+# Taiwan's Tourism Administration publishes the certified list as open data (data.gov.tw 41629, Open Government
+# Data License 1.0). This reads it, finds each address on OpenStreetMap's Nominatim (one a second), and publishes
+# the result to the taiwan-halal branch for Adhanest to import. Public repo, so free.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '41 4 9 * *'   # monthly
+permissions:
+  contents: write
+concurrency:
+  group: taiwan-halal
+  cancel-in-progress: false
+jobs:
+  read:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Keep last month's map points (so only new addresses are looked up)
+        run: |
+          mkdir -p out/taiwan
+          git fetch -q origin taiwan-halal && git show FETCH_HEAD:taiwan/geocache.json > out/taiwan/geocache.json || echo "first run"
+      - name: Read the list
+        run: python3 -I data-pipeline/taiwan_halal.py fetch out/taiwan
+      - name: Find each address on the map
+        run: python3 -I data-pipeline/taiwan_halal.py geocode out/taiwan
+      - name: Publish to the taiwan-halal branch
+        run: |
+          cat > out/README.md <<'MD'
+          # Taiwan's halal and Muslim-friendly restaurants
+          From the Tourism Administration (MOTC), data.gov.tw dataset 41629, Open Government Data License, version 1.0.
+          Map points: © OpenStreetMap contributors (Nominatim). Made by `.github/workflows/taiwan-halal.yml`.
+          MD
+          cd out
+          git init -q -b taiwan-halal
+          git config user.name "adhan-home-data"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Taiwan halal list $(date -u +%Y-%m-%d)"
+          git push -q -f "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" taiwan-halal
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

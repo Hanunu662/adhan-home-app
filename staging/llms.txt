@@ -17,13 +17,12 @@ Today: prayer times, your day, shortcuts. Start: https://hanunu662.github.io/adh
 
 - [Prayer times](https://hanunu662.github.io/adhan-home-app/staging/): Today’s times, the next prayer and the adhan
 - [My day](https://hanunu662.github.io/adhan-home-app/staging/today): Tick off each prayer, today’s goals and your week
-- [Counters with a picture](https://hanunu662.github.io/adhan-home-app/staging/counter): Salawat, tasbih after salah or a dua; the picture fills as you count
 - [Sleep mode](https://hanunu662.github.io/adhan-home-app/staging/sleep): Adhkar before sleeping, then Quran that fades out on a timer
 - [Wake for Fajr](https://hanunu662.github.io/adhan-home-app/staging/fajr-alarm): An alarm that moves with Fajr every day
 - [Ayah lock](https://hanunu662.github.io/adhan-home-app/staging/ayah-lock): Read an ayah before Instagram, TikTok or any app you choose
 - [Dreams](https://hanunu662.github.io/adhan-home-app/staging/dreams): A private dream journal, the Sunnah after good and bad dreams, and al-Nabulsi’s meanings with the page
 - [Missed prayers](https://hanunu662.github.io/adhan-home-app/staging/qada): Keep count of prayers to make up (qada)
-- [Tasbih](https://hanunu662.github.io/adhan-home-app/staging/tasbih): Count your dhikr with a target, and today’s total
+- [Tasbih and counters](https://hanunu662.github.io/adhan-home-app/staging/counter): Count any dhikr with a target, or Salawat, after salah and duas with a picture
 - [Qibla](https://hanunu662.github.io/adhan-home-app/staging/qibla): A live compass that points to the Kaaba
 - [Makkah and Madinah live](https://hanunu662.github.io/adhan-home-app/staging/live): Watch the Haramain, with the prayer times there
 
@@ -116,6 +115,7 @@ Seerah, Arabic, languages, hadith and books. Start: https://hanunu662.github.io/
 - [Adhkar](https://hanunu662.github.io/adhan-home-app/staging/adhkar): Daily remembrance: morning, evening and after salah
 - [Hadith](https://hanunu662.github.io/adhan-home-app/staging/hadith): From al-Bukhari, Muslim and more
 - [Six Kalimas](https://hanunu662.github.io/adhan-home-app/staging/kalimas): With meanings, to memorize
+- [What works where](https://hanunu662.github.io/adhan-home-app/staging/what-works): Reminders, the adhan, Fajr alarm, Ayah lock and more on a website, an installed web app and the phone apps
 - [Sunnah and wellbeing](https://hanunu662.github.io/adhan-home-app/staging/wellbeing): Black seed, honey, dates, miswak, with sources
 - [Khutbahs](https://hanunu662.github.io/adhan-home-app/staging/books/khutbahs): Short Friday reminders
 

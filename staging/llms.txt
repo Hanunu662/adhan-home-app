@@ -126,6 +126,7 @@ Seerah, Arabic, languages, hadith and books. Start: https://hanunu662.github.io/
 ### Books and library
 
 - [Adhanest books](https://hanunu662.github.io/adhan-home-app/staging/books): Short books in plain English, to read or listen to
+- [Listen: Islamic audiobooks](https://hanunu662.github.io/adhan-home-app/staging/listen): Books by topic, continue listening, saved books and history
 - [Classical texts](https://hanunu662.github.io/adhan-home-app/staging/classics): Complete books by the great scholars, in Arabic
 - [Islamic Library](https://hanunu662.github.io/adhan-home-app/staging/library): Read and listen: thousands of books in 100+ languages, read in the app
 
@@ -245,6 +246,7 @@ Your progress, saved things, alerts and settings. Start: https://hanunu662.githu
 - The Forty Hadith of an-Nawawi (الأربعون النووية), an-Nawawi: 42 hadith in 1 books; Arabic with English and Urdu. https://hanunu662.github.io/adhan-home-app/staging/classics/forty-nawawi
 - Forty Hadith Qudsi (الأحاديث القدسية), Gathered from the hadith books: 40 hadith in 1 books; Arabic with English and Urdu. https://hanunu662.github.io/adhan-home-app/staging/classics/forty-qudsi
 - The Forty Hadith of Shah Waliullah (الأربعين لشاه ولي الله الدهلوي), Shah Waliullah ad-Dehlawi: 40 hadith in 1 books; Arabic with English and Urdu. https://hanunu662.github.io/adhan-home-app/staging/classics/forty-dehlawi
+- Hadith Explained (موسوعة الأحاديث النبوية المترجمة), HadeethEnc.com: 2,328 hadith in 1 books; Arabic with English and Urdu. https://hanunu662.github.io/adhan-home-app/staging/classics/hadeethenc
 
 ## Languages you can learn
 

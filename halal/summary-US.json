@@ -1,0 +1,356 @@
+{
+ "files": [
+  "/mnt/work/north-america_us_new-mexico.halal.osm.pbf",
+  "/mnt/work/north-america_us_california.halal.osm.pbf",
+  "/mnt/work/north-america_us_michigan.halal.osm.pbf",
+  "/mnt/work/north-america_us_georgia.halal.osm.pbf",
+  "/mnt/work/north-america_us_texas.halal.osm.pbf",
+  "/mnt/work/north-america_us_maryland.halal.osm.pbf",
+  "/mnt/work/north-america_us_massachusetts.halal.osm.pbf",
+  "/mnt/work/north-america_us_illinois.halal.osm.pbf",
+  "/mnt/work/north-america_us_new-york.halal.osm.pbf",
+  "/mnt/work/north-america_us_new-jersey.halal.osm.pbf",
+  "/mnt/work/north-america_us_north-carolina.halal.osm.pbf",
+  "/mnt/work/north-america_us_ohio.halal.osm.pbf",
+  "/mnt/work/north-america_us_colorado.halal.osm.pbf",
+  "/mnt/work/north-america_us_virginia.halal.osm.pbf",
+  "/mnt/work/north-america_us_district-of-columbia.halal.osm.pbf",
+  "/mnt/work/north-america_us_connecticut.halal.osm.pbf",
+  "/mnt/work/north-america_us_hawaii.halal.osm.pbf",
+  "/mnt/work/north-america_us_indiana.halal.osm.pbf",
+  "/mnt/work/north-america_us_florida.halal.osm.pbf",
+  "/mnt/work/north-america_us_missouri.halal.osm.pbf",
+  "/mnt/work/north-america_us_kansas.halal.osm.pbf",
+  "/mnt/work/north-america_us_nevada.halal.osm.pbf",
+  "/mnt/work/north-america_us_kentucky.halal.osm.pbf",
+  "/mnt/work/north-america_us_tennessee.halal.osm.pbf",
+  "/mnt/work/north-america_us_wisconsin.halal.osm.pbf",
+  "/mnt/work/north-america_us_minnesota.halal.osm.pbf",
+  "/mnt/work/north-america_us_louisiana.halal.osm.pbf",
+  "/mnt/work/north-america_us_nebraska.halal.osm.pbf",
+  "/mnt/work/north-america_us_pennsylvania.halal.osm.pbf",
+  "/mnt/work/north-america_us_arizona.halal.osm.pbf",
+  "/mnt/work/north-america_us_oregon.halal.osm.pbf",
+  "/mnt/work/north-america_us_washington.halal.osm.pbf",
+  "/mnt/work/north-america_us_utah.halal.osm.pbf"
+ ],
+ "tagged": 1674,
+ "without_point": 2,
+ "areas": [
+  {
+   "key": "albuquerque",
+   "country": "US",
+   "places": 0
+  },
+  {
+   "key": "anaheim",
+   "country": "US",
+   "places": 5
+  },
+  {
+   "key": "ann-arbor",
+   "country": "US",
+   "places": 13
+  },
+  {
+   "key": "atlanta",
+   "country": "US",
+   "places": 17
+  },
+  {
+   "key": "austin",
+   "country": "US",
+   "places": 14
+  },
+  {
+   "key": "baltimore",
+   "country": "US",
+   "places": 28
+  },
+  {
+   "key": "bay-area",
+   "country": "US",
+   "places": 10
+  },
+  {
+   "key": "boston",
+   "country": "US",
+   "places": 14
+  },
+  {
+   "key": "bridgeview",
+   "country": "US",
+   "places": 22
+  },
+  {
+   "key": "bronx",
+   "country": "US",
+   "places": 27
+  },
+  {
+   "key": "buffalo",
+   "country": "US",
+   "places": 3
+  },
+  {
+   "key": "charlotte",
+   "country": "US",
+   "places": 3
+  },
+  {
+   "key": "chicago",
+   "country": "US",
+   "places": 72
+  },
+  {
+   "key": "cincinnati",
+   "country": "US",
+   "places": 1
+  },
+  {
+   "key": "cleveland",
+   "country": "US",
+   "places": 5
+  },
+  {
+   "key": "columbus-oh",
+   "country": "US",
+   "places": 10
+  },
+  {
+   "key": "dallas",
+   "country": "US",
+   "places": 41
+  },
+  {
+   "key": "dearborn",
+   "country": "US",
+   "places": 11
+  },
+  {
+   "key": "denver",
+   "country": "US",
+   "places": 7
+  },
+  {
+   "key": "fairfax",
+   "country": "US",
+   "places": 21
+  },
+  {
+   "key": "hamtramck",
+   "country": "US",
+   "places": 2
+  },
+  {
+   "key": "hartford",
+   "country": "US",
+   "places": 1
+  },
+  {
+   "key": "honolulu",
+   "country": "US",
+   "places": 0
+  },
+  {
+   "key": "houston",
+   "country": "US",
+   "places": 15
+  },
+  {
+   "key": "indianapolis",
+   "country": "US",
+   "places": 0
+  },
+  {
+   "key": "irvine",
+   "country": "US",
+   "places": 4
+  },
+  {
+   "key": "jacksonville",
+   "country": "US",
+   "places": 1
+  },
+  {
+   "key": "kansas-city",
+   "country": "US",
+   "places": 3
+  },
+  {
+   "key": "katy",
+   "country": "US",
+   "places": 1
+  },
+  {
+   "key": "las-vegas",
+   "country": "US",
+   "places": 2
+  },
+  {
+   "key": "los-angeles",
+   "country": "US",
+   "places": 13
+  },
+  {
+   "key": "louisville",
+   "country": "US",
+   "places": 2
+  },
+  {
+   "key": "memphis",
+   "country": "US",
+   "places": 0
+  },
+  {
+   "key": "miami",
+   "country": "US",
+   "places": 3
+  },
+  {
+   "key": "milwaukee",
+   "country": "US",
+   "places": 5
+  },
+  {
+   "key": "minneapolis",
+   "country": "US",
+   "places": 7
+  },
+  {
+   "key": "nashville",
+   "country": "US",
+   "places": 2
+  },
+  {
+   "key": "new-orleans",
+   "country": "US",
+   "places": 3
+  },
+  {
+   "key": "new-york",
+   "country": "US",
+   "places": 406
+  },
+  {
+   "key": "omaha",
+   "country": "US",
+   "places": 1
+  },
+  {
+   "key": "orlando",
+   "country": "US",
+   "places": 3
+  },
+  {
+   "key": "paterson",
+   "country": "US",
+   "places": 4
+  },
+  {
+   "key": "philadelphia",
+   "country": "US",
+   "places": 21
+  },
+  {
+   "key": "phoenix",
+   "country": "US",
+   "places": 5
+  },
+  {
+   "key": "pittsburgh",
+   "country": "US",
+   "places": 11
+  },
+  {
+   "key": "portland-or",
+   "country": "US",
+   "places": 7
+  },
+  {
+   "key": "queens",
+   "country": "US",
+   "places": 118
+  },
+  {
+   "key": "raleigh",
+   "country": "US",
+   "places": 4
+  },
+  {
+   "key": "richmond-va",
+   "country": "US",
+   "places": 2
+  },
+  {
+   "key": "sacramento",
+   "country": "US",
+   "places": 1
+  },
+  {
+   "key": "salt-lake-city",
+   "country": "US",
+   "places": 14
+  },
+  {
+   "key": "san-antonio",
+   "country": "US",
+   "places": 4
+  },
+  {
+   "key": "san-diego",
+   "country": "US",
+   "places": 6
+  },
+  {
+   "key": "san-francisco",
+   "country": "US",
+   "places": 28
+  },
+  {
+   "key": "san-jose",
+   "country": "US",
+   "places": 30
+  },
+  {
+   "key": "schaumburg",
+   "country": "US",
+   "places": 1
+  },
+  {
+   "key": "seattle",
+   "country": "US",
+   "places": 17
+  },
+  {
+   "key": "st-louis",
+   "country": "US",
+   "places": 2
+  },
+  {
+   "key": "sugar-land",
+   "country": "US",
+   "places": 5
+  },
+  {
+   "key": "tampa",
+   "country": "US",
+   "places": 1
+  },
+  {
+   "key": "toledo",
+   "country": "US",
+   "places": 0
+  },
+  {
+   "key": "washington-dc",
+   "country": "US",
+   "places": 33
+  },
+  {
+   "key": "us-all",
+   "country": "US",
+   "places": 612
+  }
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "files": [
+  "/mnt/work/europe_germany.halal.osm.pbf",
+  "/mnt/work/europe_denmark.halal.osm.pbf"
+ ],
+ "tagged": 1654,
+ "without_point": 0,
+ "areas": [
+  {
+   "key": "berlin",
+   "country": "DE",
+   "places": 187
+  },
+  {
+   "key": "bremen",
+   "country": "DE",
+   "places": 25
+  },
+  {
+   "key": "cologne",
+   "country": "DE",
+   "places": 30
+  },
+  {
+   "key": "dortmund",
+   "country": "DE",
+   "places": 13
+  },
+  {
+   "key": "dusseldorf",
+   "country": "DE",
+   "places": 19
+  },
+  {
+   "key": "essen",
+   "country": "DE",
+   "places": 20
+  },
+  {
+   "key": "frankfurt",
+   "country": "DE",
+   "places": 66
+  },
+  {
+   "key": "hamburg",
+   "country": "DE",
+   "places": 61
+  },
+  {
+   "key": "hanover",
+   "country": "DE",
+   "places": 37
+  },
+  {
+   "key": "leipzig",
+   "country": "DE",
+   "places": 20
+  },
+  {
+   "key": "mannheim",
+   "country": "DE",
+   "places": 16
+  },
+  {
+   "key": "munich",
+   "country": "DE",
+   "places": 81
+  },
+  {
+   "key": "nuremberg",
+   "country": "DE",
+   "places": 37
+  },
+  {
+   "key": "stuttgart",
+   "country": "DE",
+   "places": 23
+  },
+  {
+   "key": "aarhus",
+   "country": "DK",
+   "places": 1
+  },
+  {
+   "key": "copenhagen",
+   "country": "DK",
+   "places": 22
+  },
+  {
+   "key": "de-all",
+   "country": "DE",
+   "places": 978
+  },
+  {
+   "key": "dk-all",
+   "country": "DK",
+   "places": 18
+  }
+ ]
+}

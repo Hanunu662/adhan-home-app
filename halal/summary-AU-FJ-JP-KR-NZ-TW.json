@@ -1,0 +1,199 @@
+{
+ "files": [
+  "/mnt/work/australia-oceania_australia.halal.osm.pbf",
+  "/mnt/work/australia-oceania_new-zealand.halal.osm.pbf",
+  "/mnt/work/australia-oceania_fiji.halal.osm.pbf",
+  "/mnt/work/asia_japan.halal.osm.pbf",
+  "/mnt/work/asia_south-korea.halal.osm.pbf",
+  "/mnt/work/asia_taiwan.halal.osm.pbf"
+ ],
+ "tagged": 476,
+ "without_point": 0,
+ "areas": [
+  {
+   "key": "adelaide",
+   "country": "AU",
+   "places": 1
+  },
+  {
+   "key": "auburn-lakemba",
+   "country": "AU",
+   "places": 12
+  },
+  {
+   "key": "brisbane",
+   "country": "AU",
+   "places": 7
+  },
+  {
+   "key": "broadmeadows",
+   "country": "AU",
+   "places": 10
+  },
+  {
+   "key": "canberra",
+   "country": "AU",
+   "places": 5
+  },
+  {
+   "key": "darwin",
+   "country": "AU",
+   "places": 0
+  },
+  {
+   "key": "gold-coast",
+   "country": "AU",
+   "places": 3
+  },
+  {
+   "key": "hobart",
+   "country": "AU",
+   "places": 1
+  },
+  {
+   "key": "melbourne",
+   "country": "AU",
+   "places": 24
+  },
+  {
+   "key": "perth",
+   "country": "AU",
+   "places": 6
+  },
+  {
+   "key": "sydney",
+   "country": "AU",
+   "places": 17
+  },
+  {
+   "key": "suva",
+   "country": "FJ",
+   "places": 1
+  },
+  {
+   "key": "fukuoka",
+   "country": "JP",
+   "places": 0
+  },
+  {
+   "key": "hiroshima",
+   "country": "JP",
+   "places": 3
+  },
+  {
+   "key": "kobe",
+   "country": "JP",
+   "places": 2
+  },
+  {
+   "key": "kyoto",
+   "country": "JP",
+   "places": 0
+  },
+  {
+   "key": "nagoya",
+   "country": "JP",
+   "places": 2
+  },
+  {
+   "key": "naha",
+   "country": "JP",
+   "places": 0
+  },
+  {
+   "key": "osaka",
+   "country": "JP",
+   "places": 4
+  },
+  {
+   "key": "sapporo",
+   "country": "JP",
+   "places": 1
+  },
+  {
+   "key": "tokyo",
+   "country": "JP",
+   "places": 42
+  },
+  {
+   "key": "yokohama",
+   "country": "JP",
+   "places": 1
+  },
+  {
+   "key": "busan",
+   "country": "KR",
+   "places": 2
+  },
+  {
+   "key": "incheon",
+   "country": "KR",
+   "places": 4
+  },
+  {
+   "key": "jeju",
+   "country": "KR",
+   "places": 0
+  },
+  {
+   "key": "seoul",
+   "country": "KR",
+   "places": 16
+  },
+  {
+   "key": "auckland",
+   "country": "NZ",
+   "places": 145
+  },
+  {
+   "key": "christchurch",
+   "country": "NZ",
+   "places": 22
+  },
+  {
+   "key": "hamilton-nz",
+   "country": "NZ",
+   "places": 5
+  },
+  {
+   "key": "wellington",
+   "country": "NZ",
+   "places": 9
+  },
+  {
+   "key": "taipei",
+   "country": "TW",
+   "places": 5
+  },
+  {
+   "key": "au-all",
+   "country": "AU",
+   "places": 49
+  },
+  {
+   "key": "fj-all",
+   "country": "FJ",
+   "places": 0
+  },
+  {
+   "key": "jp-all",
+   "country": "JP",
+   "places": 33
+  },
+  {
+   "key": "kr-all",
+   "country": "KR",
+   "places": 6
+  },
+  {
+   "key": "nz-all",
+   "country": "NZ",
+   "places": 42
+  },
+  {
+   "key": "tw-all",
+   "country": "TW",
+   "places": 5
+  }
+ ]
+}

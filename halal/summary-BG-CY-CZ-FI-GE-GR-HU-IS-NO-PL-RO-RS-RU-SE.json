@@ -1,0 +1,188 @@
+{
+ "files": [
+  "/mnt/work/europe_sweden.halal.osm.pbf",
+  "/mnt/work/europe_norway.halal.osm.pbf",
+  "/mnt/work/europe_finland.halal.osm.pbf",
+  "/mnt/work/europe_iceland.halal.osm.pbf",
+  "/mnt/work/europe_poland.halal.osm.pbf",
+  "/mnt/work/europe_czech-republic.halal.osm.pbf",
+  "/mnt/work/europe_hungary.halal.osm.pbf",
+  "/mnt/work/europe_serbia.halal.osm.pbf",
+  "/mnt/work/europe_romania.halal.osm.pbf",
+  "/mnt/work/europe_bulgaria.halal.osm.pbf",
+  "/mnt/work/europe_greece.halal.osm.pbf",
+  "/mnt/work/europe_cyprus.halal.osm.pbf",
+  "/mnt/work/europe_georgia.halal.osm.pbf",
+  "/mnt/work/russia_central-fed-district.halal.osm.pbf",
+  "/mnt/work/russia_northwestern-fed-district.halal.osm.pbf"
+ ],
+ "tagged": 407,
+ "without_point": 1,
+ "areas": [
+  {
+   "key": "sofia",
+   "country": "BG",
+   "places": 14
+  },
+  {
+   "key": "limassol",
+   "country": "CY",
+   "places": 0
+  },
+  {
+   "key": "prague",
+   "country": "CZ",
+   "places": 5
+  },
+  {
+   "key": "helsinki",
+   "country": "FI",
+   "places": 16
+  },
+  {
+   "key": "tbilisi",
+   "country": "GE",
+   "places": 14
+  },
+  {
+   "key": "athens",
+   "country": "GR",
+   "places": 12
+  },
+  {
+   "key": "thessaloniki",
+   "country": "GR",
+   "places": 3
+  },
+  {
+   "key": "budapest",
+   "country": "HU",
+   "places": 9
+  },
+  {
+   "key": "reykjavik",
+   "country": "IS",
+   "places": 0
+  },
+  {
+   "key": "oslo",
+   "country": "NO",
+   "places": 16
+  },
+  {
+   "key": "krakow",
+   "country": "PL",
+   "places": 4
+  },
+  {
+   "key": "warsaw",
+   "country": "PL",
+   "places": 12
+  },
+  {
+   "key": "bucharest",
+   "country": "RO",
+   "places": 24
+  },
+  {
+   "key": "belgrade",
+   "country": "RS",
+   "places": 9
+  },
+  {
+   "key": "moscow",
+   "country": "RU",
+   "places": 42
+  },
+  {
+   "key": "st-petersburg",
+   "country": "RU",
+   "places": 13
+  },
+  {
+   "key": "gothenburg",
+   "country": "SE",
+   "places": 4
+  },
+  {
+   "key": "malmo",
+   "country": "SE",
+   "places": 2
+  },
+  {
+   "key": "stockholm",
+   "country": "SE",
+   "places": 6
+  },
+  {
+   "key": "bg-all",
+   "country": "BG",
+   "places": 8
+  },
+  {
+   "key": "cy-all",
+   "country": "CY",
+   "places": 12
+  },
+  {
+   "key": "cz-all",
+   "country": "CZ",
+   "places": 8
+  },
+  {
+   "key": "fi-all",
+   "country": "FI",
+   "places": 12
+  },
+  {
+   "key": "ge-all",
+   "country": "GE",
+   "places": 28
+  },
+  {
+   "key": "gr-all",
+   "country": "GR",
+   "places": 5
+  },
+  {
+   "key": "hu-all",
+   "country": "HU",
+   "places": 4
+  },
+  {
+   "key": "is-all",
+   "country": "IS",
+   "places": 2
+  },
+  {
+   "key": "no-all",
+   "country": "NO",
+   "places": 13
+  },
+  {
+   "key": "pl-all",
+   "country": "PL",
+   "places": 15
+  },
+  {
+   "key": "ro-all",
+   "country": "RO",
+   "places": 28
+  },
+  {
+   "key": "rs-all",
+   "country": "RS",
+   "places": 13
+  },
+  {
+   "key": "ru-all",
+   "country": "RU",
+   "places": 34
+  },
+  {
+   "key": "se-all",
+   "country": "SE",
+   "places": 20
+  }
+ ]
+}

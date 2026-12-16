@@ -241,7 +241,7 @@ Your progress, saved things, alerts and settings. Start: https://hanunu662.githu
 - Al-Adab al-Mufrad (الأدب المفرد), al-Bukhari: 1,322 hadith in 57 books; Arabic, each hadith links to its English on sunnah.com. https://hanunu662.github.io/adhan-home-app/staging/classics/al-adab-al-mufrad
 - Ash-Shama’il al-Muhammadiyyah (الشمائل المحمدية), at-Tirmidhi: 402 hadith in 57 books; Arabic, each hadith links to its English on sunnah.com. https://hanunu662.github.io/adhan-home-app/staging/classics/shamail-muhammadiyyah
 - Mishkat al-Masabih (مشكاة المصابيح), al-Khatib at-Tabrizi: 5,306 hadith in 29 books; Arabic, each hadith links to its English on sunnah.com. https://hanunu662.github.io/adhan-home-app/staging/classics/mishkat-al-masabih
-- Musnad Ahmad (part) (مسند أحمد), Ahmad ibn Hanbal: 1,374 hadith in 8 books; Arabic, each hadith links to its English on sunnah.com. https://hanunu662.github.io/adhan-home-app/staging/classics/musnad-ahmad
+- Musnad Ahmad (مسند أحمد), Ahmad ibn Hanbal: 25,904 hadith in 285 books; Arabic, each hadith links to its English on sunnah.com. https://hanunu662.github.io/adhan-home-app/staging/classics/musnad-ahmad
 - Sunan ad-Darimi (سنن الدارمي), ad-Darimi: 3,406 hadith in 24 books; Arabic, each hadith links to its English on sunnah.com. https://hanunu662.github.io/adhan-home-app/staging/classics/sunan-ad-darimi
 - The Forty Hadith of an-Nawawi (الأربعون النووية), an-Nawawi: 42 hadith in 1 books; Arabic with English and Urdu. https://hanunu662.github.io/adhan-home-app/staging/classics/forty-nawawi
 - Forty Hadith Qudsi (الأحاديث القدسية), Gathered from the hadith books: 40 hadith in 1 books; Arabic with English and Urdu. https://hanunu662.github.io/adhan-home-app/staging/classics/forty-qudsi

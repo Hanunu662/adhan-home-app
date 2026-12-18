@@ -1,0 +1,85 @@
+{
+ "ran": "2026-12-18T17:31:37.506Z",
+ "sheikhs": {},
+ "library": {},
+ "problems": [],
+ "translations": {
+  "qe:english_rwwad": {
+   "lang": "en",
+   "ok": 114,
+   "bad": []
+  },
+  "qe:french_rashid": {
+   "lang": "fr",
+   "ok": 114,
+   "bad": []
+  },
+  "qe:portuguese_nasr": {
+   "lang": "pt",
+   "ok": 114,
+   "bad": []
+  },
+  "qe:dutch_center": {
+   "lang": "nl",
+   "ok": 114,
+   "bad": []
+  },
+  "qe:azeri_musayev": {
+   "lang": "az",
+   "ok": 114,
+   "bad": []
+  },
+  "qe:tagalog_rwwad": {
+   "lang": "tl",
+   "ok": 114,
+   "bad": []
+  },
+  "qe:chinese_suliman": {
+   "lang": "zh",
+   "ok": 114,
+   "bad": []
+  },
+  "qe:vietnamese_rwwad": {
+   "lang": "vi",
+   "ok": 114,
+   "bad": []
+  },
+  "qe:persian_ih": {
+   "lang": "fa",
+   "ok": 114,
+   "bad": []
+  },
+  "qe:assamese_rafeeq": {
+   "lang": "as",
+   "ok": 114,
+   "bad": []
+  },
+  "qe:tamil_omar_brief": {
+   "lang": "ta",
+   "ok": 114,
+   "bad": []
+  },
+  "qe:sinhalese_mahir": {
+   "lang": "si",
+   "ok": 114,
+   "bad": []
+  },
+  "qe:somali_yacob": {
+   "lang": "so",
+   "ok": 114,
+   "bad": []
+  }
+ },
+ "summary": {
+  "sheikhs": 0,
+  "sheikhSurahsOk": 0,
+  "library": 0,
+  "libraryFilesOk": 0,
+  "recitersWithProblems": 0,
+  "failedChecks": 0,
+  "translationEditions": 13,
+  "translationSurahsOk": 1482,
+  "group": "translations",
+  "full": true
+ }
+}

@@ -123,8 +123,12 @@ async def run():
         res['Reader settings list the person recordings with their translator'] = await chip.count() >= 1
         if await chip.count():
             await chip.first.click()
-            await pg.wait_for_timeout(2500)
-            s = await pg.evaluate("JSON.parse(localStorage.getItem('adhan-home/settings/v1'))")
+            # Settings are saved a moment after a change; wait for the save (slow machines take longer).
+            for _ in range(40):
+                await pg.wait_for_timeout(250)
+                s = await pg.evaluate("JSON.parse(localStorage.getItem('adhan-home/settings/v1'))")
+                if s.get('qTranslation') == 45:
+                    break
             res['Choosing Kuliev’s recording shows Kuliev (Quran.com 45)'] = (s.get('qTranslation'), s.get('qTrAudio')) == (45, 'ru.kuliev-audio') or (s.get('qTranslation'), s.get('qTrAudio'))
             t = await text(pg)
             res['…and the screen says what you hear is the translation on screen'] = 'Elmir Kuliev: the translation on screen' in t or re.findall(r'Recorded by[^\n]{0,120}', t)

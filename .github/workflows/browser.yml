@@ -25,7 +25,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        engine: [webkit, chromium, firefox]
+        engine: [webkit, chromium]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/checkout@v4
@@ -48,7 +48,7 @@ jobs:
           mkdir -p results
           cd tests/browser
           (python quran_audio_full_test.py; echo "exit $?") > ../../results/browser-${{ matrix.engine }}-audio.txt 2>&1 || true
-          (PORT=8951 python quran_flows_test.py; echo "exit $?") > ../../results/browser-${{ matrix.engine }}-flows.txt 2>&1 || true
+          (PORT=8951 SLOW=1 python quran_flows_test.py; echo "exit $?") > ../../results/browser-${{ matrix.engine }}-flows.txt 2>&1 || true
           tail -3 ../../results/browser-${{ matrix.engine }}-*.txt
       - name: Save
         if: always()

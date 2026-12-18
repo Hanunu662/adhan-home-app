@@ -1,0 +1,137 @@
+{
+ "ran": "2026-12-18T17:53:50.822Z",
+ "sheikhs": {
+  "qf-7": {
+   "name": "Mishary Rashid Alafasy",
+   "kind": "qf",
+   "ok": 114,
+   "bad": [],
+   "hiddenAndBad": 0,
+   "hiddenButAnswers": [],
+   "viaAlt": [],
+   "noWords": []
+  },
+  "qf-3": {
+   "name": "Abdur-Rahman As-Sudais",
+   "kind": "qf",
+   "ok": 114,
+   "bad": [],
+   "hiddenAndBad": 0,
+   "hiddenButAnswers": [],
+   "viaAlt": [],
+   "noWords": []
+  },
+  "qf-10": {
+   "name": "Sa'ud Ash-Shuraym",
+   "kind": "qf",
+   "ok": 114,
+   "bad": [],
+   "hiddenAndBad": 0,
+   "hiddenButAnswers": [],
+   "viaAlt": [],
+   "noWords": []
+  },
+  "qf-2": {
+   "name": "Abdul Basit Abdus Samad",
+   "kind": "qf",
+   "ok": 114,
+   "bad": [],
+   "hiddenAndBad": 0,
+   "hiddenButAnswers": [],
+   "viaAlt": [],
+   "noWords": []
+  },
+  "qf-1": {
+   "name": "Abdul Basit Abdus Samad",
+   "kind": "qf",
+   "ok": 114,
+   "bad": [],
+   "hiddenAndBad": 0,
+   "hiddenButAnswers": [],
+   "viaAlt": [],
+   "noWords": []
+  },
+  "qf-6": {
+   "name": "Mahmoud Khalil Al-Husary",
+   "kind": "qf",
+   "ok": 114,
+   "bad": [],
+   "hiddenAndBad": 0,
+   "hiddenButAnswers": [],
+   "viaAlt": [],
+   "noWords": []
+  },
+  "qf-12": {
+   "name": "Al-Husary, teaching",
+   "kind": "qf",
+   "ok": 114,
+   "bad": [],
+   "hiddenAndBad": 0,
+   "hiddenButAnswers": [],
+   "viaAlt": [],
+   "noWords": []
+  },
+  "qf-9": {
+   "name": "Muhammad Siddiq Al-Minshawi",
+   "kind": "qf",
+   "ok": 114,
+   "bad": [],
+   "hiddenAndBad": 0,
+   "hiddenButAnswers": [],
+   "viaAlt": [],
+   "noWords": []
+  },
+  "qf-8": {
+   "name": "Muhammad Siddiq Al-Minshawi",
+   "kind": "qf",
+   "ok": 114,
+   "bad": [],
+   "hiddenAndBad": 0,
+   "hiddenButAnswers": [],
+   "viaAlt": [],
+   "noWords": []
+  },
+  "qf-11": {
+   "name": "Mohamed At-Tablawi",
+   "kind": "qf",
+   "ok": 114,
+   "bad": [],
+   "hiddenAndBad": 0,
+   "hiddenButAnswers": [],
+   "viaAlt": [],
+   "noWords": []
+  },
+  "qf-4": {
+   "name": "Abu Bakr Ash-Shatri",
+   "kind": "qf",
+   "ok": 114,
+   "bad": [],
+   "hiddenAndBad": 0,
+   "hiddenButAnswers": [],
+   "viaAlt": [],
+   "noWords": []
+  },
+  "qf-5": {
+   "name": "Hani Ar-Rifai",
+   "kind": "qf",
+   "ok": 114,
+   "bad": [],
+   "hiddenAndBad": 0,
+   "hiddenButAnswers": [],
+   "viaAlt": [],
+   "noWords": []
+  }
+ },
+ "library": {},
+ "problems": [],
+ "summary": {
+  "sheikhs": 12,
+  "sheikhSurahsOk": 1368,
+  "library": 0,
+  "libraryFilesOk": 0,
+  "recitersWithProblems": 0,
+  "failedChecks": 0,
+  "group": "qf",
+  "full": true
+ }
+}

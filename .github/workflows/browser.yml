@@ -32,7 +32,14 @@ jobs:
         with:
           ref: main
           path: site/adhan-home-app
-          sparse-checkout: staging
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/audio/
+            !/kokoro/
+            !/arabic-voice/
+            !/preview-free/
+            !/preview-plus/
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -49,6 +56,8 @@ jobs:
           cd tests/browser
           (python quran_audio_full_test.py; echo "exit $?") > ../../results/browser-${{ matrix.engine }}-audio.txt 2>&1 || true
           (PORT=8951 SLOW=1 python quran_flows_test.py; echo "exit $?") > ../../results/browser-${{ matrix.engine }}-flows.txt 2>&1 || true
+          # The same flows on the live v178 build, to tell a new problem from an old one.
+          (PORT=8952 SLOW=1 BASE_PATH=/adhan-home-app python quran_flows_test.py; echo "exit $?") > ../../results/browser-${{ matrix.engine }}-flows-live-v178.txt 2>&1 || true
           tail -n 3 ../../results/browser-${{ matrix.engine }}-*.txt
       - name: Save
         if: always()

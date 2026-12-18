@@ -17,11 +17,14 @@ const get = async (u) => {
   return { __status: 'failed' };
 };
 const out = { reciters: [], matches: {}, log };
-for (let page = 1; page < 40; page++) {
-  const d = await get(`https://api.mp3quran.net/v4/reciters?locale=en&page=${page}`);
+// No page parameter (the API answers 400 to one): follow its own next link, if it gives one.
+for (let url = 'https://api.mp3quran.net/v4/reciters?locale=en', i = 0; url && i < 40; i++) {
+  const d = await get(url);
   const items = d?.data ?? [];
   out.reciters.push(...items.map((r) => ({ code: r.code, name: r.name_latin || r.name, n: r.recitation_count })));
-  if (!items.length) break;
+  out.pageInfo = JSON.stringify({ links: d?.links, meta: d?.meta }).slice(0, 400);
+  const next = d?.links?.next ?? d?.meta?.next ?? null;
+  url = next ? (next.startsWith('http') ? next : `https://api.mp3quran.net${next}`) : null;
   await sleep(300);
 }
 const want = { 'in-ar.aymanswoaid': /ayman|swaid|suwayd|swed/i, 'in-ar.parhizgar': /parhiz/i, 'ea-alili': /alili/i, 'ea-mansoori': /mansoor|mansuri/i, 'ea-w-dosary': /ibrahim.*dos/i, 'ea-w-jazaery': /jaza|yass?e?i?n.*jaz/i, 'ea-w-basit': /basit/i };

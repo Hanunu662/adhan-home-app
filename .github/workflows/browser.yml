@@ -1,0 +1,59 @@
+name: Quran audio in Safari's and Chrome's engines (staging build)
+
+# Runs the Quran audio browser tests against the staging copy (hanunu662.github.io/adhan-home-app/staging), in
+# WebKit (Safari's engine) and Chromium (Chrome's engine, as on Android), at phone size with stand-in audio and APIs.
+# Browser emulation only: not a real iPhone or Android phone.
+on:
+  workflow_dispatch:
+  push:
+    branches: [quran-recheck]
+    paths:
+      - .github/workflows/browser.yml
+      - tests/**
+
+permissions:
+  contents: write
+
+concurrency:
+  group: quran-browser-${{ github.sha }}
+  cancel-in-progress: false
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        engine: [webkit, chromium, firefox]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          path: site/adhan-home-app
+          sparse-checkout: staging
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -q playwright && python -m playwright install --with-deps ${{ matrix.engine }}
+      - name: Quran audio, ${{ matrix.engine }}
+        env:
+          SITE: ${{ github.workspace }}/site
+          BASE_PATH: /adhan-home-app/staging
+          BROWSER: ${{ matrix.engine }}
+          SLOW: ${{ matrix.engine == 'chromium' && '1' || '2' }}
+          PORT: '8950'
+        run: |
+          mkdir -p results
+          cd tests/browser
+          (python quran_audio_full_test.py; echo "exit $?") > ../../results/browser-${{ matrix.engine }}-audio.txt 2>&1 || true
+          (PORT=8951 python quran_flows_test.py; echo "exit $?") > ../../results/browser-${{ matrix.engine }}-flows.txt 2>&1 || true
+          tail -3 ../../results/browser-${{ matrix.engine }}-*.txt
+      - name: Save
+        if: always()
+        run: |
+          git config user.name "adhan-home-bot"
+          git config user.email "adhan-home-bot@users.noreply.github.com"
+          git add results && git commit -q -m "Browser results: ${{ matrix.engine }}" || exit 0
+          for i in 1 2 3 4 5 6 7 8; do git pull --rebase -q origin "${GITHUB_REF_NAME}" && git push -q origin "HEAD:${GITHUB_REF_NAME}" && break; sleep $((RANDOM % 10 + 5)); done

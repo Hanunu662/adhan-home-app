@@ -1,0 +1,2565 @@
+{
+ "ran": "2026-12-18T17:31:38.364Z",
+ "sheikhs": {},
+ "library": {
+  "qa-1": {
+   "name": "Abdullah Awad al-Juhani",
+   "path": "abdullaah_3awwaad_al-juhaynee/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-2": {
+   "name": "Abdullah Basfar",
+   "path": "abdullaah_basfar/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-3": {
+   "name": "Abu Bakr al-Shatri",
+   "path": "abu_bakr_ash-shaatree/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-4": {
+   "name": "Sa`ud ash-Shuraym",
+   "path": "sa3ood_al-shuraym/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-5": {
+   "name": "Mishari Rashid al-`Afasy",
+   "path": "mishaari_raashid_al_3afaasee/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-6": {
+   "name": "Muhammad Siddiq al-Minshawi",
+   "path": "muhammad_siddeeq_al-minshaawee/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-7": {
+   "name": "Abdur-Rahman as-Sudais",
+   "path": "abdurrahmaan_as-sudays/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-8": {
+   "name": "Ali Abdur-Rahman al-Huthaify",
+   "path": "huthayfi/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-9": {
+   "name": "Khalid al-Qahtani",
+   "path": "khaalid_al-qahtaanee/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-10": {
+   "name": "Nabil ar-Rifai",
+   "path": "nabil_rifa3i/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-11": {
+   "name": "AbdulMuhsin al-Qasim",
+   "path": "abdul_muhsin_alqasim/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-12": {
+   "name": "Muhammad Jibreel",
+   "path": "muhammad_jibreel/complete/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-13": {
+   "name": "Saad al-Ghamdi",
+   "path": "sa3d_al-ghaamidi/complete/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-14": {
+   "name": "Fares Abbad",
+   "path": "fares/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-15": {
+   "name": "AbdulBari ath-Thubaity",
+   "path": "thubaity/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-16": {
+   "name": "Mahmoud Khaleel Al-Husary",
+   "path": "mahmood_khaleel_al-husaree/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-17": {
+   "name": "Sahl Yasin",
+   "path": "sahl_yaaseen/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-18": {
+   "name": "Salah Bukhatir",
+   "path": "salaah_bukhaatir/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-19": {
+   "name": "Ahmed ibn Ali al-Ajmy",
+   "path": "ahmed_ibn_3ali_al-3ajamy/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-20": {
+   "name": "Sudais and Shuraym",
+   "path": "sodais_and_shuraim/",
+   "ok": 111,
+   "bad": [
+    "7: HTTP 404",
+    "33: HTTP 404",
+    "46: HTTP 404"
+   ]
+  },
+  "qa-21": {
+   "name": "AbdulAzeez al-Ahmad",
+   "path": "abdulazeez_al-ahmad/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-22": {
+   "name": "Muhammad Ayyoob",
+   "path": "muhammad_ayyoob/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-23": {
+   "name": "Tawfeeq ibn Sa`id as-Sawa'igh",
+   "path": "tawfeeq_bin_saeed-as-sawaaigh/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-24": {
+   "name": "Abdullah Ali Jabir [Taraweeh]",
+   "path": "abdullaah_alee_jaabir/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-25": {
+   "name": "Madinah Taraweeh 1419",
+   "path": "madinah_1419/",
+   "ok": 113,
+   "bad": [
+    "39: HTTP 404"
+   ]
+  },
+  "qa-26": {
+   "name": "Muhammad al-Mehysni",
+   "path": "mehysni/",
+   "ok": 112,
+   "bad": [
+    "6: HTTP 404",
+    "33: HTTP 404"
+   ]
+  },
+  "qa-27": {
+   "name": "Hani ar-Rifai",
+   "path": "rifai/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-28": {
+   "name": "Ibrahim Al-Jibrin",
+   "path": "jibreen/",
+   "ok": 69,
+   "bad": [
+    "2: HTTP 404",
+    "6: HTTP 404",
+    "5: HTTP 404",
+    "9: HTTP 404",
+    "10: HTTP 404",
+    "11: HTTP 404",
+    "16: HTTP 404",
+    "24: HTTP 404",
+    "22: HTTP 404",
+    "27: HTTP 404",
+    "26: HTTP 404",
+    "28: HTTP 404",
+    "29: HTTP 404",
+    "31: HTTP 404",
+    "30: HTTP 404",
+    "34: HTTP 404",
+    "35: HTTP 404",
+    "32: HTTP 404",
+    "33: HTTP 404",
+    "38: HTTP 404",
+    "41: HTTP 404",
+    "42: HTTP 404",
+    "43: HTTP 404",
+    "46: HTTP 404",
+    "49: HTTP 404",
+    "51: HTTP 404",
+    "53: HTTP 404",
+    "52: HTTP 404",
+    "58: HTTP 404",
+    "54: HTTP 404",
+    "60: HTTP 404",
+    "57: HTTP 404",
+    "61: HTTP 404",
+    "62: HTTP 404",
+    "63: HTTP 404",
+    "64: HTTP 404",
+    "65: HTTP 404",
+    "66: HTTP 404",
+    "68: HTTP 404",
+    "70: HTTP 404",
+    "71: HTTP 404",
+    "72: HTTP 404",
+    "74: HTTP 404",
+    "76: HTTP 404",
+    "77: HTTP 404"
+   ]
+  },
+  "qa-29": {
+   "name": "Makkah Taraweeh 1426",
+   "path": "makkah_1426/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-30": {
+   "name": "Madinah Taraweeh 1426",
+   "path": "madinah_1426/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-31": {
+   "name": "Saad al-Ghamdi (Partial)",
+   "path": "sa3d_al-ghaamidi/hidayah/",
+   "ok": 50,
+   "bad": [
+    "2: HTTP 404",
+    "3: HTTP 404",
+    "1: HTTP 404",
+    "6: HTTP 404",
+    "5: HTTP 404",
+    "4: HTTP 404",
+    "7: HTTP 404",
+    "10: HTTP 404",
+    "11: HTTP 404",
+    "12: HTTP 404",
+    "13: HTTP 404",
+    "14: HTTP 404",
+    "15: HTTP 404",
+    "19: HTTP 404",
+    "21: HTTP 404",
+    "17: HTTP 404",
+    "16: HTTP 404",
+    "18: HTTP 404",
+    "20: HTTP 404",
+    "22: HTTP 404",
+    "25: HTTP 404",
+    "24: HTTP 404",
+    "26: HTTP 404",
+    "27: HTTP 404",
+    "23: HTTP 404",
+    "29: HTTP 404",
+    "30: HTTP 404",
+    "31: HTTP 404",
+    "28: HTTP 404",
+    "32: HTTP 404",
+    "33: HTTP 404",
+    "36: HTTP 404",
+    "34: HTTP 404",
+    "37: HTTP 404",
+    "35: HTTP 404",
+    "40: HTTP 404",
+    "38: HTTP 404",
+    "39: HTTP 404",
+    "42: HTTP 404",
+    "43: HTTP 404",
+    "41: HTTP 404",
+    "44: HTTP 404",
+    "45: HTTP 404",
+    "46: HTTP 404",
+    "48: HTTP 404",
+    "49: HTTP 404",
+    "50: HTTP 404",
+    "58: HTTP 404",
+    "60: HTTP 404",
+    "61: HTTP 404",
+    "62: HTTP 404",
+    "59: HTTP 404",
+    "63: HTTP 404",
+    "64: HTTP 404",
+    "65: HTTP 404",
+    "67: HTTP 404",
+    "66: HTTP 404",
+    "47: HTTP 404",
+    "68: HTTP 404",
+    "70: HTTP 404",
+    "69: HTTP 404",
+    "71: HTTP 404",
+    "72: HTTP 404",
+    "73: HTTP 404"
+   ]
+  },
+  "qa-32": {
+   "name": "Muhammad Jibreel (Partial)",
+   "path": "muhammad_jibreel/hidayah/",
+   "ok": 27,
+   "bad": [
+    "2: HTTP 404",
+    "3: HTTP 404",
+    "4: HTTP 404",
+    "5: HTTP 404",
+    "6: HTTP 404",
+    "7: HTTP 404",
+    "8: HTTP 404",
+    "11: HTTP 404",
+    "12: HTTP 404",
+    "13: HTTP 404",
+    "9: HTTP 404",
+    "10: HTTP 404",
+    "14: HTTP 404",
+    "15: HTTP 404",
+    "16: HTTP 404",
+    "18: HTTP 404",
+    "19: HTTP 404",
+    "17: HTTP 404",
+    "20: HTTP 404",
+    "22: HTTP 404",
+    "21: HTTP 404",
+    "23: HTTP 404",
+    "25: HTTP 404",
+    "26: HTTP 404",
+    "27: HTTP 404",
+    "24: HTTP 404",
+    "28: HTTP 404",
+    "29: HTTP 404",
+    "31: HTTP 404",
+    "33: HTTP 404",
+    "34: HTTP 404",
+    "30: HTTP 404",
+    "35: HTTP 404",
+    "32: HTTP 404",
+    "37: HTTP 404",
+    "38: HTTP 404",
+    "40: HTTP 404",
+    "39: HTTP 404",
+    "41: HTTP 404",
+    "42: HTTP 404",
+    "43: HTTP 404",
+    "44: HTTP 404",
+    "45: HTTP 404",
+    "47: HTTP 404",
+    "50: HTTP 404",
+    "49: HTTP 404",
+    "46: HTTP 404",
+    "48: HTTP 404",
+    "51: HTTP 404",
+    "54: HTTP 404",
+    "52: HTTP 404",
+    "53: HTTP 404",
+    "57: HTTP 404",
+    "58: HTTP 404",
+    "59: HTTP 404",
+    "61: HTTP 404",
+    "63: HTTP 404",
+    "60: HTTP 404",
+    "62: HTTP 404",
+    "65: HTTP 404",
+    "64: HTTP 404",
+    "66: HTTP 404",
+    "67: HTTP 404",
+    "68: HTTP 404",
+    "69: HTTP 404",
+    "70: HTTP 404",
+    "72: HTTP 404",
+    "71: HTTP 404",
+    "74: HTTP 404",
+    "75: HTTP 404",
+    "76: HTTP 404",
+    "78: HTTP 404",
+    "77: HTTP 404",
+    "79: HTTP 404",
+    "80: HTTP 404",
+    "81: HTTP 404",
+    "82: HTTP 404",
+    "83: HTTP 404",
+    "84: HTTP 404",
+    "85: HTTP 404",
+    "87: HTTP 404",
+    "89: HTTP 404",
+    "90: HTTP 404",
+    "91: HTTP 404",
+    "86: HTTP 404",
+    "88: HTTP 404",
+    "92: HTTP 404"
+   ]
+  },
+  "qa-33": {
+   "name": "Madinah Taraweeh 1427",
+   "path": "madinah_1427/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-34": {
+   "name": "Makkah Taraweeh 1427",
+   "path": "makkah_1427/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-35": {
+   "name": "Saleh al Taleb",
+   "path": "saleh_al_taleb/",
+   "ok": 32,
+   "bad": [
+    "2: HTTP 404",
+    "3: HTTP 404",
+    "4: HTTP 404",
+    "6: HTTP 404",
+    "7: HTTP 404",
+    "5: HTTP 404",
+    "9: HTTP 404",
+    "8: HTTP 404",
+    "10: HTTP 404",
+    "11: HTTP 404",
+    "12: HTTP 404",
+    "13: HTTP 404",
+    "14: HTTP 404",
+    "15: HTTP 404",
+    "16: HTTP 404",
+    "17: HTTP 404",
+    "18: HTTP 404",
+    "19: HTTP 404",
+    "20: HTTP 404",
+    "21: HTTP 404",
+    "22: HTTP 404",
+    "24: HTTP 404",
+    "23: HTTP 404",
+    "27: HTTP 404",
+    "29: HTTP 404",
+    "26: HTTP 404",
+    "30: HTTP 404",
+    "28: HTTP 404",
+    "31: HTTP 404",
+    "32: HTTP 404",
+    "33: HTTP 404",
+    "35: HTTP 404",
+    "36: HTTP 404",
+    "37: HTTP 404",
+    "40: HTTP 404",
+    "42: HTTP 404",
+    "41: HTTP 404",
+    "43: HTTP 404",
+    "50: HTTP 404",
+    "49: HTTP 404",
+    "51: HTTP 404",
+    "52: HTTP 404",
+    "48: HTTP 404",
+    "53: HTTP 404",
+    "54: HTTP 404",
+    "63: HTTP 404",
+    "66: HTTP 404",
+    "67: HTTP 404",
+    "62: HTTP 404",
+    "64: HTTP 404",
+    "65: HTTP 404",
+    "68: HTTP 404",
+    "69: HTTP 404",
+    "71: HTTP 404",
+    "88: HTTP 404",
+    "87: HTTP 404",
+    "89: HTTP 404",
+    "90: HTTP 404",
+    "92: HTTP 404",
+    "91: HTTP 404",
+    "93: HTTP 404",
+    "94: HTTP 404",
+    "95: HTTP 404",
+    "96: HTTP 404",
+    "97: HTTP 404",
+    "98: HTTP 404",
+    "99: HTTP 404",
+    "100: HTTP 404",
+    "101: HTTP 404",
+    "103: HTTP 404",
+    "102: HTTP 404",
+    "105: HTTP 404",
+    "104: HTTP 404",
+    "108: HTTP 404",
+    "109: HTTP 404",
+    "106: HTTP 404",
+    "107: HTTP 404",
+    "110: HTTP 404",
+    "111: HTTP 404",
+    "112: HTTP 404",
+    "113: HTTP 404",
+    "114: HTTP 404"
+   ]
+  },
+  "qa-36": {
+   "name": "Sudais and Shuraym with Aslam Athar [Pickthall Translation]",
+   "path": "sudais_shuraim_and_english/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-37": {
+   "name": "AbdulBaset AbdulSamad [Murattal]",
+   "path": "abdul_basit_murattal/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-39": {
+   "name": "Muhammad Ayyub with Mikaal Waters [Muhsin Khan Translation]",
+   "path": "muhammad_ayub_and_mikaal_waters/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-40": {
+   "name": "AbdulWadud Haneef",
+   "path": "abdulwadood_haneef/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-41": {
+   "name": "Muhammad Siddiq al-Minshawi [Mujawwad]",
+   "path": "minshawi_mujawwad/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-42": {
+   "name": "Shakir Qasami with Aslam Athar [Pickthall Translation]",
+   "path": "shakir_qasami_with_english/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-43": {
+   "name": "Salah al-Budair",
+   "path": "salahbudair/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-44": {
+   "name": "Aziz Alili",
+   "path": "aziz_alili/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-45": {
+   "name": "Makkah Taraweeh 1425",
+   "path": "makkah_1425/",
+   "ok": 113,
+   "bad": [
+    "47: HTTP 404"
+   ]
+  },
+  "qa-46": {
+   "name": "Madinah Taraweeh 1423",
+   "path": "madinah_1423/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-47": {
+   "name": "AbdulBaset AbdulSamad with Naeem Sultan [Pickthall Translation]",
+   "path": "abdulbaset_with_naeem_sultan_pickthall/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-48": {
+   "name": "Sudais and Shuraym with Naeem Sultan [Pickthall Translation]",
+   "path": "sudais_shuraim_with_naeem_sultan_pickthall/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-49": {
+   "name": "Mishari ibn Rashid al-`Afasy with Saabir [Muhsin Khan Translation]",
+   "path": "mishaari_with_saabir_mkhan/",
+   "ok": 84,
+   "bad": [
+    "3: HTTP 404",
+    "4: HTTP 404",
+    "5: HTTP 404",
+    "6: HTTP 404",
+    "7: HTTP 404",
+    "2: HTTP 404",
+    "8: HTTP 404",
+    "9: HTTP 404",
+    "11: HTTP 404",
+    "10: HTTP 404",
+    "16: HTTP 404",
+    "17: HTTP 404",
+    "20: HTTP 404",
+    "23: HTTP 404",
+    "24: HTTP 404",
+    "22: HTTP 404",
+    "26: HTTP 404",
+    "25: HTTP 404",
+    "27: HTTP 404",
+    "28: HTTP 404",
+    "29: HTTP 404",
+    "33: HTTP 404",
+    "34: HTTP 404",
+    "41: HTTP 404",
+    "38: HTTP 404",
+    "39: HTTP 404",
+    "53: HTTP 404",
+    "74: HTTP 404",
+    "84: HTTP 404",
+    "96: HTTP 404"
+   ]
+  },
+  "qa-50": {
+   "name": "AbdulBaset AbdulSamad [Mujawwad]",
+   "path": "abdulbaset_mujawwad/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-51": {
+   "name": "Maher al-Muaiqly [Assorted]",
+   "path": "maher_almu3aiqly/year1424-1425/",
+   "ok": 30,
+   "bad": [
+    "1: HTTP 404",
+    "2: HTTP 404",
+    "7: HTTP 404",
+    "10: HTTP 404",
+    "18: HTTP 404",
+    "21: HTTP 404",
+    "22: HTTP 404",
+    "23: HTTP 404",
+    "25: HTTP 404",
+    "29: HTTP 404",
+    "26: HTTP 404",
+    "30: HTTP 404",
+    "27: HTTP 404",
+    "31: HTTP 404",
+    "36: HTTP 404",
+    "38: HTTP 404",
+    "41: HTTP 404",
+    "39: HTTP 404",
+    "40: HTTP 404",
+    "37: HTTP 404",
+    "51: HTTP 404",
+    "53: HTTP 404",
+    "52: HTTP 404",
+    "54: HTTP 404",
+    "55: HTTP 404",
+    "56: HTTP 404",
+    "57: HTTP 404",
+    "58: HTTP 404",
+    "61: HTTP 404",
+    "60: HTTP 404",
+    "62: HTTP 404",
+    "59: HTTP 404",
+    "63: HTTP 404",
+    "65: HTTP 404",
+    "66: HTTP 404",
+    "64: HTTP 404",
+    "68: HTTP 404",
+    "67: HTTP 404",
+    "70: HTTP 404",
+    "69: HTTP 404",
+    "71: HTTP 404",
+    "72: HTTP 404",
+    "73: HTTP 404",
+    "76: HTTP 404",
+    "78: HTTP 404",
+    "75: HTTP 404",
+    "74: HTTP 404",
+    "77: HTTP 404",
+    "79: HTTP 404",
+    "81: HTTP 404",
+    "80: HTTP 404",
+    "82: HTTP 404",
+    "83: HTTP 404",
+    "84: HTTP 404",
+    "85: HTTP 404",
+    "86: HTTP 404",
+    "87: HTTP 404",
+    "89: HTTP 404",
+    "88: HTTP 404",
+    "90: HTTP 404",
+    "91: HTTP 404",
+    "92: HTTP 404",
+    "93: HTTP 404",
+    "94: HTTP 404",
+    "95: HTTP 404",
+    "96: HTTP 404",
+    "97: HTTP 404",
+    "99: HTTP 404",
+    "98: HTTP 404",
+    "101: HTTP 404",
+    "102: HTTP 404",
+    "103: HTTP 404",
+    "100: HTTP 404",
+    "104: HTTP 404",
+    "105: HTTP 404",
+    "106: HTTP 404",
+    "107: HTTP 404",
+    "108: HTTP 404",
+    "109: HTTP 404",
+    "110: HTTP 404",
+    "111: HTTP 404",
+    "113: HTTP 404",
+    "112: HTTP 404",
+    "114: HTTP 404"
+   ]
+  },
+  "qa-52": {
+   "name": "Maher al-Muaiqly [1422-1423]",
+   "path": "maher_almu3aiqly/year1422-1423/",
+   "ok": 14,
+   "bad": [
+    "2: HTTP 404",
+    "8: HTTP 404",
+    "10: HTTP 404",
+    "11: HTTP 404",
+    "9: HTTP 404",
+    "7: HTTP 404",
+    "14: HTTP 404",
+    "15: HTTP 404",
+    "16: HTTP 404",
+    "13: HTTP 404",
+    "18: HTTP 404",
+    "21: HTTP 404",
+    "23: HTTP 404",
+    "25: HTTP 404",
+    "27: HTTP 404",
+    "31: HTTP 404",
+    "32: HTTP 404",
+    "29: HTTP 404",
+    "33: HTTP 404",
+    "30: HTTP 404",
+    "34: HTTP 404",
+    "35: HTTP 404",
+    "40: HTTP 404",
+    "41: HTTP 404",
+    "42: HTTP 404",
+    "39: HTTP 404",
+    "38: HTTP 404",
+    "43: HTTP 404",
+    "46: HTTP 404",
+    "44: HTTP 404",
+    "47: HTTP 404",
+    "48: HTTP 404",
+    "50: HTTP 404",
+    "49: HTTP 404",
+    "51: HTTP 404",
+    "52: HTTP 404",
+    "53: HTTP 404",
+    "55: HTTP 404",
+    "54: HTTP 404",
+    "45: HTTP 404",
+    "56: HTTP 404",
+    "36: HTTP 404",
+    "57: HTTP 404",
+    "58: HTTP 404",
+    "59: HTTP 404",
+    "60: HTTP 404",
+    "62: HTTP 404",
+    "61: HTTP 404",
+    "63: HTTP 404",
+    "64: HTTP 404",
+    "65: HTTP 404",
+    "66: HTTP 404",
+    "68: HTTP 404",
+    "67: HTTP 404",
+    "69: HTTP 404",
+    "70: HTTP 404",
+    "72: HTTP 404",
+    "74: HTTP 404",
+    "71: HTTP 404",
+    "73: HTTP 404",
+    "76: HTTP 404",
+    "77: HTTP 404",
+    "75: HTTP 404",
+    "78: HTTP 404",
+    "81: HTTP 404",
+    "80: HTTP 404",
+    "79: HTTP 404",
+    "82: HTTP 404",
+    "84: HTTP 404",
+    "85: HTTP 404",
+    "86: HTTP 404",
+    "83: HTTP 404",
+    "87: HTTP 404",
+    "88: HTTP 404",
+    "90: HTTP 404",
+    "89: HTTP 404",
+    "91: HTTP 404",
+    "93: HTTP 404",
+    "94: HTTP 404",
+    "92: HTTP 404",
+    "95: HTTP 404",
+    "96: HTTP 404",
+    "97: HTTP 404",
+    "98: HTTP 404",
+    "99: HTTP 404",
+    "100: HTTP 404",
+    "102: HTTP 404",
+    "101: HTTP 404",
+    "103: HTTP 404",
+    "105: HTTP 404",
+    "104: HTTP 404",
+    "106: HTTP 404",
+    "107: HTTP 404",
+    "108: HTTP 404",
+    "111: HTTP 404",
+    "109: HTTP 404",
+    "112: HTTP 404",
+    "110: HTTP 404",
+    "113: HTTP 404",
+    "114: HTTP 404"
+   ]
+  },
+  "qa-53": {
+   "name": "Muhammad al-Luhaidan",
+   "path": "muhammad_alhaidan/",
+   "ok": 111,
+   "bad": [
+    "2: HTTP 404",
+    "6: HTTP 404",
+    "112: HTTP 404"
+   ]
+  },
+  "qa-54": {
+   "name": "AbdulBaset AbdulSamad [Warsh]",
+   "path": "abdulbaset_warsh/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-55": {
+   "name": "Al-Hussayni Al-'Azazy (with Children)",
+   "path": "alhusaynee_al3azazee_with_children/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-56": {
+   "name": "Ibrahim Al-Jibreen [1426-1427]",
+   "path": "jibreen/jibreen_1426-1427/",
+   "ok": 67,
+   "bad": [
+    "1: HTTP 404",
+    "2: HTTP 404",
+    "3: HTTP 404",
+    "5: HTTP 404",
+    "4: HTTP 404",
+    "6: HTTP 404",
+    "10: HTTP 404",
+    "7: HTTP 404",
+    "8: HTTP 404",
+    "11: HTTP 404",
+    "9: HTTP 404",
+    "13: HTTP 404",
+    "12: HTTP 404",
+    "14: HTTP 404",
+    "15: HTTP 404",
+    "17: HTTP 404",
+    "18: HTTP 404",
+    "16: HTTP 404",
+    "19: HTTP 404",
+    "21: HTTP 404",
+    "20: HTTP 404",
+    "22: HTTP 404",
+    "23: HTTP 404",
+    "25: HTTP 404",
+    "27: HTTP 404",
+    "24: HTTP 404",
+    "26: HTTP 404",
+    "28: HTTP 404",
+    "29: HTTP 404",
+    "31: HTTP 404",
+    "30: HTTP 404",
+    "32: HTTP 404",
+    "33: HTTP 404",
+    "37: HTTP 404",
+    "36: HTTP 404",
+    "35: HTTP 404",
+    "34: HTTP 404",
+    "38: HTTP 404",
+    "39: HTTP 404",
+    "42: HTTP 404",
+    "43: HTTP 404",
+    "45: HTTP 404",
+    "44: HTTP 404",
+    "40: HTTP 404",
+    "41: HTTP 404",
+    "57: HTTP 404",
+    "58: HTTP 404"
+   ]
+  },
+  "qa-57": {
+   "name": "AbdulBaset AbdulSamad with Ibrahim Walk [Saheeh Intl Translation]",
+   "path": "abdulbasit_w_ibrahim_walk_si/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-58": {
+   "name": "Mishari ibn Rashid al-`Afasy with Ibrahim Walk [Saheeh Intl Translation]",
+   "path": "mishaari_w_ibrahim_walk_si/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-59": {
+   "name": "Makkah Taraweeh 1428",
+   "path": "makkah_1428/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-60": {
+   "name": "Abdur-Rashid Sufi [Soosi]",
+   "path": "abdurrashid_sufi_soosi_rec/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-61": {
+   "name": "Sadaqat `Ali",
+   "path": "sadaqat_ali/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-62": {
+   "name": "Abdur-Rashid Sufi [Khalaf]",
+   "path": "abdurrashid_sufi_-_khalaf_3an_7amza_recitation/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-63": {
+   "name": "Makkah Taraweeh 1424",
+   "path": "makkah_1424/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-64": {
+   "name": "Hamad Sinan",
+   "path": "hamad_sinan/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-65": {
+   "name": "Maher al-Muaiqly",
+   "path": "maher_256/",
+   "ok": 113,
+   "bad": [
+    "5: HTTP 404"
+   ]
+  },
+  "qa-66": {
+   "name": "Abdullah Basfar with Ibrahim Walk [Saheeh Intl Translation]",
+   "path": "abdullah_basfar_w_ibrahim_walk_si/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-67": {
+   "name": "Sudais and Shuraym [Urdu Translation]",
+   "path": "sudais_and_shuraim_with_urdu/",
+   "ok": 95,
+   "bad": [
+    "2: HTTP 404",
+    "5: HTTP 404",
+    "7: HTTP 404",
+    "4: HTTP 404",
+    "3: HTTP 404",
+    "6: HTTP 404",
+    "8: HTTP 404",
+    "9: HTTP 404",
+    "11: HTTP 404",
+    "12: HTTP 404",
+    "18: HTTP 404",
+    "25: HTTP 404",
+    "27: HTTP 404",
+    "33: HTTP 404",
+    "29: HTTP 404",
+    "36: HTTP 404",
+    "39: HTTP 404",
+    "41: HTTP 404",
+    "51: HTTP 404"
+   ]
+  },
+  "qa-68": {
+   "name": "Abdur-Razaq bin Abtan al-Dulaimi [Mujawwad]",
+   "path": "abdulrazaq_bin_abtan_al_dulaimi/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-69": {
+   "name": "Abdullah Ali Jabir",
+   "path": "abdullaah_alee_jaabir_studio/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-70": {
+   "name": "Muhammad Abdul-Kareem",
+   "path": "muhammad_abdulkareem/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-71": {
+   "name": "Mustafa al-`Azawi",
+   "path": "mustafa_al3azzawi/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-72": {
+   "name": "Abdullah Khayat",
+   "path": "khayat/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-73": {
+   "name": "Madinah Taraweeh 1428",
+   "path": "madinah_1428/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-74": {
+   "name": "Dr. Shawqy Hamed [Murattal]",
+   "path": "dr.shawqy_7amed/murattal/",
+   "ok": 72,
+   "bad": [
+    "2: HTTP 404",
+    "3: HTTP 404",
+    "4: HTTP 404",
+    "7: HTTP 404",
+    "6: HTTP 404",
+    "79: HTTP 404",
+    "78: HTTP 404",
+    "83: HTTP 404",
+    "80: HTTP 404",
+    "82: HTTP 404",
+    "84: HTTP 404",
+    "81: HTTP 404",
+    "85: HTTP 404",
+    "86: HTTP 404",
+    "88: HTTP 404",
+    "89: HTTP 404",
+    "90: HTTP 404",
+    "91: HTTP 404",
+    "87: HTTP 404",
+    "92: HTTP 404",
+    "94: HTTP 404",
+    "95: HTTP 404",
+    "97: HTTP 404",
+    "93: HTTP 404",
+    "98: HTTP 404",
+    "96: HTTP 404",
+    "99: HTTP 404",
+    "101: HTTP 404",
+    "102: HTTP 404",
+    "100: HTTP 404",
+    "104: HTTP 404",
+    "105: HTTP 404",
+    "103: HTTP 404",
+    "106: HTTP 404",
+    "108: HTTP 404",
+    "109: HTTP 404",
+    "107: HTTP 404",
+    "111: HTTP 404",
+    "112: HTTP 404",
+    "110: HTTP 404",
+    "114: HTTP 404",
+    "113: HTTP 404"
+   ]
+  },
+  "qa-75": {
+   "name": "Dr. Shawqy Hamed [Mujawwad]",
+   "path": "dr.shawqy_7amed/mujawwad/",
+   "ok": 4,
+   "bad": [
+    "1: HTTP 404",
+    "2: HTTP 404",
+    "3: HTTP 404",
+    "4: HTTP 404",
+    "5: HTTP 404",
+    "6: HTTP 404",
+    "7: HTTP 404",
+    "8: HTTP 404",
+    "9: HTTP 404",
+    "10: HTTP 404",
+    "11: HTTP 404",
+    "12: HTTP 404",
+    "13: HTTP 404",
+    "14: HTTP 404",
+    "15: HTTP 404",
+    "17: HTTP 404",
+    "19: HTTP 404",
+    "16: HTTP 404",
+    "21: HTTP 404",
+    "18: HTTP 404",
+    "20: HTTP 404",
+    "22: HTTP 404",
+    "23: HTTP 404",
+    "26: HTTP 404",
+    "25: HTTP 404",
+    "27: HTTP 404",
+    "28: HTTP 404",
+    "24: HTTP 404",
+    "29: HTTP 404",
+    "30: HTTP 404",
+    "31: HTTP 404",
+    "34: HTTP 404",
+    "32: HTTP 404",
+    "33: HTTP 404",
+    "35: HTTP 404",
+    "36: HTTP 404",
+    "37: HTTP 404",
+    "40: HTTP 404",
+    "41: HTTP 404",
+    "38: HTTP 404",
+    "39: HTTP 404",
+    "43: HTTP 404",
+    "42: HTTP 404",
+    "45: HTTP 404",
+    "44: HTTP 404",
+    "48: HTTP 404",
+    "46: HTTP 404",
+    "47: HTTP 404",
+    "51: HTTP 404",
+    "50: HTTP 404",
+    "49: HTTP 404",
+    "52: HTTP 404",
+    "57: HTTP 404",
+    "56: HTTP 404",
+    "54: HTTP 404",
+    "60: HTTP 404",
+    "59: HTTP 404",
+    "61: HTTP 404",
+    "62: HTTP 404",
+    "64: HTTP 404",
+    "66: HTTP 404",
+    "67: HTTP 404",
+    "68: HTTP 404",
+    "65: HTTP 404",
+    "69: HTTP 404",
+    "70: HTTP 404",
+    "71: HTTP 404",
+    "73: HTTP 404",
+    "74: HTTP 404",
+    "72: HTTP 404",
+    "75: HTTP 404",
+    "76: HTTP 404",
+    "77: HTTP 404",
+    "78: HTTP 404",
+    "79: HTTP 404",
+    "80: HTTP 404",
+    "82: HTTP 404",
+    "84: HTTP 404",
+    "81: HTTP 404",
+    "85: HTTP 404",
+    "83: HTTP 404",
+    "86: HTTP 404",
+    "87: HTTP 404",
+    "89: HTTP 404",
+    "91: HTTP 404",
+    "90: HTTP 404",
+    "92: HTTP 404",
+    "88: HTTP 404",
+    "93: HTTP 404",
+    "94: HTTP 404",
+    "95: HTTP 404",
+    "96: HTTP 404",
+    "97: HTTP 404",
+    "98: HTTP 404",
+    "99: HTTP 404",
+    "100: HTTP 404",
+    "101: HTTP 404",
+    "102: HTTP 404",
+    "103: HTTP 404",
+    "107: HTTP 404",
+    "104: HTTP 404",
+    "108: HTTP 404",
+    "105: HTTP 404",
+    "106: HTTP 404",
+    "109: HTTP 404",
+    "110: HTTP 404",
+    "111: HTTP 404",
+    "112: HTTP 404",
+    "114: HTTP 404",
+    "113: HTTP 404"
+   ]
+  },
+  "qa-77": {
+   "name": "Makkah Taraweeh 1429",
+   "path": "makkah_1429/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-78": {
+   "name": "Mahmoud Khalil Al-Husary [Doori]",
+   "path": "mahmood_khaleel_al-husaree_doori/",
+   "ok": 113,
+   "bad": [
+    "2: HTTP 404"
+   ]
+  },
+  "qa-79": {
+   "name": "Muhammad Hassan",
+   "path": "mu7ammad_7assan/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-80": {
+   "name": "Salah Al-Hashim",
+   "path": "salah_alhashim/",
+   "ok": 112,
+   "bad": [
+    "39: HTTP 404",
+    "98: HTTP 404"
+   ]
+  },
+  "qa-81": {
+   "name": "Adel Kalbani",
+   "path": "adel_kalbani/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-82": {
+   "name": "Makkah Taraweeh 1430",
+   "path": "makkah_1430/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-83": {
+   "name": "Makkah Taraweeh 1431",
+   "path": "makkah_1431/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-84": {
+   "name": "Madinah Taraweeh 1431",
+   "path": "madinah_1431/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-85": {
+   "name": "Hatem Farid",
+   "path": "hatem_farid/collection/",
+   "ok": 60,
+   "bad": [
+    "8: HTTP 404",
+    "21: HTTP 404",
+    "27: HTTP 404",
+    "32: HTTP 404",
+    "30: HTTP 404",
+    "29: HTTP 404",
+    "34: HTTP 404",
+    "35: HTTP 404",
+    "33: HTTP 404",
+    "36: HTTP 404",
+    "37: HTTP 404",
+    "38: HTTP 404",
+    "42: HTTP 404",
+    "43: HTTP 404",
+    "41: HTTP 404",
+    "44: HTTP 404",
+    "63: HTTP 404",
+    "67: HTTP 404",
+    "74: HTTP 404",
+    "77: HTTP 404",
+    "78: HTTP 404",
+    "80: HTTP 404",
+    "81: HTTP 404",
+    "82: HTTP 404",
+    "83: HTTP 404",
+    "84: HTTP 404",
+    "85: HTTP 404",
+    "86: HTTP 404",
+    "87: HTTP 404",
+    "90: HTTP 404",
+    "91: HTTP 404",
+    "92: HTTP 404",
+    "95: HTTP 404",
+    "93: HTTP 404",
+    "94: HTTP 404",
+    "97: HTTP 404",
+    "98: HTTP 404",
+    "96: HTTP 404",
+    "100: HTTP 404",
+    "101: HTTP 404",
+    "99: HTTP 404",
+    "102: HTTP 404",
+    "104: HTTP 404",
+    "105: HTTP 404",
+    "106: HTTP 404",
+    "107: HTTP 404",
+    "103: HTTP 404",
+    "108: HTTP 404",
+    "109: HTTP 404",
+    "110: HTTP 404",
+    "111: HTTP 404",
+    "112: HTTP 404",
+    "113: HTTP 404",
+    "114: HTTP 404"
+   ]
+  },
+  "qa-86": {
+   "name": "Hatem Farid - Taraweeh 1432",
+   "path": "hatem_farid/taraweeh1432/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-87": {
+   "name": "Hatem Farid - Taraweeh 1431",
+   "path": "hatem_farid/taraweeh1431/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-88": {
+   "name": "Mostafa Ismaeel",
+   "path": "mostafa_ismaeel/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-90": {
+   "name": "Muhammad Sulaiman Patel",
+   "path": "muhammad_patel/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-91": {
+   "name": "Mohammad Al-Tablawi",
+   "path": "mohammad_altablawi/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-92": {
+   "name": "Mohammad Ismaeel Al-Muqaddim",
+   "path": "mohammad_ismaeel_almuqaddim/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-93": {
+   "name": "Imad Zuhair Hafez",
+   "path": "imad_zuhair_hafez/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-94": {
+   "name": "Makkah Taraweeh 1432",
+   "path": "makkah_1432/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-95": {
+   "name": "Mishari al-`Afasy - Taraweeh 1430",
+   "path": "mishaari_california/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-96": {
+   "name": "Hatem Farid - Taraweeh 1433",
+   "path": "hatem_farid/taraweeh1433/",
+   "ok": 76,
+   "bad": [
+    "9: HTTP 404",
+    "78: HTTP 404",
+    "79: HTTP 404",
+    "80: HTTP 404",
+    "82: HTTP 404",
+    "83: HTTP 404",
+    "81: HTTP 404",
+    "84: HTTP 404",
+    "85: HTTP 404",
+    "88: HTTP 404",
+    "89: HTTP 404",
+    "86: HTTP 404",
+    "87: HTTP 404",
+    "90: HTTP 404",
+    "92: HTTP 404",
+    "91: HTTP 404",
+    "93: HTTP 404",
+    "94: HTTP 404",
+    "95: HTTP 404",
+    "96: HTTP 404",
+    "98: HTTP 404",
+    "99: HTTP 404",
+    "100: HTTP 404",
+    "97: HTTP 404",
+    "101: HTTP 404",
+    "105: HTTP 404",
+    "102: HTTP 404",
+    "103: HTTP 404",
+    "104: HTTP 404",
+    "106: HTTP 404",
+    "107: HTTP 404",
+    "111: HTTP 404",
+    "109: HTTP 404",
+    "110: HTTP 404",
+    "108: HTTP 404",
+    "114: HTTP 404",
+    "112: HTTP 404",
+    "113: HTTP 404"
+   ]
+  },
+  "qa-97": {
+   "name": "Yasser ad-Dussary",
+   "path": "yasser_ad-dussary/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-98": {
+   "name": "Makkah Taraweeh 1433",
+   "path": "makkah_1433/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-99": {
+   "name": "Madinah Taraweeh 1429",
+   "path": "madinah_1429/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-100": {
+   "name": "Madinah Taraweeh 1430",
+   "path": "madinah_1430/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-101": {
+   "name": "Madinah Taraweeh 1432",
+   "path": "madinah_1432/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-102": {
+   "name": "Madinah Taraweeh 1433",
+   "path": "madinah_1433/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-103": {
+   "name": "Ibrahim Al Akhdar",
+   "path": "ibrahim_al_akhdar/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-104": {
+   "name": "Nasser Al Qatami",
+   "path": "nasser_bin_ali_alqatami/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-105": {
+   "name": "Khalid Al Ghamdi",
+   "path": "khalid_alghamdi/",
+   "ok": 21,
+   "bad": [
+    "1: HTTP 404",
+    "2: HTTP 404",
+    "3: HTTP 404",
+    "4: HTTP 404",
+    "6: HTTP 404",
+    "5: HTTP 404",
+    "7: HTTP 404",
+    "10: HTTP 404",
+    "11: HTTP 404",
+    "12: HTTP 404",
+    "8: HTTP 404",
+    "13: HTTP 404",
+    "15: HTTP 404",
+    "16: HTTP 404",
+    "17: HTTP 404",
+    "18: HTTP 404",
+    "19: HTTP 404",
+    "20: HTTP 404",
+    "21: HTTP 404",
+    "22: HTTP 404",
+    "23: HTTP 404",
+    "24: HTTP 404",
+    "28: HTTP 404",
+    "30: HTTP 404",
+    "26: HTTP 404",
+    "31: HTTP 404",
+    "27: HTTP 404",
+    "33: HTTP 404",
+    "34: HTTP 404",
+    "35: HTTP 404",
+    "36: HTTP 404",
+    "37: HTTP 404",
+    "29: HTTP 404",
+    "38: HTTP 404",
+    "41: HTTP 404",
+    "40: HTTP 404",
+    "43: HTTP 404",
+    "44: HTTP 404",
+    "45: HTTP 404",
+    "46: HTTP 404",
+    "47: HTTP 404",
+    "48: HTTP 404",
+    "51: HTTP 404",
+    "49: HTTP 404",
+    "53: HTTP 404",
+    "50: HTTP 404",
+    "54: HTTP 404",
+    "55: HTTP 404",
+    "52: HTTP 404",
+    "57: HTTP 404",
+    "56: HTTP 404",
+    "64: HTTP 404",
+    "63: HTTP 404",
+    "67: HTTP 404",
+    "65: HTTP 404",
+    "70: HTTP 404",
+    "72: HTTP 404",
+    "71: HTTP 404",
+    "73: HTTP 404",
+    "74: HTTP 404",
+    "77: HTTP 404",
+    "78: HTTP 404",
+    "79: HTTP 404",
+    "75: HTTP 404",
+    "82: HTTP 404",
+    "84: HTTP 404",
+    "83: HTTP 404",
+    "81: HTTP 404",
+    "86: HTTP 404",
+    "87: HTTP 404",
+    "89: HTTP 404",
+    "80: HTTP 404",
+    "97: HTTP 404",
+    "92: HTTP 404",
+    "98: HTTP 404",
+    "99: HTTP 404",
+    "96: HTTP 404",
+    "94: HTTP 404",
+    "100: HTTP 404",
+    "101: HTTP 404",
+    "103: HTTP 404",
+    "104: HTTP 404",
+    "105: HTTP 404",
+    "102: HTTP 404",
+    "106: HTTP 404",
+    "107: HTTP 404",
+    "108: HTTP 404",
+    "109: HTTP 404",
+    "111: HTTP 404",
+    "112: HTTP 404",
+    "110: HTTP 404",
+    "114: HTTP 404",
+    "113: HTTP 404"
+   ]
+  },
+  "qa-106": {
+   "name": "AbdulKareem Al Hazmi",
+   "path": "abdulkareem_al_hazmi/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-107": {
+   "name": "Muhammad Ayyoob [Taraweeh]",
+   "path": "muhammad_ayyoob_hq/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-108": {
+   "name": "Abdul-Mun'im Abdul-Mubdi'",
+   "path": "abdulmun3im_abdulmubdi2/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-109": {
+   "name": "Abdur-Rashid Sufi",
+   "path": "abdurrashid_sufi/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-110": {
+   "name": "Abdur-Rashid Sufi [Abi al-Haarith an al-Kasaa'ee]",
+   "path": "abdurrashid_sufi_abi_al7arith/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-111": {
+   "name": "Abdur-Rashid Sufi [ad-Doori an Abi Amr]",
+   "path": "abdurrashid_sufi_doori/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-112": {
+   "name": "Abdur-Rashid Sufi [Shu'bah an Asim]",
+   "path": "abdurrashid_sufi_shu3ba/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-113": {
+   "name": "Ahmad al-Huthaify",
+   "path": "ahmad_alhuthayfi/",
+   "ok": 69,
+   "bad": [
+    "2: HTTP 404",
+    "4: HTTP 404",
+    "5: HTTP 404",
+    "6: HTTP 404",
+    "7: HTTP 404",
+    "3: HTTP 404",
+    "8: HTTP 404",
+    "9: HTTP 404",
+    "11: HTTP 404",
+    "12: HTTP 404",
+    "13: HTTP 404",
+    "10: HTTP 404",
+    "16: HTTP 404",
+    "20: HTTP 404",
+    "25: HTTP 404",
+    "24: HTTP 404",
+    "28: HTTP 404",
+    "30: HTTP 404",
+    "31: HTTP 404",
+    "37: HTTP 404",
+    "33: HTTP 404",
+    "34: HTTP 404",
+    "36: HTTP 404",
+    "40: HTTP 404",
+    "41: HTTP 404",
+    "42: HTTP 404",
+    "39: HTTP 404",
+    "43: HTTP 404",
+    "46: HTTP 404",
+    "47: HTTP 404",
+    "48: HTTP 404",
+    "52: HTTP 404",
+    "53: HTTP 404",
+    "54: HTTP 404",
+    "59: HTTP 404",
+    "60: HTTP 404",
+    "58: HTTP 404",
+    "61: HTTP 404",
+    "67: HTTP 404",
+    "68: HTTP 404",
+    "70: HTTP 404",
+    "71: HTTP 404",
+    "79: HTTP 404",
+    "80: HTTP 404",
+    "82: HTTP 404"
+   ]
+  },
+  "qa-114": {
+   "name": "Ali al-Huthaify [Qaloon]",
+   "path": "huthayfi_qaloon/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-115": {
+   "name": "Abu Bakr al-Shatri [Taraweeh]",
+   "path": "abu_bakr_ash-shatri_tarawee7/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-116": {
+   "name": "Idrees Abkar",
+   "path": "idrees_abkar/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-117": {
+   "name": "Bandar Baleela",
+   "path": "bandar_baleela/",
+   "ok": 53,
+   "bad": [
+    "3: HTTP 404",
+    "4: HTTP 404",
+    "5: HTTP 404",
+    "6: HTTP 404",
+    "8: HTTP 404",
+    "7: HTTP 404",
+    "9: HTTP 404",
+    "10: HTTP 404",
+    "12: HTTP 404",
+    "11: HTTP 404",
+    "14: HTTP 404",
+    "15: HTTP 404",
+    "13: HTTP 404",
+    "16: HTTP 404",
+    "17: HTTP 404",
+    "18: HTTP 404",
+    "19: HTTP 404",
+    "26: HTTP 404",
+    "25: HTTP 404",
+    "27: HTTP 404",
+    "28: HTTP 404",
+    "36: HTTP 404",
+    "37: HTTP 404",
+    "43: HTTP 404",
+    "49: HTTP 404",
+    "51: HTTP 404",
+    "55: HTTP 404",
+    "81: HTTP 404",
+    "84: HTTP 404",
+    "83: HTTP 404",
+    "86: HTTP 404",
+    "82: HTTP 404",
+    "85: HTTP 404",
+    "87: HTTP 404",
+    "89: HTTP 404",
+    "88: HTTP 404",
+    "91: HTTP 404",
+    "92: HTTP 404",
+    "90: HTTP 404",
+    "94: HTTP 404",
+    "95: HTTP 404",
+    "96: HTTP 404",
+    "97: HTTP 404",
+    "93: HTTP 404",
+    "98: HTTP 404",
+    "99: HTTP 404",
+    "102: HTTP 404",
+    "100: HTTP 404",
+    "101: HTTP 404",
+    "103: HTTP 404",
+    "105: HTTP 404",
+    "104: HTTP 404",
+    "106: HTTP 404",
+    "107: HTTP 404",
+    "108: HTTP 404",
+    "109: HTTP 404",
+    "111: HTTP 404",
+    "113: HTTP 404",
+    "112: HTTP 404",
+    "114: HTTP 404",
+    "110: HTTP 404"
+   ]
+  },
+  "qa-118": {
+   "name": "Masjid Quba Taraweeh 1434",
+   "path": "masjid_quba_1434/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-119": {
+   "name": "Muhammad Khaleel",
+   "path": "muhammad_khaleel/",
+   "ok": 64,
+   "bad": [
+    "3: HTTP 404",
+    "4: HTTP 404",
+    "5: HTTP 404",
+    "7: HTTP 404",
+    "6: HTTP 404",
+    "2: HTTP 404",
+    "9: HTTP 404",
+    "8: HTTP 404",
+    "10: HTTP 404",
+    "12: HTTP 404",
+    "13: HTTP 404",
+    "11: HTTP 404",
+    "14: HTTP 404",
+    "18: HTTP 404",
+    "16: HTTP 404",
+    "20: HTTP 404",
+    "24: HTTP 404",
+    "26: HTTP 404",
+    "27: HTTP 404",
+    "29: HTTP 404",
+    "32: HTTP 404",
+    "33: HTTP 404",
+    "34: HTTP 404",
+    "35: HTTP 404",
+    "36: HTTP 404",
+    "38: HTTP 404",
+    "40: HTTP 404",
+    "39: HTTP 404",
+    "41: HTTP 404",
+    "43: HTTP 404",
+    "45: HTTP 404",
+    "44: HTTP 404",
+    "49: HTTP 404",
+    "48: HTTP 404",
+    "50: HTTP 404",
+    "51: HTTP 404",
+    "55: HTTP 404",
+    "57: HTTP 404",
+    "56: HTTP 404",
+    "62: HTTP 404",
+    "63: HTTP 404",
+    "64: HTTP 404",
+    "65: HTTP 404",
+    "66: HTTP 404",
+    "73: HTTP 404",
+    "74: HTTP 404",
+    "72: HTTP 404",
+    "75: HTTP 404",
+    "77: HTTP 404",
+    "76: HTTP 404"
+   ]
+  },
+  "qa-120": {
+   "name": "Makkah Taraweeh 1434",
+   "path": "makkah_1434/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-121": {
+   "name": "Muhammad al-Mehysni - Taraweeh 1435",
+   "path": "muhaisny_1435/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-122": {
+   "name": "Mahmoud Khaleel Al-Husary",
+   "path": "mahmood_khaleel_al-husaree_iza3a/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-123": {
+   "name": "Madinah Taraweeh 1435",
+   "path": "madinah_1435/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-124": {
+   "name": "Abdullah Matroud",
+   "path": "abdullah_matroud/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-125": {
+   "name": "AbdulWadood Haneef",
+   "path": "abdul_wadood_haneef_rare/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-126": {
+   "name": "Ahmad Nauina",
+   "path": "ahmad_nauina/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-127": {
+   "name": "Akram Al-Alaqmi",
+   "path": "akram_al_alaqmi/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-128": {
+   "name": "Ali Hajjaj Alsouasi",
+   "path": "ali_hajjaj_alsouasi/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-129": {
+   "name": "Mahmood Ali Al-Bana",
+   "path": "mahmood_ali_albana/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-130": {
+   "name": "Wadee Hammadi Al Yamani",
+   "path": "wadee_hammadi_al-yamani/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-131": {
+   "name": "Makkah Taraweeh 1435",
+   "path": "makkah_1435/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-132": {
+   "name": "Makkah Taraweeh 1436",
+   "path": "makkah_1436/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-133": {
+   "name": "Makkah Taraweeh 1437",
+   "path": "makkah_1437/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-135": {
+   "name": "Asim Abdul Aleem",
+   "path": "asim_abdulaleem/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-136": {
+   "name": "Abdallah Abdal",
+   "path": "abdallah_abdal/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-137": {
+   "name": "Abdur-Rashid Sufi [Soosi, 2020]",
+   "path": "abdurrashid_sufi_soosi_2020/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-138": {
+   "name": "Adel Kalbani",
+   "path": "adel_kalbani_1437/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-139": {
+   "name": "Hatem Farid - Taraweeh 1430",
+   "path": "hatem_farid/taraweeh1430/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-140": {
+   "name": "Hatem Farid - Taraweeh 1434",
+   "path": "hatem_farid/taraweeh1434/",
+   "ok": 24,
+   "bad": [
+    "25: HTTP 404",
+    "26: HTTP 404",
+    "29: HTTP 404",
+    "28: HTTP 404",
+    "30: HTTP 404",
+    "27: HTTP 404",
+    "31: HTTP 404",
+    "32: HTTP 404",
+    "35: HTTP 404",
+    "34: HTTP 404",
+    "36: HTTP 404",
+    "33: HTTP 404",
+    "37: HTTP 404",
+    "38: HTTP 404",
+    "39: HTTP 404",
+    "41: HTTP 404",
+    "42: HTTP 404",
+    "43: HTTP 404",
+    "44: HTTP 404",
+    "40: HTTP 404",
+    "45: HTTP 404",
+    "47: HTTP 404",
+    "48: HTTP 404",
+    "46: HTTP 404",
+    "50: HTTP 404",
+    "51: HTTP 404",
+    "52: HTTP 404",
+    "54: HTTP 404",
+    "55: HTTP 404",
+    "53: HTTP 404",
+    "49: HTTP 404",
+    "56: HTTP 404",
+    "57: HTTP 404",
+    "60: HTTP 404",
+    "61: HTTP 404",
+    "62: HTTP 404",
+    "59: HTTP 404",
+    "63: HTTP 404",
+    "64: HTTP 404",
+    "65: HTTP 404",
+    "66: HTTP 404",
+    "58: HTTP 404",
+    "67: HTTP 404",
+    "68: HTTP 404",
+    "71: HTTP 404",
+    "69: HTTP 404",
+    "73: HTTP 404",
+    "72: HTTP 404",
+    "70: HTTP 404",
+    "75: HTTP 404",
+    "74: HTTP 404",
+    "77: HTTP 404",
+    "78: HTTP 404",
+    "76: HTTP 404",
+    "79: HTTP 404",
+    "80: HTTP 404",
+    "81: HTTP 404",
+    "83: HTTP 404",
+    "84: HTTP 404",
+    "85: HTTP 404",
+    "82: HTTP 404",
+    "87: HTTP 404",
+    "89: HTTP 404",
+    "90: HTTP 404",
+    "88: HTTP 404",
+    "86: HTTP 404",
+    "91: HTTP 404",
+    "92: HTTP 404",
+    "94: HTTP 404",
+    "93: HTTP 404",
+    "95: HTTP 404",
+    "96: HTTP 404",
+    "97: HTTP 404",
+    "98: HTTP 404",
+    "99: HTTP 404",
+    "100: HTTP 404",
+    "101: HTTP 404",
+    "102: HTTP 404",
+    "104: HTTP 404",
+    "106: HTTP 404",
+    "105: HTTP 404",
+    "103: HTTP 404",
+    "107: HTTP 404",
+    "108: HTTP 404",
+    "111: HTTP 404",
+    "112: HTTP 404",
+    "110: HTTP 404",
+    "114: HTTP 404",
+    "113: HTTP 404",
+    "109: HTTP 404"
+   ]
+  },
+  "qa-141": {
+   "name": "Mahmoud Khaleel Al-Husary (Muallam)",
+   "path": "husary_muallim/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-142": {
+   "name": "Mahmoud Khaleel Al-Husary (with Children)",
+   "path": "husary_muallim_kids_repeat/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-143": {
+   "name": "Madinah Taraweeh 1434",
+   "path": "madinah_1434/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-144": {
+   "name": "Madinah Taraweeh 1436",
+   "path": "madinah_1436/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-145": {
+   "name": "Madinah Taraweeh 1437",
+   "path": "madinah_1437/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-146": {
+   "name": "Madinah Taraweeh 1439",
+   "path": "madinah_1439/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-147": {
+   "name": "Madinah Taraweeh 1440",
+   "path": "madinah_1440/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-148": {
+   "name": "Madinah Taraweeh 1441",
+   "path": "madinah_1441/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-149": {
+   "name": "Madinah Taraweeh 1442",
+   "path": "madinah_1442/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-150": {
+   "name": "Makkah Taraweeh 1438",
+   "path": "makkah_1438/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-151": {
+   "name": "Makkah Taraweeh 1439",
+   "path": "makkah_1439/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-152": {
+   "name": "Makkah Taraweeh 1440",
+   "path": "makkah_1440/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-153": {
+   "name": "Makkah Taraweeh 1441",
+   "path": "makkah_1441/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-154": {
+   "name": "Makkah Taraweeh 1442",
+   "path": "makkah_1442/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-155": {
+   "name": "Noreen Siddiq [ad-Doori an Abi Amr]",
+   "path": "noreen_siddiq/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-156": {
+   "name": "Sa`ud ash-Shuraym [older recitation]",
+   "path": "sa3ood_al-shuraym/older/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-157": {
+   "name": "Sudais and Shuraym [older recitation]",
+   "path": "sodais_and_shuraim/older/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-158": {
+   "name": "Abdullah Ali Jabir",
+   "path": "ali_jaber/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-159": {
+   "name": "Maher al-Muaiqly",
+   "path": "maher_almu3aiqly/year1440/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-160": {
+   "name": "Bandar Baleela",
+   "path": "bandar_baleela/complete/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-161": {
+   "name": "Khalifah Taniji",
+   "path": "khalifah_taniji/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-162": {
+   "name": "Abdulrahman al-Shahat",
+   "path": "abdulrahman_al_shahat/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-163": {
+   "name": "Abdulaziz bin Saleh al-Zahrani",
+   "path": "abdulaziz_bin_saleh_alzahrani/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-164": {
+   "name": "Mahmoud Khaleel Al-Husary [Mujawwad]",
+   "path": "generated/husary_mujawwad/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-165": {
+   "name": "Ibrahim Walk",
+   "path": "ibrahim_walk/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-166": {
+   "name": "Alijon Qari",
+   "path": "alijon_qari/mp3/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-167": {
+   "name": "Badr Al Turki",
+   "path": "badr_al_turki/mp3/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-168": {
+   "name": "Raad Mohammad al-Kurdi",
+   "path": "raad_mohammad_al_kurdi/mp3/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-169": {
+   "name": "Peshawa Qadir al-Kurdi",
+   "path": "peshawa_qadir_al-kurdi/mp3/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-170": {
+   "name": "Farman Shawani",
+   "path": "farman_shawani/mp3/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-171": {
+   "name": "Madinah Taraweeh 1443",
+   "path": "madinah_1443/mp3/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-172": {
+   "name": "Madinah Taraweeh 1444",
+   "path": "madinah_1444/mp3/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-173": {
+   "name": "Madinah Taraweeh 1445",
+   "path": "madinah_1445/mp3/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-174": {
+   "name": "Madinah Taraweeh 1446",
+   "path": "madinah_1446/mp3/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-175": {
+   "name": "Makkah Taraweeh 1443",
+   "path": "makkah_1443/mp3/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-176": {
+   "name": "Makkah Taraweeh 1444",
+   "path": "makkah_1444/mp3/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-177": {
+   "name": "Makkah Taraweeh 1445",
+   "path": "makkah_1445/mp3/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-178": {
+   "name": "Makkah Taraweeh 1446",
+   "path": "makkah_1446/mp3/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-179": {
+   "name": "Makkah Taraweeh 1447",
+   "path": "makkah_1447/mp3/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-180": {
+   "name": "Madinah Taraweeh 1447",
+   "path": "madinah_1447/mp3/",
+   "ok": 114,
+   "bad": []
+  },
+  "qa-181": {
+   "name": "Ahmad Tahoun",
+   "path": "ahmad_tahoun/mp3/",
+   "ok": 114,
+   "bad": []
+  }
+ },
+ "problems": [
+  {
+   "id": "qa-20",
+   "name": "Sudais and Shuraym",
+   "bad": 3,
+   "first": [
+    "7: HTTP 404",
+    "33: HTTP 404",
+    "46: HTTP 404"
+   ]
+  },
+  {
+   "id": "qa-25",
+   "name": "Madinah Taraweeh 1419",
+   "bad": 1,
+   "first": [
+    "39: HTTP 404"
+   ]
+  },
+  {
+   "id": "qa-26",
+   "name": "Muhammad al-Mehysni",
+   "bad": 2,
+   "first": [
+    "6: HTTP 404",
+    "33: HTTP 404"
+   ]
+  },
+  {
+   "id": "qa-28",
+   "name": "Ibrahim Al-Jibrin",
+   "bad": 45,
+   "first": [
+    "2: HTTP 404",
+    "6: HTTP 404",
+    "5: HTTP 404",
+    "9: HTTP 404",
+    "10: HTTP 404",
+    "11: HTTP 404"
+   ]
+  },
+  {
+   "id": "qa-31",
+   "name": "Saad al-Ghamdi (Partial)",
+   "bad": 64,
+   "first": [
+    "2: HTTP 404",
+    "3: HTTP 404",
+    "1: HTTP 404",
+    "6: HTTP 404",
+    "5: HTTP 404",
+    "4: HTTP 404"
+   ]
+  },
+  {
+   "id": "qa-32",
+   "name": "Muhammad Jibreel (Partial)",
+   "bad": 87,
+   "first": [
+    "2: HTTP 404",
+    "3: HTTP 404",
+    "4: HTTP 404",
+    "5: HTTP 404",
+    "6: HTTP 404",
+    "7: HTTP 404"
+   ]
+  },
+  {
+   "id": "qa-35",
+   "name": "Saleh al Taleb",
+   "bad": 82,
+   "first": [
+    "2: HTTP 404",
+    "3: HTTP 404",
+    "4: HTTP 404",
+    "6: HTTP 404",
+    "7: HTTP 404",
+    "5: HTTP 404"
+   ]
+  },
+  {
+   "id": "qa-45",
+   "name": "Makkah Taraweeh 1425",
+   "bad": 1,
+   "first": [
+    "47: HTTP 404"
+   ]
+  },
+  {
+   "id": "qa-49",
+   "name": "Mishari ibn Rashid al-`Afasy with Saabir [Muhsin Khan Translation]",
+   "bad": 30,
+   "first": [
+    "3: HTTP 404",
+    "4: HTTP 404",
+    "5: HTTP 404",
+    "6: HTTP 404",
+    "7: HTTP 404",
+    "2: HTTP 404"
+   ]
+  },
+  {
+   "id": "qa-51",
+   "name": "Maher al-Muaiqly [Assorted]",
+   "bad": 84,
+   "first": [
+    "1: HTTP 404",
+    "2: HTTP 404",
+    "7: HTTP 404",
+    "10: HTTP 404",
+    "18: HTTP 404",
+    "21: HTTP 404"
+   ]
+  },
+  {
+   "id": "qa-52",
+   "name": "Maher al-Muaiqly [1422-1423]",
+   "bad": 100,
+   "first": [
+    "2: HTTP 404",
+    "8: HTTP 404",
+    "10: HTTP 404",
+    "11: HTTP 404",
+    "9: HTTP 404",
+    "7: HTTP 404"
+   ]
+  },
+  {
+   "id": "qa-53",
+   "name": "Muhammad al-Luhaidan",
+   "bad": 3,
+   "first": [
+    "2: HTTP 404",
+    "6: HTTP 404",
+    "112: HTTP 404"
+   ]
+  },
+  {
+   "id": "qa-56",
+   "name": "Ibrahim Al-Jibreen [1426-1427]",
+   "bad": 47,
+   "first": [
+    "1: HTTP 404",
+    "2: HTTP 404",
+    "3: HTTP 404",
+    "5: HTTP 404",
+    "4: HTTP 404",
+    "6: HTTP 404"
+   ]
+  },
+  {
+   "id": "qa-65",
+   "name": "Maher al-Muaiqly",
+   "bad": 1,
+   "first": [
+    "5: HTTP 404"
+   ]
+  },
+  {
+   "id": "qa-67",
+   "name": "Sudais and Shuraym [Urdu Translation]",
+   "bad": 19,
+   "first": [
+    "2: HTTP 404",
+    "5: HTTP 404",
+    "7: HTTP 404",
+    "4: HTTP 404",
+    "3: HTTP 404",
+    "6: HTTP 404"
+   ]
+  },
+  {
+   "id": "qa-74",
+   "name": "Dr. Shawqy Hamed [Murattal]",
+   "bad": 42,
+   "first": [
+    "2: HTTP 404",
+    "3: HTTP 404",
+    "4: HTTP 404",
+    "7: HTTP 404",
+    "6: HTTP 404",
+    "79: HTTP 404"
+   ]
+  },
+  {
+   "id": "qa-75",
+   "name": "Dr. Shawqy Hamed [Mujawwad]",
+   "bad": 110,
+   "first": [
+    "1: HTTP 404",
+    "2: HTTP 404",
+    "3: HTTP 404",
+    "4: HTTP 404",
+    "5: HTTP 404",
+    "6: HTTP 404"
+   ]
+  },
+  {
+   "id": "qa-78",
+   "name": "Mahmoud Khalil Al-Husary [Doori]",
+   "bad": 1,
+   "first": [
+    "2: HTTP 404"
+   ]
+  },
+  {
+   "id": "qa-80",
+   "name": "Salah Al-Hashim",
+   "bad": 2,
+   "first": [
+    "39: HTTP 404",
+    "98: HTTP 404"
+   ]
+  },
+  {
+   "id": "qa-85",
+   "name": "Hatem Farid",
+   "bad": 54,
+   "first": [
+    "8: HTTP 404",
+    "21: HTTP 404",
+    "27: HTTP 404",
+    "32: HTTP 404",
+    "30: HTTP 404",
+    "29: HTTP 404"
+   ]
+  },
+  {
+   "id": "qa-96",
+   "name": "Hatem Farid - Taraweeh 1433",
+   "bad": 38,
+   "first": [
+    "9: HTTP 404",
+    "78: HTTP 404",
+    "79: HTTP 404",
+    "80: HTTP 404",
+    "82: HTTP 404",
+    "83: HTTP 404"
+   ]
+  },
+  {
+   "id": "qa-105",
+   "name": "Khalid Al Ghamdi",
+   "bad": 93,
+   "first": [
+    "1: HTTP 404",
+    "2: HTTP 404",
+    "3: HTTP 404",
+    "4: HTTP 404",
+    "6: HTTP 404",
+    "5: HTTP 404"
+   ]
+  },
+  {
+   "id": "qa-113",
+   "name": "Ahmad al-Huthaify",
+   "bad": 45,
+   "first": [
+    "2: HTTP 404",
+    "4: HTTP 404",
+    "5: HTTP 404",
+    "6: HTTP 404",
+    "7: HTTP 404",
+    "3: HTTP 404"
+   ]
+  },
+  {
+   "id": "qa-117",
+   "name": "Bandar Baleela",
+   "bad": 61,
+   "first": [
+    "3: HTTP 404",
+    "4: HTTP 404",
+    "5: HTTP 404",
+    "6: HTTP 404",
+    "8: HTTP 404",
+    "7: HTTP 404"
+   ]
+  },
+  {
+   "id": "qa-119",
+   "name": "Muhammad Khaleel",
+   "bad": 50,
+   "first": [
+    "3: HTTP 404",
+    "4: HTTP 404",
+    "5: HTTP 404",
+    "7: HTTP 404",
+    "6: HTTP 404",
+    "2: HTTP 404"
+   ]
+  },
+  {
+   "id": "qa-140",
+   "name": "Hatem Farid - Taraweeh 1434",
+   "bad": 90,
+   "first": [
+    "25: HTTP 404",
+    "26: HTTP 404",
+    "29: HTTP 404",
+    "28: HTTP 404",
+    "30: HTTP 404",
+    "27: HTTP 404"
+   ]
+  }
+ ],
+ "summary": {
+  "sheikhs": 0,
+  "sheikhSurahsOk": 0,
+  "library": 177,
+  "libraryFilesOk": 19023,
+  "recitersWithProblems": 26,
+  "failedChecks": 1155,
+  "group": "library",
+  "full": true
+ }
+}

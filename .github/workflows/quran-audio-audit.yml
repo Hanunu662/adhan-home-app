@@ -1,0 +1,77 @@
+name: Quran audio audit (public runner)
+
+# The full Quran audio check (18 Dec 2026 brief): every sheikh, every surah, every ayah file for verse-by-verse
+# sources; every spoken translation, every ayah; the QuranicAudio library; and what the sources offer (new spoken
+# translation languages, word timings for the seven sheikhs without them). Runs in parallel jobs because the cloud
+# workspace can't reach the audio sites. Results go back to the branch in docs/audio/.
+on:
+  workflow_dispatch:
+  push:
+    branches: [quran-audit]
+    paths:
+      - .github/workflows/quran-audio-audit.yml
+      - scripts/audio/**
+      - run.txt
+
+permissions:
+  contents: write
+
+concurrency:
+  group: quran-audio-audit-${{ github.ref_name }}
+  cancel-in-progress: true
+
+jobs:
+  explore:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node scripts/audio/quran_explore.mjs
+      - name: Save explore now
+        run: |
+          mkdir -p results && cp docs/audio/quran-explore.json results/
+          git config user.name "adhan-home-bot"
+          git config user.email "adhan-home-bot@users.noreply.github.com"
+          git add results && git commit -q -m "Explore results" || exit 0
+          for i in 1 2 3 4 5; do git pull --rebase -q origin "${GITHUB_REF_NAME}" && git push -q origin "HEAD:${GITHUB_REF_NAME}" && break; sleep 7; done
+
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { name: ea, group: ea, only: '', tr: '' }
+          - { name: in, group: in, only: '', tr: '' }
+          - { name: qf, group: qf, only: '', tr: '' }
+          - { name: qfch, group: qfch, only: '', tr: '' }
+          - { name: mq, group: mq, only: '', tr: '' }
+          - { name: mq4, group: mq4, only: '', tr: '' }
+          - { name: library, group: '', only: library, tr: '' }
+          - { name: tr-qe, group: '', only: translations, tr: qe }
+          - { name: tr-aq, group: '', only: translations, tr: aq }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check ${{ matrix.name }}
+        env:
+          GROUP: ${{ matrix.group }}
+          ONLY: ${{ matrix.only }}
+          TR: ${{ matrix.tr }}
+          FULL: '1'
+          OUT: docs/audio/check-${{ matrix.name }}.json
+        run: node scripts/audio/check_reciters.mjs
+      - name: Save ${{ matrix.name }}
+        if: always()
+        run: |
+          mkdir -p results && cp docs/audio/check-${{ matrix.name }}.json results/ || exit 0
+          git config user.name "adhan-home-bot"
+          git config user.email "adhan-home-bot@users.noreply.github.com"
+          git add results && git commit -q -m "Check results: ${{ matrix.name }}" || exit 0
+          for i in 1 2 3 4 5 6 7 8; do git pull --rebase -q origin "${GITHUB_REF_NAME}" && git push -q origin "HEAD:${GITHUB_REF_NAME}" && break; sleep $((RANDOM % 10 + 5)); done

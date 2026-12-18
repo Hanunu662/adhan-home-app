@@ -1,0 +1,562 @@
+{
+ "ran": "2026-12-18T17:31:38.105Z",
+ "aqcAudio": [
+  {
+   "id": "ar.abdulbasitmurattal",
+   "language": "ar",
+   "name": "عبد الباسط عبد الصمد المرتل",
+   "englishName": "Abdul Basit",
+   "ayahs1": 7,
+   "ayahs114": 6,
+   "sampleText": "﻿بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+   "audio": "https://cdn.islamic.network/quran/audio/192/ar.abdulbasitmurattal/1.mp3",
+   "audioHead": {
+    "status": 200,
+    "type": "audio/mpeg",
+    "size": 0
+   },
+   "lastAudioHead": {
+    "status": 200,
+    "type": "audio/mpeg",
+    "size": 0
+   }
+  },
+  {
+   "id": "ar.minshawi",
+   "language": "ar",
+   "name": "محمد صديق المنشاوي",
+   "englishName": "Minshawi",
+   "ayahs1": 7,
+   "ayahs114": 6,
+   "sampleText": "﻿بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+   "audio": "https://cdn.islamic.network/quran/audio/128/ar.minshawi/1.mp3",
+   "audioHead": {
+    "status": 200,
+    "type": "audio/mpeg",
+    "size": 0
+   },
+   "lastAudioHead": {
+    "status": 200,
+    "type": "audio/mpeg",
+    "size": 0
+   }
+  },
+  {
+   "id": "ar.minshawimujawwad",
+   "language": "ar",
+   "name": "محمد صديق المنشاوي (المجود)",
+   "englishName": "Minshawy (Mujawwad)",
+   "ayahs1": 7,
+   "ayahs114": 6,
+   "sampleText": "﻿بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+   "audio": "https://cdn.islamic.network/quran/audio/64/ar.minshawimujawwad/1.mp3",
+   "audioHead": {
+    "status": 200,
+    "type": "audio/mpeg",
+    "size": 0
+   },
+   "lastAudioHead": {
+    "status": 200,
+    "type": "audio/mpeg",
+    "size": 0
+   }
+  },
+  {
+   "id": "fa.hedayatfarfooladvand",
+   "language": "fa",
+   "name": "فولادوند (با صدای هدایت‌فر)",
+   "englishName": "Fooladvand (read by Hedayatfar)",
+   "ayahs1": 7,
+   "ayahs114": 6,
+   "sampleText": "﻿بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+   "audio": "https://cdn.islamic.network/quran/audio/40/fa.hedayatfarfooladvand/1.mp3",
+   "audioHead": {
+    "status": 200,
+    "type": "audio/mpeg",
+    "size": 0
+   },
+   "lastAudioHead": {
+    "status": 200,
+    "type": "audio/mpeg",
+    "size": 0
+   }
+  },
+  {
+   "id": "ar.minshawi-2",
+   "language": "ar",
+   "name": "محمد صديق المنشاوي",
+   "englishName": "Minshawi",
+   "ayahs1": 7,
+   "ayahs114": 6,
+   "sampleText": "﻿بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+   "audio": "https://cdn.islamic.network/quran/audio/128/ar.minshawi-2/1.mp3",
+   "audioHead": {
+    "status": 200,
+    "type": "audio/mpeg",
+    "size": 0
+   },
+   "lastAudioHead": {
+    "status": 200,
+    "type": "audio/mpeg",
+    "size": 0
+   }
+  },
+  {
+   "id": "tr.vakfi-audio",
+   "language": "tr",
+   "name": "Diyanet Vakfı",
+   "englishName": "Diyanet Vakfı",
+   "ayahs1": 7,
+   "ayahs114": 6,
+   "sampleText": "﻿بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+   "audio": "https://cdn.islamic.network/quran/audio/128/tr.vakfi-audio/1.mp3",
+   "audioHead": {
+    "status": 200,
+    "type": "audio/mpeg",
+    "size": 0
+   },
+   "lastAudioHead": {
+    "status": 200,
+    "type": "audio/mpeg",
+    "size": 0
+   }
+  }
+ ],
+ "aqcTextSameLanguage": [
+  {
+   "id": "fa.ayati",
+   "language": "fa",
+   "englishName": "AbdolMohammad Ayati"
+  },
+  {
+   "id": "fa.fooladvand",
+   "language": "fa",
+   "englishName": "Mohammad Mahdi Fooladvand"
+  },
+  {
+   "id": "fa.ghomshei",
+   "language": "fa",
+   "englishName": "Mahdi Elahi Ghomshei"
+  },
+  {
+   "id": "fa.makarem",
+   "language": "fa",
+   "englishName": "Naser Makarem Shirazi"
+  },
+  {
+   "id": "tr.ates",
+   "language": "tr",
+   "englishName": "Suleyman Ates"
+  },
+  {
+   "id": "tr.bulac",
+   "language": "tr",
+   "englishName": "Alİ Bulaç"
+  },
+  {
+   "id": "tr.diyanet",
+   "language": "tr",
+   "englishName": "Diyanet Isleri"
+  },
+  {
+   "id": "tr.golpinarli",
+   "language": "tr",
+   "englishName": "Abdulbaki Golpinarli"
+  },
+  {
+   "id": "tr.ozturk",
+   "language": "tr",
+   "englishName": "Yasar Nuri Ozturk"
+  },
+  {
+   "id": "tr.vakfi",
+   "language": "tr",
+   "englishName": "Diyanet Vakfi"
+  },
+  {
+   "id": "tr.yazir",
+   "language": "tr",
+   "englishName": "Elmalili Hamdi Yazir"
+  },
+  {
+   "id": "tr.yildirim",
+   "language": "tr",
+   "englishName": "Suat Yildirim"
+  },
+  {
+   "id": "tr.yuksel",
+   "language": "tr",
+   "englishName": "Edip Yüksel"
+  },
+  {
+   "id": "fa.ansarian",
+   "language": "fa",
+   "englishName": "Hussain Ansarian"
+  },
+  {
+   "id": "fa.bahrampour",
+   "language": "fa",
+   "englishName": "Abolfazl Bahrampour"
+  },
+  {
+   "id": "fa.khorramshahi",
+   "language": "fa",
+   "englishName": "Baha'oddin Khorramshahi"
+  },
+  {
+   "id": "fa.mojtabavi",
+   "language": "fa",
+   "englishName": "Sayyed Jalaloddin Mojtabavi"
+  },
+  {
+   "id": "fa.khorramdel",
+   "language": "fa",
+   "englishName": "Mostafa Khorramdel"
+  },
+  {
+   "id": "fa.moezzi",
+   "language": "fa",
+   "englishName": "Mohammad Kazem Moezzi"
+  },
+  {
+   "id": "quran-buck",
+   "language": "ar",
+   "englishName": "Buck"
+  },
+  {
+   "id": "fa.gharaati",
+   "language": "fa",
+   "englishName": "Mohsen Gharaati"
+  },
+  {
+   "id": "fa.sadeqi",
+   "language": "fa",
+   "englishName": "Mohammad Sadeqi Tehrani"
+  },
+  {
+   "id": "fa.safavi",
+   "language": "fa",
+   "englishName": "Mohammad Reza Safavi"
+  }
+ ],
+ "quranEnc": {
+  "total": 78,
+  "withAudio": [
+   {
+    "key": "english_rwwad",
+    "language": "en",
+    "title": "English Translation - Rowwad Translation Center",
+    "version": "1.0.22",
+    "audio": "https://d.quranenc.com/data/audio/english_rwwad/",
+    "first": {
+     "status": 200,
+     "type": "audio/mpeg",
+     "size": 74272
+    },
+    "last": {
+     "status": 200,
+     "type": "audio/mpeg",
+     "size": 116839
+    }
+   },
+   {
+    "key": "french_rashid",
+    "language": "fr",
+    "title": "French Translation - Rachid Maach",
+    "version": "1.0.3",
+    "audio": "https://d.quranenc.com/data/audio/french_rashid/",
+    "first": {
+     "status": 200,
+     "type": "audio/mpeg",
+     "size": 69222
+    },
+    "last": {
+     "status": 200,
+     "type": "audio/mpeg",
+     "size": 54210
+    }
+   },
+   {
+    "key": "portuguese_nasr",
+    "language": "pt",
+    "title": "Portuguese Translation - Helmi Nasr",
+    "version": "1.4.1",
+    "audio": "https://d.quranenc.com/data/audio/portuguese_nasr/",
+    "first": {
+     "status": 200,
+     "type": "audio/mpeg",
+     "size": 25303
+    },
+    "last": {
+     "status": 200,
+     "type": "audio/mpeg",
+     "size": 22377
+    }
+   },
+   {
+    "key": "dutch_center",
+    "language": "nl",
+    "title": "Dutch Translation - Rowwad Translation Center",
+    "version": "2.0.10",
+    "audio": "https://d.quranenc.com/data/audio/dutch_center/",
+    "first": {
+     "status": 200,
+     "type": "audio/mpeg",
+     "size": 34081
+    },
+    "last": {
+     "status": 200,
+     "type": "audio/mpeg",
+     "size": 15273
+    }
+   },
+   {
+    "key": "azeri_musayev",
+    "language": "az",
+    "title": "Azerbaijani Translation - Ali Khan Musayev",
+    "version": "1.0.4",
+    "audio": "https://d.quranenc.com/data/audio/azeri_musayev/",
+    "first": {
+     "status": 200,
+     "type": "audio/mpeg",
+     "size": 59600
+    },
+    "last": {
+     "status": 200,
+     "type": "audio/mpeg",
+     "size": 88376
+    }
+   },
+   {
+    "key": "tagalog_rwwad",
+    "language": "tl",
+    "title": "Filipino Translation (Tagalog) - Rowwad Translation Center",
+    "version": "1.1.4",
+    "audio": "https://d.quranenc.com/data/audio/tagalog_rwwad/",
+    "first": {
+     "status": 200,
+     "type": "audio/mpeg",
+     "size": 147402
+    },
+    "last": {
+     "status": 200,
+     "type": "audio/mpeg",
+     "size": 60674
+    }
+   },
+   {
+    "key": "chinese_suliman",
+    "language": "zh",
+    "title": "Chinese Translation - Muhammad Suleiman",
+    "version": "1.0.8",
+    "audio": "https://d.quranenc.com/data/audio/chinese_suliman/",
+    "first": {
+     "status": 200,
+     "type": "audio/mpeg",
+     "size": 222968
+    },
+    "last": {
+     "status": 200,
+     "type": "audio/mpeg",
+     "size": 59074
+    }
+   },
+   {
+    "key": "vietnamese_rwwad",
+    "language": "vi",
+    "title": "Vietnamese Translation - Rowwad Translation Center",
+    "version": "1.0.10",
+    "audio": "https://d.quranenc.com/data/audio/vietnamese_rwwad/",
+    "first": {
+     "status": 200,
+     "type": "audio/mpeg",
+     "size": 110239
+    },
+    "last": {
+     "status": 200,
+     "type": "audio/mpeg",
+     "size": 41716
+    }
+   },
+   {
+    "key": "persian_ih",
+    "language": "fa",
+    "title": "Persian Translation - Rowwad Translation Center",
+    "version": "1.1.3",
+    "audio": "https://d.quranenc.com/data/audio/persian_ih/",
+    "first": {
+     "status": 200,
+     "type": "audio/mpeg",
+     "size": 117071
+    },
+    "last": {
+     "status": 200,
+     "type": "audio/mpeg",
+     "size": 104275
+    }
+   },
+   {
+    "key": "assamese_rafeeq",
+    "language": "as",
+    "title": "Assamese Translation - Rafiqul Islam Habibur-Rahman",
+    "version": "1.0.5",
+    "audio": "https://d.quranenc.com/data/audio/assamese_rafeeq/",
+    "first": {
+     "status": 200,
+     "type": "audio/mpeg",
+     "size": 96010
+    },
+    "last": {
+     "status": 200,
+     "type": "audio/mpeg",
+     "size": 64958
+    }
+   },
+   {
+    "key": "tamil_omar_brief",
+    "language": "ta",
+    "title": "Tamil Translation - Omar Sharif - Abridged Version",
+    "version": "1.0.2",
+    "audio": "https://d.quranenc.com/data/audio/tamil_omar_brief/",
+    "first": {
+     "status": 200,
+     "type": "audio/mpeg",
+     "size": 239294
+    },
+    "last": {
+     "status": 200,
+     "type": "audio/mpeg",
+     "size": 365383
+    }
+   },
+   {
+    "key": "sinhalese_mahir",
+    "language": "si",
+    "title": "Sinhalese Translation - Rowwad Translation Center",
+    "version": "1.0.6",
+    "audio": "https://d.quranenc.com/data/audio/sinhalese_mahir/",
+    "first": {
+     "status": 200,
+     "type": "audio/mpeg",
+     "size": 118873
+    },
+    "last": {
+     "status": 200,
+     "type": "audio/mpeg",
+     "size": 95104
+    }
+   },
+   {
+    "key": "somali_yacob",
+    "language": "so",
+    "title": "Somali Translation - Abdullah Hasan Yaqoub",
+    "version": "1.0.27",
+    "audio": "https://d.quranenc.com/data/audio/somali_yacob/",
+    "first": {
+     "status": 200,
+     "type": "audio/mpeg",
+     "size": 145264
+    },
+    "last": {
+     "status": 200,
+     "type": "audio/mpeg",
+     "size": 64469
+    }
+   }
+  ]
+ },
+ "quranEncFields": [
+  "key",
+  "direction",
+  "language_iso_code",
+  "version",
+  "last_update",
+  "title",
+  "description",
+  "file",
+  "database_url",
+  "database_uncompressed_url",
+  "pdf_url",
+  "pdf_size",
+  "pdf_cover",
+  "pdf_pure_url",
+  "pdf_pure_size",
+  "pdf_pure_cover",
+  "pdf_mobile_url",
+  "pdf_mobile_size",
+  "pdf_mobile_cover",
+  "epub_url",
+  "epub_size",
+  "csv_url",
+  "csv_size",
+  "xml_url",
+  "xml_size",
+  "excel_url",
+  "excel_size",
+  "audio_path"
+ ],
+ "everyAyahTranslations": [
+  {
+   "folder": "English\\/Sahih_Intnl_Ibrahim_Walk_192kbps",
+   "name": "(English) Translated by Sahih International Recited by Ibrahim Walk"
+  },
+  {
+   "folder": "translations\\/Makarem_Kabiri_16Kbps",
+   "name": "(Persian) Translated by Makarem Recited by Kabiri"
+  },
+  {
+   "folder": "translations\\/Fooladvand_Hedayatfar_40Kbps",
+   "name": "(Persian) Translated by Fooladvand Recited by Hedayatfar"
+  },
+  {
+   "folder": "translations\\/azerbaijani\\/balayev",
+   "name": "Balayev"
+  },
+  {
+   "folder": "translations/urdu_shamshad_ali_khan_46kbps",
+   "name": "(Urdu) Shamshad Ali Khan"
+  },
+  {
+   "folder": "translations/besim_korkut_ajet_po_ajet",
+   "name": "Besim Korkut (Bosnian)"
+  },
+  {
+   "folder": "translations/urdu_farhat_hashmi",
+   "name": "Farhat Hashmi (Urdu word for word translation)"
+  }
+ ],
+ "everyAyahCount": 79,
+ "wordTimings": {
+  "in-ar.aymanswoaid": {
+   "mp3quran": [],
+   "qdc": []
+  },
+  "in-ar.parhizgar": {
+   "mp3quran": [],
+   "qdc": []
+  },
+  "ea-alili": {
+   "mp3quran": [],
+   "qdc": []
+  },
+  "ea-mansoori": {
+   "mp3quran": [],
+   "qdc": []
+  },
+  "ea-w-dosary": {
+   "mp3quran": [],
+   "qdc": []
+  },
+  "ea-w-jazaery": {
+   "mp3quran": [],
+   "qdc": []
+  },
+  "ea-w-basit": {
+   "mp3quran": [],
+   "qdc": []
+  }
+ },
+ "mp3quranV4Count": 0,
+ "mp3quranV4Sample": [],
+ "qdcCount": 14
+}

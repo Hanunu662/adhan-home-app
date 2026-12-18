@@ -19,6 +19,8 @@ const LIMIT = Number(process.env.LIMIT || 0); // reciters per group, for a quick
 const QF = 'https://api.quran.com/api/v4', QDC = 'https://api.quran.com/api/qdc', ALQ = 'https://api.alquran.cloud/v1';
 const pad = (n) => String(n).padStart(3, '0');
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+const PER_SURAH = Number(process.env.PER_SURAH || 6);
+const SURAHS_AT_ONCE = Number(process.env.SURAHS_AT_ONCE || 0);
 
 // ---------- robots.txt ----------
 const robotsCache = new Map();
@@ -118,8 +120,15 @@ async function v4Check(code, s, verses) {
 
 async function surahCheck(src, s, verses) {
   const pick = (n) => (FULL ? Array.from({ length: n }, (_, i) => i + 1) : [...new Set([1, Math.ceil(n / 2), n])]);
+  // A few files at a time per surah (a whole surah at once opened hundreds of connections and the CDNs dropped
+  // them: "fetch failed"). Anything that still fails on a network error gets a slow second look, one at a time.
   const several = async (urls, nums) => {
-    const res = await Promise.all(urls.map(audioOk));
+    const res = new Array(urls.length);
+    await pool(urls.map((u, k) => [u, k]), PER_SURAH, async ([u, k]) => { res[k] = await audioOk(u); });
+    for (let k = 0; k < urls.length; k++) {
+      if (res[k].ok || /HTTP 4\d\d|web page|bytes|no address/.test(res[k].error)) continue;
+      for (let t = 0; t < 3 && !res[k].ok; t++) { await sleep(1500 * (t + 1)); res[k] = await audioOk(urls[k]); }
+    }
     const bad = res.map((x, k) => (x.ok ? null : `ayah ${nums[k]}: ${x.error}`)).filter(Boolean);
     return { ok: !bad.length, error: bad.join('; ') };
   };
@@ -188,7 +197,7 @@ if (ONLY !== 'library' && ONLY !== 'translations') {
   const jobs = list.flatMap((r) => counts.map((v, i) => [r, i + 1, v]));
   console.log(`Sheikhs: ${list.length} reciters, ${jobs.length} surah checks`);
   // EveryAyah is one small server: gentle. The big CDNs can take more at once.
-  await pool(jobs, GROUP === 'ea' ? 3 : FULL ? 6 : 4, async ([r, s, v]) => {
+  await pool(jobs, SURAHS_AT_ONCE || (GROUP === 'ea' ? 2 : GROUP === 'in' ? 2 : FULL ? 6 : 4), async ([r, s, v]) => {
     const rec = (out.sheikhs[r.id] ??= { name: r.name, kind: r.src.kind, ok: 0, bad: [], hiddenAndBad: 0, hiddenButAnswers: [], viaAlt: [], noWords: [] });
     let res;
     try { res = await surahCheck(r.src, s, v); } catch (e) { res = { ok: false, error: String(e).slice(0, 80) }; }

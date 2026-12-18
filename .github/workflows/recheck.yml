@@ -1,0 +1,57 @@
+name: Quran audio recheck (public runner)
+
+# Re-runs chosen groups of the full Quran audio check with gentler settings (a few files at a time per surah,
+# a slow second look at network failures). Groups are listed in groups.txt, one per line. Results: results/ on this branch.
+on:
+  workflow_dispatch:
+  push:
+    branches: [quran-recheck]
+    paths:
+      - .github/workflows/recheck.yml
+      - scripts/audio/**
+      - groups.txt
+
+permissions:
+  contents: write
+
+concurrency:
+  group: quran-recheck
+  cancel-in-progress: true
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      groups: ${{ steps.g.outputs.groups }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: g
+        run: echo "groups=$(grep -v '^#' groups.txt | sed '/^\s*$/d' | jq -R . | jq -sc .)" >> "$GITHUB_OUTPUT"
+
+  check:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        group: ${{ fromJson(needs.plan.outputs.groups) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check ${{ matrix.group }}
+        env:
+          GROUP: ${{ matrix.group }}
+          FULL: '1'
+          OUT: docs/audio/recheck-${{ matrix.group }}.json
+        run: node scripts/audio/check_reciters.mjs
+      - name: Save ${{ matrix.group }}
+        if: always()
+        run: |
+          mkdir -p results && cp docs/audio/recheck-${{ matrix.group }}.json results/ || exit 0
+          git config user.name "adhan-home-bot"
+          git config user.email "adhan-home-bot@users.noreply.github.com"
+          git add results && git commit -q -m "Recheck results: ${{ matrix.group }}" || exit 0
+          for i in 1 2 3 4 5 6 7 8; do git pull --rebase -q origin "${GITHUB_REF_NAME}" && git push -q origin "HEAD:${GITHUB_REF_NAME}" && break; sleep $((RANDOM % 10 + 5)); done

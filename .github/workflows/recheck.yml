@@ -27,7 +27,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: node scripts/audio/probe4.mjs
+      - run: (which ffprobe || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)) && node scripts/audio/probe4.mjs
       - name: Save probe
         if: always()
         run: |

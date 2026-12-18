@@ -1,0 +1,26 @@
+{
+ "ran": "2026-12-18T17:50:08.281Z",
+ "sheikhs": {},
+ "library": {},
+ "problems": [],
+ "aqText": {
+  "tr.vakfi": {
+   "ok": 114,
+   "bad": []
+  },
+  "fa.fooladvand": {
+   "ok": 114,
+   "bad": []
+  }
+ },
+ "summary": {
+  "sheikhs": 0,
+  "sheikhSurahsOk": 0,
+  "library": 0,
+  "libraryFilesOk": 0,
+  "recitersWithProblems": 0,
+  "failedChecks": 0,
+  "group": "only-aqtext",
+  "full": true
+ }
+}

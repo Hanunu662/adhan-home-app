@@ -1,6 +1,6 @@
 # Adhanest
 
-> A free Islamic companion app (web app, installable on a phone): prayer times and the adhan, the Quran with many reciters, word-by-word highlighting, tafsir and memorization, hadith collections, duas and dhikr, Arabic and 14 other languages, the Seerah, an Islamic library, mosques, halal food, events, Hajj and Umrah, and Ask Adhanest. Version 177.
+> A free Islamic companion app (web app, installable on a phone): prayer times and the adhan, the Quran with many reciters, word-by-word highlighting, tafsir and memorization, hadith collections, duas and dhikr, Arabic and 14 other languages, the Seerah, an Islamic library, mosques, halal food, events, Hajj and Umrah, and Ask Adhanest. Version 178.
 
 ## How to look at it
 
@@ -16,14 +16,14 @@ Today: prayer times, your day, shortcuts. Start: https://hanunu662.github.io/adh
 ### Today
 
 - [Prayer times](https://hanunu662.github.io/adhan-home-app/): Today’s times, the next prayer and the adhan
+- [Day schedule](https://hanunu662.github.io/adhan-home-app/schedule): Your day around the prayers: sunnah fasts, tahajjud, adhkar and your own plans and calendar
 - [My day](https://hanunu662.github.io/adhan-home-app/today): Tick off each prayer, today’s goals and your week
-- [Counters with a picture](https://hanunu662.github.io/adhan-home-app/counter): Salawat, tasbih after salah or a dua; the picture fills as you count
 - [Sleep mode](https://hanunu662.github.io/adhan-home-app/sleep): Adhkar before sleeping, then Quran that fades out on a timer
 - [Wake for Fajr](https://hanunu662.github.io/adhan-home-app/fajr-alarm): An alarm that moves with Fajr every day
 - [Ayah lock](https://hanunu662.github.io/adhan-home-app/ayah-lock): Read an ayah before Instagram, TikTok or any app you choose
 - [Dreams](https://hanunu662.github.io/adhan-home-app/dreams): A private dream journal, the Sunnah after good and bad dreams, and al-Nabulsi’s meanings with the page
 - [Missed prayers](https://hanunu662.github.io/adhan-home-app/qada): Keep count of prayers to make up (qada)
-- [Tasbih](https://hanunu662.github.io/adhan-home-app/tasbih): Count your dhikr with a target, and today’s total
+- [Tasbih and counters](https://hanunu662.github.io/adhan-home-app/counter): Count any dhikr with a target, or Salawat, after salah and duas with a picture
 - [Qibla](https://hanunu662.github.io/adhan-home-app/qibla): A live compass that points to the Kaaba
 - [Makkah and Madinah live](https://hanunu662.github.io/adhan-home-app/live): Watch the Haramain, with the prayer times there
 
@@ -112,10 +112,12 @@ Seerah, Arabic, languages, hadith and books. Start: https://hanunu662.github.io/
 
 ### Hadith, duas and adhkar
 
+- [99 Names of Allah](https://hanunu662.github.io/adhan-home-app/names): One card for each Name: the Arabic, its meaning and where it’s found
 - [Duas](https://hanunu662.github.io/adhan-home-app/duas): For every part of the day, with audio
 - [Adhkar](https://hanunu662.github.io/adhan-home-app/adhkar): Daily remembrance: morning, evening and after salah
 - [Hadith](https://hanunu662.github.io/adhan-home-app/hadith): From al-Bukhari, Muslim and more
 - [Six Kalimas](https://hanunu662.github.io/adhan-home-app/kalimas): With meanings, to memorize
+- [What works where](https://hanunu662.github.io/adhan-home-app/what-works): Reminders, the adhan, Fajr alarm, Ayah lock and more on a website, an installed web app and the phone apps
 - [Sunnah and wellbeing](https://hanunu662.github.io/adhan-home-app/wellbeing): Black seed, honey, dates, miswak, with sources
 - [Khutbahs](https://hanunu662.github.io/adhan-home-app/books/khutbahs): Short Friday reminders
 
@@ -126,6 +128,7 @@ Seerah, Arabic, languages, hadith and books. Start: https://hanunu662.github.io/
 ### Books and library
 
 - [Adhanest books](https://hanunu662.github.io/adhan-home-app/books): Short books in plain English, to read or listen to
+- [Listen: Islamic audiobooks](https://hanunu662.github.io/adhan-home-app/listen): Books by topic, continue listening, saved books and history
 - [Classical texts](https://hanunu662.github.io/adhan-home-app/classics): Complete books by the great scholars, in Arabic
 - [Islamic Library](https://hanunu662.github.io/adhan-home-app/library): Read and listen: thousands of books in 100+ languages, read in the app
 
@@ -228,23 +231,24 @@ Your progress, saved things, alerts and settings. Start: https://hanunu662.githu
 
 ## Hadith collections
 
-- Sahih al-Bukhari (صحيح البخاري), al-Bukhari: 7,563 hadith in 97 books; Arabic with English and Urdu. https://hanunu662.github.io/adhan-home-app/classics/sahih-al-bukhari
-- Sahih Muslim (صحيح مسلم), Muslim ibn al-Hajjaj: 7,563 hadith in 57 books; Arabic with English and Urdu. https://hanunu662.github.io/adhan-home-app/classics/sahih-muslim
-- Sunan Abi Dawud (سنن أبي داود), Abu Dawud as-Sijistani: 5,274 hadith in 43 books; Arabic with English and Urdu. https://hanunu662.github.io/adhan-home-app/classics/sunan-abi-dawud
-- Jami' at-Tirmidhi (جامع الترمذي), at-Tirmidhi: 3,956 hadith in 49 books; Arabic with English and Urdu. https://hanunu662.github.io/adhan-home-app/classics/jami-at-tirmidhi
-- Sunan an-Nasa'i (سنن النسائي), an-Nasa'i: 5,758 hadith in 51 books; Arabic with English and Urdu. https://hanunu662.github.io/adhan-home-app/classics/sunan-an-nasai
-- Sunan Ibn Majah (سنن ابن ماجه), Ibn Majah: 4,341 hadith in 38 books; Arabic with English and Urdu. https://hanunu662.github.io/adhan-home-app/classics/sunan-ibn-majah
+- Sahih al-Bukhari (صحيح البخاري), al-Bukhari: 7,580 hadith in 97 books; Arabic with English and Urdu. https://hanunu662.github.io/adhan-home-app/classics/sahih-al-bukhari
+- Sahih Muslim (صحيح مسلم), Muslim ibn al-Hajjaj: 7,360 hadith in 57 books; Arabic with English and Urdu. https://hanunu662.github.io/adhan-home-app/classics/sahih-muslim
+- Sunan Abi Dawud (سنن أبي داود), Abu Dawud as-Sijistani: 5,272 hadith in 43 books; Arabic with English and Urdu. https://hanunu662.github.io/adhan-home-app/classics/sunan-abi-dawud
+- Jami' at-Tirmidhi (جامع الترمذي), at-Tirmidhi: 3,924 hadith in 49 books; Arabic with English and Urdu. https://hanunu662.github.io/adhan-home-app/classics/jami-at-tirmidhi
+- Sunan an-Nasa'i (سنن النسائي), an-Nasa'i: 5,679 hadith in 51 books; Arabic with English and Urdu. https://hanunu662.github.io/adhan-home-app/classics/sunan-an-nasai
+- Sunan Ibn Majah (سنن ابن ماجه), Ibn Majah: 4,338 hadith in 38 books; Arabic with English and Urdu. https://hanunu662.github.io/adhan-home-app/classics/sunan-ibn-majah
 - Riyad as-Salihin (رياض الصالحين), an-Nawawi: 1,896 hadith in 20 books; Arabic, each hadith links to its English on sunnah.com. https://hanunu662.github.io/adhan-home-app/classics/riyad-as-salihin
-- Al-Muwatta (موطأ مالك), Malik ibn Anas: 1,858 hadith in 61 books; Arabic with English and Urdu. https://hanunu662.github.io/adhan-home-app/classics/muwatta-malik
-- Bulugh al-Maram (بلوغ المرام من أدلة الأحكام), Ibn Hajar al-Asqalani: 1,514 hadith in 16 books; Arabic, each hadith links to its English on sunnah.com. https://hanunu662.github.io/adhan-home-app/classics/bulugh-al-maram
+- Al-Muwatta (موطأ مالك), Malik ibn Anas: 1,829 hadith in 61 books; Arabic with English and Urdu. https://hanunu662.github.io/adhan-home-app/classics/muwatta-malik
+- Bulugh al-Maram (بلوغ المرام من أدلة الأحكام), Ibn Hajar al-Asqalani: 1,557 hadith in 16 books; Arabic, each hadith links to its English on sunnah.com. https://hanunu662.github.io/adhan-home-app/classics/bulugh-al-maram
 - Al-Adab al-Mufrad (الأدب المفرد), al-Bukhari: 1,322 hadith in 57 books; Arabic, each hadith links to its English on sunnah.com. https://hanunu662.github.io/adhan-home-app/classics/al-adab-al-mufrad
 - Ash-Shama’il al-Muhammadiyyah (الشمائل المحمدية), at-Tirmidhi: 402 hadith in 57 books; Arabic, each hadith links to its English on sunnah.com. https://hanunu662.github.io/adhan-home-app/classics/shamail-muhammadiyyah
 - Mishkat al-Masabih (مشكاة المصابيح), al-Khatib at-Tabrizi: 5,306 hadith in 29 books; Arabic, each hadith links to its English on sunnah.com. https://hanunu662.github.io/adhan-home-app/classics/mishkat-al-masabih
-- Musnad Ahmad (part) (مسند أحمد), Ahmad ibn Hanbal: 1,374 hadith in 8 books; Arabic, each hadith links to its English on sunnah.com. https://hanunu662.github.io/adhan-home-app/classics/musnad-ahmad
+- Musnad Ahmad (مسند أحمد), Ahmad ibn Hanbal: 25,904 hadith in 285 books; Arabic, each hadith links to its English on sunnah.com. https://hanunu662.github.io/adhan-home-app/classics/musnad-ahmad
 - Sunan ad-Darimi (سنن الدارمي), ad-Darimi: 3,406 hadith in 24 books; Arabic, each hadith links to its English on sunnah.com. https://hanunu662.github.io/adhan-home-app/classics/sunan-ad-darimi
 - The Forty Hadith of an-Nawawi (الأربعون النووية), an-Nawawi: 42 hadith in 1 books; Arabic with English and Urdu. https://hanunu662.github.io/adhan-home-app/classics/forty-nawawi
 - Forty Hadith Qudsi (الأحاديث القدسية), Gathered from the hadith books: 40 hadith in 1 books; Arabic with English and Urdu. https://hanunu662.github.io/adhan-home-app/classics/forty-qudsi
 - The Forty Hadith of Shah Waliullah (الأربعين لشاه ولي الله الدهلوي), Shah Waliullah ad-Dehlawi: 40 hadith in 1 books; Arabic with English and Urdu. https://hanunu662.github.io/adhan-home-app/classics/forty-dehlawi
+- Hadith Explained (موسوعة الأحاديث النبوية المترجمة), HadeethEnc.com: 2,328 hadith in 1 books; Arabic with English and Urdu. https://hanunu662.github.io/adhan-home-app/classics/hadeethenc
 
 ## Languages you can learn
 

@@ -1,0 +1,31 @@
+{
+ "lock screen: surah and sheikh shown while playing": true,
+ "Arabic only: every ayah in order, none skipped": true,
+ "Arabic only: never two sounds at once": true,
+ "Arabic only: no translation read": true,
+ "Arabic then translation: alternates, in order, nothing skipped": true,
+ "Arabic then translation: never overlapping": true,
+ "Arabic then translation: Saheeh International on screen": true,
+ "Translation only: only the translation, in order": true,
+ "Mismatch: speech was woken inside the tap (iPhone rule), none refused": true,
+ "Mismatch: Walk’s recording of another translation never plays": true,
+ "Mismatch: the device voice reads the translation on screen (Abdel Haleem)": true,
+ "Turkish: Diyanet Vakfı text on screen": true,
+ "Turkish: its recording follows each ayah": true,
+ "Reader settings list the person recordings with their translator": true,
+ "Choosing Kuliev’s recording shows Kuliev (Quran.com 45)": [
+  85,
+  "device"
+ ],
+ "…and the screen says what you hear is the translation on screen": true,
+ "Repeat 2: each ayah twice, in order": true,
+ "Repeat 2 with translation after each: A1 T1 A1 T1 A2 …": true,
+ "Pause 1 s between ayahs (0.35 s file + 1 s)": true,
+ "Speed 1.25 on the Arabic and the translation": true,
+ "Keeps playing on Home, Quran, Learn and Me, still in order": true,
+ "Across pages: never two sounds at once": true,
+ "Lock screen still shows the surah after leaving the reader": true,
+ "Interruption: it stays paused, nothing restarts by itself": true
+}
+Quran audio, end to end (browser emulation): 23/24 passed; FAILED: ['Choosing Kuliev’s recording shows Kuliev (Quran.com 45)']
+exit 1

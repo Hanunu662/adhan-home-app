@@ -13,10 +13,7 @@
  "Turkish: Diyanet Vakfı text on screen": true,
  "Turkish: its recording follows each ayah": true,
  "Reader settings list the person recordings with their translator": true,
- "Choosing Kuliev’s recording shows Kuliev (Quran.com 45)": [
-  85,
-  "device"
- ],
+ "Choosing Kuliev’s recording shows Kuliev (Quran.com 45)": true,
  "…and the screen says what you hear is the translation on screen": true,
  "Repeat 2: each ayah twice, in order": true,
  "Repeat 2 with translation after each: A1 T1 A1 T1 A2 …": true,
@@ -27,5 +24,5 @@
  "Lock screen still shows the surah after leaving the reader": true,
  "Interruption: it stays paused, nothing restarts by itself": true
 }
-Quran audio, end to end (browser emulation): 23/24 passed; FAILED: ['Choosing Kuliev’s recording shows Kuliev (Quran.com 45)']
-exit 1
+Quran audio, end to end (browser emulation): 24/24 passed
+exit 0

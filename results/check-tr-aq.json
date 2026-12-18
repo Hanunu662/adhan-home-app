@@ -1,0 +1,50 @@
+{
+ "ran": "2026-12-18T17:31:39.770Z",
+ "sheikhs": {},
+ "library": {},
+ "problems": [],
+ "translations": {
+  "ar.abdulbasitmurattal": {
+   "lang": "ar",
+   "ok": 114,
+   "bad": []
+  },
+  "ar.minshawi": {
+   "lang": "ar",
+   "ok": 114,
+   "bad": []
+  },
+  "ar.minshawimujawwad": {
+   "lang": "ar",
+   "ok": 114,
+   "bad": []
+  },
+  "fa.hedayatfarfooladvand": {
+   "lang": "fa",
+   "ok": 114,
+   "bad": []
+  },
+  "ar.minshawi-2": {
+   "lang": "ar",
+   "ok": 114,
+   "bad": []
+  },
+  "tr.vakfi-audio": {
+   "lang": "tr",
+   "ok": 114,
+   "bad": []
+  }
+ },
+ "summary": {
+  "sheikhs": 0,
+  "sheikhSurahsOk": 0,
+  "library": 0,
+  "libraryFilesOk": 0,
+  "recitersWithProblems": 0,
+  "failedChecks": 0,
+  "translationEditions": 6,
+  "translationSurahsOk": 684,
+  "group": "translations",
+  "full": true
+ }
+}

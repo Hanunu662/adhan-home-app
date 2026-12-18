@@ -48,6 +48,7 @@ jobs:
 
   check:
     needs: plan
+    if: needs.plan.outputs.groups != '[]'
     runs-on: ubuntu-latest
     timeout-minutes: 300
     strategy:

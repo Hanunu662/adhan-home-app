@@ -1,1 +1,2 @@
-in
+only-aqall
+only-aqtext

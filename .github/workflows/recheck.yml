@@ -15,7 +15,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: quran-recheck
+  group: quran-recheck-${{ hashFiles('groups.txt') }}
   cancel-in-progress: true
 
 jobs:
@@ -61,7 +61,9 @@ jobs:
           node-version: '22'
       - name: Check ${{ matrix.group }}
         env:
-          GROUP: ${{ matrix.group }}
+          GROUP: ${{ startsWith(matrix.group, 'only-') && '' || matrix.group }}
+          ONLY: ${{ matrix.group == 'only-aqall' && 'translations' || (matrix.group == 'only-aqtext' && 'aqtext' || '') }}
+          TR: ${{ matrix.group == 'only-aqall' && 'aqall' || '' }}
           FULL: '1'
           OUT: docs/audio/recheck-${{ matrix.group }}.json
         run: node scripts/audio/check_reciters.mjs

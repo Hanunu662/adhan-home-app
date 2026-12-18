@@ -191,7 +191,7 @@ async function surahCheck(src, s, verses) {
 
 const out = { ran: new Date().toISOString(), sheikhs: {}, library: {}, problems: [] };
 
-if (ONLY !== 'library' && ONLY !== 'translations') {
+if (ONLY !== 'library' && ONLY !== 'translations' && ONLY !== 'aqtext') {
   const mine = GROUP ? sheikhs.filter((r) => r.src.kind === GROUP) : sheikhs;
   const list = LIMIT ? mine.slice(0, LIMIT) : mine;
   const jobs = list.flatMap((r) => counts.map((v, i) => [r, i + 1, v]));
@@ -216,9 +216,11 @@ if (ONLY === 'translations') {
   out.translations = {};
   const qe = await json('https://quranenc.com/api/v1/translations/list').catch(() => null);
   const qeList = (qe?.translations ?? []).filter((t) => Object.keys(t).some((k) => /audio/i.test(k) && t[k]));
-  const aq = ((await json('https://api.alquran.cloud/v1/edition?format=audio&type=translation').catch(() => null))?.data ?? []).map((e) => e.identifier);
-  const TR = process.env.TR || ''; // 'qe' or 'aq' to check one provider per job
-  const editions = [...(TR === 'aq' ? [] : qeList.map((t) => ({ id: `qe:${t.key}`, lang: t.language_iso_code }))), ...(TR === 'qe' ? [] : aq.map((id) => ({ id, lang: id.split('.')[0] })))];
+  const TR = process.env.TR || ''; // 'qe', 'aq' (type translation) or 'aqall' (every non-Arabic ayah-by-ayah recording)
+  const aq = TR === 'aqall'
+    ? ((await json('https://api.alquran.cloud/v1/edition?format=audio').catch(() => null))?.data ?? []).filter((e) => e.language !== 'ar' && e.type !== 'surahbysurah').map((e) => e.identifier)
+    : ((await json('https://api.alquran.cloud/v1/edition?format=audio&type=translation').catch(() => null))?.data ?? []).map((e) => e.identifier);
+  const editions = [...(TR === 'aq' || TR === 'aqall' ? [] : qeList.map((t) => ({ id: `qe:${t.key}`, lang: t.language_iso_code }))), ...(TR === 'qe' ? [] : aq.map((id) => ({ id, lang: id.split('.')[0] })))];
   const jobs = [];
   for (const e of editions) {
     out.translations[e.id] = { lang: e.lang, ok: 0, bad: [] };
@@ -245,7 +247,24 @@ if (ONLY === 'translations') {
   });
 }
 
-if (ONLY !== 'sheikhs' && ONLY !== 'translations' && !GROUP) {
+// ---------- Al Quran Cloud texts the app shows with a recording: every surah complete ----------
+if (ONLY === 'aqtext') {
+  out.aqText = {};
+  for (const id of (process.env.AQ_TEXTS || 'tr.vakfi,fa.fooladvand').split(',')) {
+    const rec = (out.aqText[id] = { ok: 0, bad: [] });
+    for (let su = 1; su <= 114; su++) {
+      try {
+        const ay = (await json(`https://api.alquran.cloud/v1/surah/${su}/${id}`)).data.ayahs;
+        const empty = ay.filter((a) => !String(a.text || '').trim()).length;
+        if (ay.length !== counts[su - 1] || empty) rec.bad.push(`${su}: ${ay.length} of ${counts[su - 1]}, ${empty} empty`);
+        else rec.ok++;
+      } catch (e) { rec.bad.push(`${su}: ${String(e).slice(0, 60)}`); }
+      await sleep(150);
+    }
+  }
+}
+
+if (ONLY !== 'sheikhs' && ONLY !== 'translations' && ONLY !== 'aqtext' && !GROUP) {
   const qaris = (await json('https://quranicaudio.com/api/qaris')).filter((q) => q.relative_path);
   const list = LIMIT ? qaris.slice(0, LIMIT) : qaris;
   const jobs = list.flatMap((q) => counts.map((_, i) => [q, i + 1]));
@@ -258,7 +277,7 @@ if (ONLY !== 'sheikhs' && ONLY !== 'translations' && !GROUP) {
   });
 }
 
-for (const [id, r] of [...Object.entries(out.sheikhs), ...Object.entries(out.library), ...Object.entries(out.translations ?? {})]) {
+for (const [id, r] of [...Object.entries(out.sheikhs), ...Object.entries(out.library), ...Object.entries(out.translations ?? {}), ...Object.entries(out.aqText ?? {})]) {
   if (r.bad.length) out.problems.push({ id, name: r.name, bad: r.bad.length, first: r.bad.slice(0, 6) });
 }
 const sum = (o) => Object.values(o).reduce((n, r) => n + r.ok, 0);

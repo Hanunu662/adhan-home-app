@@ -1,0 +1,69 @@
+{
+ "ran": "2026-12-18T17:31:37.026Z",
+ "sheikhs": {
+  "qfch-97": {
+   "name": "Yasser Ad-Dossari",
+   "kind": "qfch",
+   "ok": 114,
+   "bad": [],
+   "hiddenAndBad": 0,
+   "hiddenButAnswers": [],
+   "viaAlt": [],
+   "noWords": []
+  },
+  "qfch-168": {
+   "name": "Al-Minshawi with children",
+   "kind": "qfch",
+   "ok": 112,
+   "bad": [],
+   "hiddenAndBad": 1,
+   "hiddenButAnswers": [
+    43
+   ],
+   "viaAlt": [],
+   "noWords": []
+  },
+  "qfch-161": {
+   "name": "Khalifa Al-Tunaiji",
+   "kind": "qfch",
+   "ok": 114,
+   "bad": [],
+   "hiddenAndBad": 0,
+   "hiddenButAnswers": [],
+   "viaAlt": [],
+   "noWords": []
+  },
+  "qfch-173": {
+   "name": "Mishary Alafasy (new recording)",
+   "kind": "qfch",
+   "ok": 114,
+   "bad": [],
+   "hiddenAndBad": 0,
+   "hiddenButAnswers": [],
+   "viaAlt": [],
+   "noWords": []
+  },
+  "qfch-174": {
+   "name": "Yasser Ad-Dossari (new recording)",
+   "kind": "qfch",
+   "ok": 114,
+   "bad": [],
+   "hiddenAndBad": 0,
+   "hiddenButAnswers": [],
+   "viaAlt": [],
+   "noWords": []
+  }
+ },
+ "library": {},
+ "problems": [],
+ "summary": {
+  "sheikhs": 5,
+  "sheikhSurahsOk": 568,
+  "library": 0,
+  "libraryFilesOk": 0,
+  "recitersWithProblems": 0,
+  "failedChecks": 0,
+  "group": "qfch",
+  "full": true
+ }
+}

@@ -16,6 +16,7 @@ Today: prayer times, your day, shortcuts. Start: https://hanunu662.github.io/adh
 ### Today
 
 - [Prayer times](https://hanunu662.github.io/adhan-home-app/staging/): Today’s times, the next prayer and the adhan
+- [Day schedule](https://hanunu662.github.io/adhan-home-app/staging/schedule): Your day around the prayers: sunnah fasts, tahajjud, adhkar and your own plans and calendar
 - [My day](https://hanunu662.github.io/adhan-home-app/staging/today): Tick off each prayer, today’s goals and your week
 - [Sleep mode](https://hanunu662.github.io/adhan-home-app/staging/sleep): Adhkar before sleeping, then Quran that fades out on a timer
 - [Wake for Fajr](https://hanunu662.github.io/adhan-home-app/staging/fajr-alarm): An alarm that moves with Fajr every day
@@ -111,6 +112,7 @@ Seerah, Arabic, languages, hadith and books. Start: https://hanunu662.github.io/
 
 ### Hadith, duas and adhkar
 
+- [99 Names of Allah](https://hanunu662.github.io/adhan-home-app/staging/names): One card for each Name: the Arabic, its meaning and where it’s found
 - [Duas](https://hanunu662.github.io/adhan-home-app/staging/duas): For every part of the day, with audio
 - [Adhkar](https://hanunu662.github.io/adhan-home-app/staging/adhkar): Daily remembrance: morning, evening and after salah
 - [Hadith](https://hanunu662.github.io/adhan-home-app/staging/hadith): From al-Bukhari, Muslim and more

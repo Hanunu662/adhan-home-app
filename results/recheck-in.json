@@ -1,0 +1,37 @@
+{
+ "ran": "2026-12-18T17:38:49.018Z",
+ "sheikhs": {
+  "in-ar.aymanswoaid": {
+   "name": "Ayman Suwayd",
+   "kind": "in",
+   "ok": 114,
+   "bad": [],
+   "hiddenAndBad": 0,
+   "hiddenButAnswers": [],
+   "viaAlt": [],
+   "noWords": []
+  },
+  "in-ar.parhizgar": {
+   "name": "Shahriar Parhizgar",
+   "kind": "in",
+   "ok": 114,
+   "bad": [],
+   "hiddenAndBad": 0,
+   "hiddenButAnswers": [],
+   "viaAlt": [],
+   "noWords": []
+  }
+ },
+ "library": {},
+ "problems": [],
+ "summary": {
+  "sheikhs": 2,
+  "sheikhSurahsOk": 228,
+  "library": 0,
+  "libraryFilesOk": 0,
+  "recitersWithProblems": 0,
+  "failedChecks": 0,
+  "group": "in",
+  "full": true
+ }
+}

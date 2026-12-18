@@ -15,7 +15,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: quran-recheck-${{ hashFiles('groups.txt') }}
+  group: quran-recheck-${{ github.sha }}
   cancel-in-progress: true
 
 jobs:

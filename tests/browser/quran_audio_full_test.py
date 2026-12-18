@@ -126,7 +126,8 @@ async def run():
             # Settings are saved a moment after a change; wait for the save (slow machines take longer).
             for _ in range(40):
                 await pg.wait_for_timeout(250)
-                s = await pg.evaluate("JSON.parse(localStorage.getItem('adhan-home/settings/v1'))")
+                # The staging copy keeps its own settings key (adhan-home/settings/v1/staging), never the live app's.
+                s = await pg.evaluate("JSON.parse(localStorage.getItem(location.pathname.includes('/staging/') ? 'adhan-home/settings/v1/staging' : 'adhan-home/settings/v1') || '{}')")
                 if s.get('qTranslation') == 45:
                     break
             res['Choosing Kuliev’s recording shows Kuliev (Quran.com 45)'] = (s.get('qTranslation'), s.get('qTrAudio')) == (45, 'ru.kuliev-audio') or (s.get('qTranslation'), s.get('qTrAudio'))

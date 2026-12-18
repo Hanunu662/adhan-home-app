@@ -381,14 +381,12 @@
    "type": "surahbysurah",
    "name": "Abdullah Awad al-Juhani",
    "s1": 7,
-   "s2": 286,
+   "s2": 0,
    "text1": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
    "a1": {
     "error": "TypeError: Failed to parse URL from undefined"
    },
-   "a2last": {
-    "error": "TypeError: Failed to parse URL from undefined"
-   },
+   "a2last": null,
    "secondary": []
   },
   {
@@ -396,12 +394,10 @@
    "language": "ar",
    "type": "surahbysurah",
    "name": "Abdullah Basfar",
-   "s1": 7,
+   "s1": 0,
    "s2": 0,
-   "text1": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
-   "a1": {
-    "error": "TypeError: Failed to parse URL from undefined"
-   },
+   "text1": "",
+   "a1": null,
    "a2last": null,
    "secondary": []
   },
@@ -518,15 +514,11 @@
    "language": "ar",
    "type": "surahbysurah",
    "name": "Abdur-Rasheed Sufi (Shu'bah from Asim)",
-   "s1": 7,
-   "s2": 286,
-   "text1": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
-   "a1": {
-    "error": "TypeError: Failed to parse URL from undefined"
-   },
-   "a2last": {
-    "error": "TypeError: Failed to parse URL from undefined"
-   },
+   "s1": 0,
+   "s2": 0,
+   "text1": "",
+   "a1": null,
+   "a2last": null,
    "secondary": []
   },
   {
@@ -534,12 +526,10 @@
    "language": "ar",
    "type": "surahbysurah",
    "name": "Abdur-Rasheed Sufi (as-Soosi)",
-   "s1": 7,
+   "s1": 0,
    "s2": 286,
-   "text1": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
-   "a1": {
-    "error": "TypeError: Failed to parse URL from undefined"
-   },
+   "text1": "",
+   "a1": null,
    "a2last": {
     "error": "TypeError: Failed to parse URL from undefined"
    },
@@ -614,11 +604,15 @@
    "language": "ar",
    "type": "surahbysurah",
    "name": "Ahmad Khader at-Tarabulsi",
-   "s1": 0,
-   "s2": 0,
-   "text1": "",
-   "a1": null,
-   "a2last": null,
+   "s1": 7,
+   "s2": 286,
+   "text1": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
+   "a1": {
+    "error": "TypeError: Failed to parse URL from undefined"
+   },
+   "a2last": {
+    "error": "TypeError: Failed to parse URL from undefined"
+   },
    "secondary": []
   },
   {
@@ -627,14 +621,12 @@
    "type": "surahbysurah",
    "name": "Ahmad Sulaiman",
    "s1": 7,
-   "s2": 286,
+   "s2": 0,
    "text1": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
    "a1": {
     "error": "TypeError: Failed to parse URL from undefined"
    },
-   "a2last": {
-    "error": "TypeError: Failed to parse URL from undefined"
-   },
+   "a2last": null,
    "secondary": []
   },
   {
@@ -642,15 +634,11 @@
    "language": "ar",
    "type": "surahbysurah",
    "name": "Ahmed al-Ajmi",
-   "s1": 7,
-   "s2": 286,
-   "text1": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
-   "a1": {
-    "error": "TypeError: Failed to parse URL from undefined"
-   },
-   "a2last": {
-    "error": "TypeError: Failed to parse URL from undefined"
-   },
+   "s1": 0,
+   "s2": 0,
+   "text1": "",
+   "a1": null,
+   "a2last": null,
    "secondary": []
   },
   {
@@ -658,12 +646,10 @@
    "language": "ar",
    "type": "surahbysurah",
    "name": "Ahmed al-Hammad",
-   "s1": 7,
+   "s1": 0,
    "s2": 286,
-   "text1": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
-   "a1": {
-    "error": "TypeError: Failed to parse URL from undefined"
-   },
+   "text1": "",
+   "a1": null,
    "a2last": {
     "error": "TypeError: Failed to parse URL from undefined"
    },
@@ -722,11 +708,15 @@
    "language": "ar",
    "type": "surahbysurah",
    "name": "Ahmed Saber",
-   "s1": 0,
-   "s2": 0,
-   "text1": "",
-   "a1": null,
-   "a2last": null,
+   "s1": 7,
+   "s2": 286,
+   "text1": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
+   "a1": {
+    "error": "TypeError: Failed to parse URL from undefined"
+   },
+   "a2last": {
+    "error": "TypeError: Failed to parse URL from undefined"
+   },
    "secondary": []
   },
   {
@@ -734,10 +724,12 @@
    "language": "ar",
    "type": "surahbysurah",
    "name": "Mishary Rashid Alafasy",
-   "s1": 0,
+   "s1": 7,
    "s2": 286,
-   "text1": "",
-   "a1": null,
+   "text1": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
+   "a1": {
+    "error": "TypeError: Failed to parse URL from undefined"
+   },
    "a2last": {
     "error": "TypeError: Failed to parse URL from undefined"
    },
@@ -749,14 +741,12 @@
    "type": "surahbysurah",
    "name": "al-Ashry Omran",
    "s1": 7,
-   "s2": 286,
+   "s2": 0,
    "text1": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
    "a1": {
     "error": "TypeError: Failed to parse URL from undefined"
    },
-   "a2last": {
-    "error": "TypeError: Failed to parse URL from undefined"
-   },
+   "a2last": null,
    "secondary": []
   },
   {
@@ -764,15 +754,11 @@
    "language": "ar",
    "type": "surahbysurah",
    "name": "al-Fateh Muhammad Zubair",
-   "s1": 7,
-   "s2": 286,
-   "text1": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
-   "a1": {
-    "error": "TypeError: Failed to parse URL from undefined"
-   },
-   "a2last": {
-    "error": "TypeError: Failed to parse URL from undefined"
-   },
+   "s1": 0,
+   "s2": 0,
+   "text1": "",
+   "a1": null,
+   "a2last": null,
    "secondary": []
   },
   {
@@ -780,15 +766,11 @@
    "language": "ar",
    "type": "surahbysurah",
    "name": "al-Husayni al-Azazi",
-   "s1": 7,
-   "s2": 286,
-   "text1": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
-   "a1": {
-    "error": "TypeError: Failed to parse URL from undefined"
-   },
-   "a2last": {
-    "error": "TypeError: Failed to parse URL from undefined"
-   },
+   "s1": 0,
+   "s2": 0,
+   "text1": "",
+   "a1": null,
+   "a2last": null,
    "secondary": []
   },
   {
@@ -796,12 +778,10 @@
    "language": "ar",
    "type": "surahbysurah",
    "name": "al-Husayni al-Azazi (with children)",
-   "s1": 7,
+   "s1": 0,
    "s2": 286,
-   "text1": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
-   "a1": {
-    "error": "TypeError: Failed to parse URL from undefined"
-   },
+   "text1": "",
+   "a1": null,
    "a2last": {
     "error": "TypeError: Failed to parse URL from undefined"
    },
@@ -893,38 +873,6 @@
    "type": "surahbysurah",
    "name": "Aziz Alili",
    "s1": 7,
-   "s2": 286,
-   "text1": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
-   "a1": {
-    "error": "TypeError: Failed to parse URL from undefined"
-   },
-   "a2last": {
-    "error": "TypeError: Failed to parse URL from undefined"
-   },
-   "secondary": []
-  },
-  {
-   "id": "ar.basselabdulrahmanraoui",
-   "language": "ar",
-   "type": "surahbysurah",
-   "name": "Bassel Abdul-Rahman ar-Raoui",
-   "s1": 7,
-   "s2": 286,
-   "text1": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
-   "a1": {
-    "error": "TypeError: Failed to parse URL from undefined"
-   },
-   "a2last": {
-    "error": "TypeError: Failed to parse URL from undefined"
-   },
-   "secondary": []
-  },
-  {
-   "id": "ar.benkirane",
-   "language": "ar",
-   "type": "surahbysurah",
-   "name": "Benkirane",
-   "s1": 7,
    "s2": 0,
    "text1": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
    "a1": {
@@ -934,14 +882,42 @@
    "secondary": []
   },
   {
-   "id": "ar.darwishfarajdarwishalattar",
+   "id": "ar.basselabdulrahmanraoui",
    "language": "ar",
    "type": "surahbysurah",
-   "name": "Darwish Faraj Darwish al-Attar",
+   "name": "Bassel Abdul-Rahman ar-Raoui",
+   "s1": 0,
+   "s2": 0,
+   "text1": "",
+   "a1": null,
+   "a2last": null,
+   "secondary": []
+  },
+  {
+   "id": "ar.benkirane",
+   "language": "ar",
+   "type": "surahbysurah",
+   "name": "Benkirane",
    "s1": 0,
    "s2": 286,
    "text1": "",
    "a1": null,
+   "a2last": {
+    "error": "TypeError: Failed to parse URL from undefined"
+   },
+   "secondary": []
+  },
+  {
+   "id": "ar.darwishfarajdarwishalattar",
+   "language": "ar",
+   "type": "surahbysurah",
+   "name": "Darwish Faraj Darwish al-Attar",
+   "s1": 7,
+   "s2": 286,
+   "text1": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
+   "a1": {
+    "error": "TypeError: Failed to parse URL from undefined"
+   },
    "a2last": {
     "error": "TypeError: Failed to parse URL from undefined"
    },
@@ -1017,22 +993,6 @@
    "type": "surahbysurah",
    "name": "Hamad Sinan",
    "s1": 7,
-   "s2": 286,
-   "text1": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
-   "a1": {
-    "error": "TypeError: Failed to parse URL from undefined"
-   },
-   "a2last": {
-    "error": "TypeError: Failed to parse URL from undefined"
-   },
-   "secondary": []
-  },
-  {
-   "id": "ar.hamdyalsayedtolbasaad",
-   "language": "ar",
-   "type": "surahbysurah",
-   "name": "Hamdy al-Sayed Tolba Saad",
-   "s1": 7,
    "s2": 0,
    "text1": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
    "a1": {
@@ -1042,17 +1002,27 @@
    "secondary": []
   },
   {
+   "id": "ar.hamdyalsayedtolbasaad",
+   "language": "ar",
+   "type": "surahbysurah",
+   "name": "Hamdy al-Sayed Tolba Saad",
+   "s1": 0,
+   "s2": 0,
+   "text1": "",
+   "a1": null,
+   "a2last": null,
+   "secondary": []
+  },
+  {
    "id": "ar.haniarrifai",
    "language": "ar",
    "type": "surahbysurah",
    "name": "Hani ar-Rifai",
    "s1": 0,
-   "s2": 286,
+   "s2": 0,
    "text1": "",
    "a1": null,
-   "a2last": {
-    "error": "TypeError: Failed to parse URL from undefined"
-   },
+   "a2last": null,
    "secondary": []
   },
   {
@@ -1141,12 +1111,14 @@
    "type": "surahbysurah",
    "name": "Ibrahim al-Jormy",
    "s1": 7,
-   "s2": 0,
+   "s2": 286,
    "text1": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
    "a1": {
     "error": "TypeError: Failed to parse URL from undefined"
    },
-   "a2last": null,
+   "a2last": {
+    "error": "TypeError: Failed to parse URL from undefined"
+   },
    "secondary": []
   },
   {
@@ -1166,15 +1138,11 @@
    "language": "ar",
    "type": "surahbysurah",
    "name": "Imad Zuhair Hafez",
-   "s1": 7,
-   "s2": 286,
-   "text1": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
-   "a1": {
-    "error": "TypeError: Failed to parse URL from undefined"
-   },
-   "a2last": {
-    "error": "TypeError: Failed to parse URL from undefined"
-   },
+   "s1": 0,
+   "s2": 0,
+   "text1": "",
+   "a1": null,
+   "a2last": null,
    "secondary": []
   },
   {
@@ -1262,11 +1230,15 @@
    "language": "ar",
    "type": "surahbysurah",
    "name": "Khaled Barakat",
-   "s1": 0,
-   "s2": 0,
-   "text1": "",
-   "a1": null,
-   "a2last": null,
+   "s1": 7,
+   "s2": 286,
+   "text1": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
+   "a1": {
+    "error": "TypeError: Failed to parse URL from undefined"
+   },
+   "a2last": {
+    "error": "TypeError: Failed to parse URL from undefined"
+   },
    "secondary": []
   },
   {
@@ -1275,12 +1247,10 @@
    "type": "surahbysurah",
    "name": "Khalid Abdul-Kafi",
    "s1": 0,
-   "s2": 286,
+   "s2": 0,
    "text1": "",
    "a1": null,
-   "a2last": {
-    "error": "TypeError: Failed to parse URL from undefined"
-   },
+   "a2last": null,
    "secondary": []
   },
   {
@@ -1288,15 +1258,11 @@
    "language": "ar",
    "type": "surahbysurah",
    "name": "Khalid al-Jalil",
-   "s1": 7,
-   "s2": 286,
-   "text1": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
-   "a1": {
-    "error": "TypeError: Failed to parse URL from undefined"
-   },
-   "a2last": {
-    "error": "TypeError: Failed to parse URL from undefined"
-   },
+   "s1": 0,
+   "s2": 0,
+   "text1": "",
+   "a1": null,
+   "a2last": null,
    "secondary": []
   },
   {
@@ -1304,15 +1270,11 @@
    "language": "ar",
    "type": "surahbysurah",
    "name": "Khalid al-Mohanna",
-   "s1": 7,
-   "s2": 286,
-   "text1": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
-   "a1": {
-    "error": "TypeError: Failed to parse URL from undefined"
-   },
-   "a2last": {
-    "error": "TypeError: Failed to parse URL from undefined"
-   },
+   "s1": 0,
+   "s2": 0,
+   "text1": "",
+   "a1": null,
+   "a2last": null,
    "secondary": []
   },
   {
@@ -1416,15 +1378,11 @@
    "language": "ar",
    "type": "surahbysurah",
    "name": "Mahmoud el-Sheimy",
-   "s1": 7,
-   "s2": 286,
-   "text1": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
-   "a1": {
-    "error": "TypeError: Failed to parse URL from undefined"
-   },
-   "a2last": {
-    "error": "TypeError: Failed to parse URL from undefined"
-   },
+   "s1": 0,
+   "s2": 0,
+   "text1": "",
+   "a1": null,
+   "a2last": null,
    "secondary": []
   },
   {
@@ -1432,15 +1390,11 @@
    "language": "ar",
    "type": "surahbysurah",
    "name": "Mahmoud Saad Darouich",
-   "s1": 7,
-   "s2": 286,
-   "text1": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
-   "a1": {
-    "error": "TypeError: Failed to parse URL from undefined"
-   },
-   "a2last": {
-    "error": "TypeError: Failed to parse URL from undefined"
-   },
+   "s1": 0,
+   "s2": 0,
+   "text1": "",
+   "a1": null,
+   "a2last": null,
    "secondary": []
   },
   {
@@ -1448,12 +1402,10 @@
    "language": "ar",
    "type": "surahbysurah",
    "name": "Mahmoud Sayed el-Tayeb",
-   "s1": 7,
+   "s1": 0,
    "s2": 286,
-   "text1": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
-   "a1": {
-    "error": "TypeError: Failed to parse URL from undefined"
-   },
+   "text1": "",
+   "a1": null,
    "a2last": {
     "error": "TypeError: Failed to parse URL from undefined"
    },
@@ -1464,11 +1416,15 @@
    "language": "ar",
    "type": "surahbysurah",
    "name": "Mishary Rashid Alafasy",
-   "s1": 0,
-   "s2": 0,
-   "text1": "",
-   "a1": null,
-   "a2last": null,
+   "s1": 7,
+   "s2": 286,
+   "text1": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
+   "a1": {
+    "error": "TypeError: Failed to parse URL from undefined"
+   },
+   "a2last": {
+    "error": "TypeError: Failed to parse URL from undefined"
+   },
    "secondary": []
   },
   {
@@ -1476,10 +1432,12 @@
    "language": "ar",
    "type": "surahbysurah",
    "name": "Moeedh al-Harthi",
-   "s1": 0,
+   "s1": 7,
    "s2": 286,
-   "text1": "",
-   "a1": null,
+   "text1": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
+   "a1": {
+    "error": "TypeError: Failed to parse URL from undefined"
+   },
    "a2last": {
     "error": "TypeError: Failed to parse URL from undefined"
    },
@@ -1539,38 +1497,6 @@
    "type": "surahbysurah",
    "name": "Mohamed al-Mohisni",
    "s1": 7,
-   "s2": 286,
-   "text1": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
-   "a1": {
-    "error": "TypeError: Failed to parse URL from undefined"
-   },
-   "a2last": {
-    "error": "TypeError: Failed to parse URL from undefined"
-   },
-   "secondary": []
-  },
-  {
-   "id": "ar.mohamedelkantaoui",
-   "language": "ar",
-   "type": "surahbysurah",
-   "name": "Mohamed el-Kantaoui",
-   "s1": 7,
-   "s2": 286,
-   "text1": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
-   "a1": {
-    "error": "TypeError: Failed to parse URL from undefined"
-   },
-   "a2last": {
-    "error": "TypeError: Failed to parse URL from undefined"
-   },
-   "secondary": []
-  },
-  {
-   "id": "ar.mohamedhassan",
-   "language": "ar",
-   "type": "surahbysurah",
-   "name": "Mohamed Hassan",
-   "s1": 7,
    "s2": 0,
    "text1": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
    "a1": {
@@ -1580,14 +1506,44 @@
    "secondary": []
   },
   {
+   "id": "ar.mohamedelkantaoui",
+   "language": "ar",
+   "type": "surahbysurah",
+   "name": "Mohamed el-Kantaoui",
+   "s1": 0,
+   "s2": 0,
+   "text1": "",
+   "a1": null,
+   "a2last": null,
+   "secondary": []
+  },
+  {
+   "id": "ar.mohamedhassan",
+   "language": "ar",
+   "type": "surahbysurah",
+   "name": "Mohamed Hassan",
+   "s1": 7,
+   "s2": 286,
+   "text1": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
+   "a1": {
+    "error": "TypeError: Failed to parse URL from undefined"
+   },
+   "a2last": {
+    "error": "TypeError: Failed to parse URL from undefined"
+   },
+   "secondary": []
+  },
+  {
    "id": "ar.mohamedmaabad",
    "language": "ar",
    "type": "surahbysurah",
    "name": "Mohamed Maabad",
-   "s1": 0,
+   "s1": 7,
    "s2": 286,
-   "text1": "",
-   "a1": null,
+   "text1": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
+   "a1": {
+    "error": "TypeError: Failed to parse URL from undefined"
+   },
    "a2last": {
     "error": "TypeError: Failed to parse URL from undefined"
    },
@@ -1662,15 +1618,11 @@
    "language": "ar",
    "type": "surahbysurah",
    "name": "Mohammad Rachad al-Shareef",
-   "s1": 7,
-   "s2": 286,
-   "text1": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
-   "a1": {
-    "error": "TypeError: Failed to parse URL from undefined"
-   },
-   "a2last": {
-    "error": "TypeError: Failed to parse URL from undefined"
-   },
+   "s1": 0,
+   "s2": 0,
+   "text1": "",
+   "a1": null,
+   "a2last": null,
    "secondary": []
   },
   {
@@ -1678,12 +1630,10 @@
    "language": "ar",
    "type": "surahbysurah",
    "name": "Mohammed bin Saleh Abu Zaid",
-   "s1": 7,
+   "s1": 0,
    "s2": 0,
-   "text1": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
-   "a1": {
-    "error": "TypeError: Failed to parse URL from undefined"
-   },
+   "text1": "",
+   "a1": null,
    "a2last": null,
    "secondary": []
   },
@@ -1801,12 +1751,10 @@
    "type": "surahbysurah",
    "name": "Muhammad Ayyub",
    "s1": 0,
-   "s2": 286,
+   "s2": 0,
    "text1": "",
    "a1": null,
-   "a2last": {
-    "error": "TypeError: Failed to parse URL from undefined"
-   },
+   "a2last": null,
    "secondary": []
   },
   {
@@ -1814,12 +1762,10 @@
    "language": "ar",
    "type": "surahbysurah",
    "name": "Muhammad Saleh Alim Shah",
-   "s1": 7,
+   "s1": 0,
    "s2": 286,
-   "text1": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
-   "a1": {
-    "error": "TypeError: Failed to parse URL from undefined"
-   },
+   "text1": "",
+   "a1": null,
    "a2last": {
     "error": "TypeError: Failed to parse URL from undefined"
    },
@@ -1895,6 +1841,22 @@
    "type": "surahbysurah",
    "name": "Mustafa Ismail",
    "s1": 7,
+   "s2": 286,
+   "text1": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
+   "a1": {
+    "error": "TypeError: Failed to parse URL from undefined"
+   },
+   "a2last": {
+    "error": "TypeError: Failed to parse URL from undefined"
+   },
+   "secondary": []
+  },
+  {
+   "id": "ar.mustafaraadalazzawi",
+   "language": "ar",
+   "type": "surahbysurah",
+   "name": "Mustafa Raad al-Azzawi",
+   "s1": 7,
    "s2": 0,
    "text1": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
    "a1": {
@@ -1904,35 +1866,15 @@
    "secondary": []
   },
   {
-   "id": "ar.mustafaraadalazzawi",
-   "language": "ar",
-   "type": "surahbysurah",
-   "name": "Mustafa Raad al-Azzawi",
-   "s1": 7,
-   "s2": 286,
-   "text1": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
-   "a1": {
-    "error": "TypeError: Failed to parse URL from undefined"
-   },
-   "a2last": {
-    "error": "TypeError: Failed to parse URL from undefined"
-   },
-   "secondary": []
-  },
-  {
    "id": "ar.mustaphagharbi",
    "language": "ar",
    "type": "surahbysurah",
    "name": "Mustapha Gharbi",
-   "s1": 7,
-   "s2": 286,
-   "text1": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
-   "a1": {
-    "error": "TypeError: Failed to parse URL from undefined"
-   },
-   "a2last": {
-    "error": "TypeError: Failed to parse URL from undefined"
-   },
+   "s1": 0,
+   "s2": 0,
+   "text1": "",
+   "a1": null,
+   "a2last": null,
    "secondary": []
   },
   {
@@ -1940,15 +1882,11 @@
    "language": "ar",
    "type": "surahbysurah",
    "name": "Nabil ar-Rifai",
-   "s1": 7,
-   "s2": 286,
-   "text1": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
-   "a1": {
-    "error": "TypeError: Failed to parse URL from undefined"
-   },
-   "a2last": {
-    "error": "TypeError: Failed to parse URL from undefined"
-   },
+   "s1": 0,
+   "s2": 0,
+   "text1": "",
+   "a1": null,
+   "a2last": null,
    "secondary": []
   },
   {
@@ -2004,11 +1942,15 @@
    "language": "ar",
    "type": "surahbysurah",
    "name": "ar.oimaoqataris",
-   "s1": 0,
-   "s2": 0,
-   "text1": "",
-   "a1": null,
-   "a2last": null,
+   "s1": 7,
+   "s2": 286,
+   "text1": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
+   "a1": {
+    "error": "TypeError: Failed to parse URL from undefined"
+   },
+   "a2last": {
+    "error": "TypeError: Failed to parse URL from undefined"
+   },
    "secondary": []
   },
   {
@@ -2016,10 +1958,12 @@
    "language": "ar",
    "type": "surahbysurah",
    "name": "Omar al-Kazabri",
-   "s1": 0,
+   "s1": 7,
    "s2": 286,
-   "text1": "",
-   "a1": null,
+   "text1": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
+   "a1": {
+    "error": "TypeError: Failed to parse URL from undefined"
+   },
    "a2last": {
     "error": "TypeError: Failed to parse URL from undefined"
    },
@@ -2046,15 +1990,11 @@
    "language": "ar",
    "type": "surahbysurah",
    "name": "Rachid Belalia",
-   "s1": 7,
-   "s2": 286,
-   "text1": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
-   "a1": {
-    "error": "TypeError: Failed to parse URL from undefined"
-   },
-   "a2last": {
-    "error": "TypeError: Failed to parse URL from undefined"
-   },
+   "s1": 0,
+   "s2": 0,
+   "text1": "",
+   "a1": null,
+   "a2last": null,
    "secondary": []
   },
   {
@@ -2062,15 +2002,11 @@
    "language": "ar",
    "type": "surahbysurah",
    "name": "Saber Abdul-Hakam",
-   "s1": 7,
-   "s2": 286,
-   "text1": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
-   "a1": {
-    "error": "TypeError: Failed to parse URL from undefined"
-   },
-   "a2last": {
-    "error": "TypeError: Failed to parse URL from undefined"
-   },
+   "s1": 0,
+   "s2": 0,
+   "text1": "",
+   "a1": null,
+   "a2last": null,
    "secondary": []
   },
   {
@@ -2078,15 +2014,11 @@
    "language": "ar",
    "type": "surahbysurah",
    "name": "Sadaqat Ali",
-   "s1": 7,
-   "s2": 286,
-   "text1": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
-   "a1": {
-    "error": "TypeError: Failed to parse URL from undefined"
-   },
-   "a2last": {
-    "error": "TypeError: Failed to parse URL from undefined"
-   },
+   "s1": 0,
+   "s2": 0,
+   "text1": "",
+   "a1": null,
+   "a2last": null,
    "secondary": []
   },
   {
@@ -2111,12 +2043,14 @@
    "type": "surahbysurah",
    "name": "Said ash-Shaalan",
    "s1": 7,
-   "s2": 0,
+   "s2": 286,
    "text1": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
    "a1": {
     "error": "TypeError: Failed to parse URL from undefined"
    },
-   "a2last": null,
+   "a2last": {
+    "error": "TypeError: Failed to parse URL from undefined"
+   },
    "secondary": []
   },
   {
@@ -2188,38 +2122,6 @@
    "language": "ar",
    "type": "surahbysurah",
    "name": "Saud ash-Shuraim",
-   "s1": 7,
-   "s2": 286,
-   "text1": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
-   "a1": {
-    "error": "TypeError: Failed to parse URL from undefined"
-   },
-   "a2last": {
-    "error": "TypeError: Failed to parse URL from undefined"
-   },
-   "secondary": []
-  },
-  {
-   "id": "ar.sayedramadan",
-   "language": "ar",
-   "type": "surahbysurah",
-   "name": "Sayed Ramadan",
-   "s1": 7,
-   "s2": 286,
-   "text1": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
-   "a1": {
-    "error": "TypeError: Failed to parse URL from undefined"
-   },
-   "a2last": {
-    "error": "TypeError: Failed to parse URL from undefined"
-   },
-   "secondary": []
-  },
-  {
-   "id": "ar.shahriarparhizgar",
-   "language": "ar",
-   "type": "surahbysurah",
-   "name": "Shahriar Parhizgar",
    "s1": 0,
    "s2": 0,
    "text1": "",
@@ -2228,14 +2130,42 @@
    "secondary": []
   },
   {
-   "id": "ar.sudaisshuraymnaeemsultan",
+   "id": "ar.sayedramadan",
    "language": "ar",
    "type": "surahbysurah",
-   "name": "Sudais & Shuraym (with Naeem Sultan translation)",
+   "name": "Sayed Ramadan",
+   "s1": 0,
+   "s2": 0,
+   "text1": "",
+   "a1": null,
+   "a2last": null,
+   "secondary": []
+  },
+  {
+   "id": "ar.shahriarparhizgar",
+   "language": "ar",
+   "type": "surahbysurah",
+   "name": "Shahriar Parhizgar",
    "s1": 0,
    "s2": 286,
    "text1": "",
    "a1": null,
+   "a2last": {
+    "error": "TypeError: Failed to parse URL from undefined"
+   },
+   "secondary": []
+  },
+  {
+   "id": "ar.sudaisshuraymnaeemsultan",
+   "language": "ar",
+   "type": "surahbysurah",
+   "name": "Sudais & Shuraym (with Naeem Sultan translation)",
+   "s1": 7,
+   "s2": 286,
+   "text1": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
+   "a1": {
+    "error": "TypeError: Failed to parse URL from undefined"
+   },
    "a2last": {
     "error": "TypeError: Failed to parse URL from undefined"
    },
@@ -2311,14 +2241,12 @@
    "type": "surahbysurah",
    "name": "Wael ad-Desouky",
    "s1": 7,
-   "s2": 286,
+   "s2": 0,
    "text1": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
    "a1": {
     "error": "TypeError: Failed to parse URL from undefined"
    },
-   "a2last": {
-    "error": "TypeError: Failed to parse URL from undefined"
-   },
+   "a2last": null,
    "secondary": []
   },
   {
@@ -2326,12 +2254,10 @@
    "language": "ar",
    "type": "surahbysurah",
    "name": "Wael Radwan Qureshi",
-   "s1": 7,
+   "s1": 0,
    "s2": 0,
-   "text1": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
-   "a1": {
-    "error": "TypeError: Failed to parse URL from undefined"
-   },
+   "text1": "",
+   "a1": null,
    "a2last": null,
    "secondary": []
   },
@@ -2460,15 +2386,11 @@
    "language": "ar",
    "type": "surahbysurah",
    "name": "Yasser al-Mazroyee",
-   "s1": 7,
-   "s2": 286,
-   "text1": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
-   "a1": {
-    "error": "TypeError: Failed to parse URL from undefined"
-   },
-   "a2last": {
-    "error": "TypeError: Failed to parse URL from undefined"
-   },
+   "s1": 0,
+   "s2": 0,
+   "text1": "",
+   "a1": null,
+   "a2last": null,
    "secondary": []
   },
   {
@@ -2556,6 +2478,22 @@
    "language": "en",
    "type": "surahbysurah",
    "name": "Mishary Rashid Alafasy with Saheeh International translation (Ibrahim Walk)",
+   "s1": 7,
+   "s2": 286,
+   "text1": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
+   "a1": {
+    "error": "TypeError: Failed to parse URL from undefined"
+   },
+   "a2last": {
+    "error": "TypeError: Failed to parse URL from undefined"
+   },
+   "secondary": []
+  },
+  {
+   "id": "en.muhammadayyubenglishtranslationmuhsinkhanmikaalwaters",
+   "language": "en",
+   "type": "surahbysurah",
+   "name": "Muhammad Ayyub with Muhsin Khan translation (Mikaal Waters)",
    "s1": 0,
    "s2": 0,
    "text1": "",
@@ -2564,35 +2502,15 @@
    "secondary": []
   },
   {
-   "id": "en.muhammadayyubenglishtranslationmuhsinkhanmikaalwaters",
-   "language": "en",
-   "type": "surahbysurah",
-   "name": "Muhammad Ayyub with Muhsin Khan translation (Mikaal Waters)",
-   "s1": 7,
-   "s2": 286,
-   "text1": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
-   "a1": {
-    "error": "TypeError: Failed to parse URL from undefined"
-   },
-   "a2last": {
-    "error": "TypeError: Failed to parse URL from undefined"
-   },
-   "secondary": []
-  },
-  {
    "id": "en.sudaisandshuraymenglishtranslationpickthallaslamathar",
    "language": "en",
    "type": "surahbysurah",
    "name": "Sudais & Shuraym with Pickthall translation (Aslam Athar)",
-   "s1": 7,
-   "s2": 286,
-   "text1": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
-   "a1": {
-    "error": "TypeError: Failed to parse URL from undefined"
-   },
-   "a2last": {
-    "error": "TypeError: Failed to parse URL from undefined"
-   },
+   "s1": 0,
+   "s2": 0,
+   "text1": "",
+   "a1": null,
+   "a2last": null,
    "secondary": []
   },
   {
@@ -2600,12 +2518,10 @@
    "language": "my",
    "type": "surahbysurah",
    "name": "Hashim Tin Myint",
-   "s1": 7,
+   "s1": 0,
    "s2": 286,
-   "text1": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
-   "a1": {
-    "error": "TypeError: Failed to parse URL from undefined"
-   },
+   "text1": "",
+   "a1": null,
    "a2last": {
     "error": "TypeError: Failed to parse URL from undefined"
    },

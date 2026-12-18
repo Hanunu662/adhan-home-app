@@ -1,0 +1,69 @@
+{
+ "ran": "2026-12-18T17:54:09.266Z",
+ "sheikhs": {
+  "ea-alili": {
+   "name": "Aziz Alili",
+   "kind": "ea",
+   "ok": 114,
+   "bad": [],
+   "hiddenAndBad": 0,
+   "hiddenButAnswers": [],
+   "viaAlt": [],
+   "noWords": []
+  },
+  "ea-mansoori": {
+   "name": "Karim Mansoori",
+   "kind": "ea",
+   "ok": 114,
+   "bad": [],
+   "hiddenAndBad": 0,
+   "hiddenButAnswers": [],
+   "viaAlt": [],
+   "noWords": []
+  },
+  "ea-w-dosary": {
+   "name": "Ibrahim Al-Dosary",
+   "kind": "ea",
+   "ok": 114,
+   "bad": [],
+   "hiddenAndBad": 0,
+   "hiddenButAnswers": [],
+   "viaAlt": [],
+   "noWords": []
+  },
+  "ea-w-jazaery": {
+   "name": "Yassin Al-Jazaery",
+   "kind": "ea",
+   "ok": 114,
+   "bad": [],
+   "hiddenAndBad": 0,
+   "hiddenButAnswers": [],
+   "viaAlt": [],
+   "noWords": []
+  },
+  "ea-w-basit": {
+   "name": "Abdul Basit Abdus Samad",
+   "kind": "ea",
+   "ok": 82,
+   "bad": [],
+   "hiddenAndBad": 31,
+   "hiddenButAnswers": [
+    1
+   ],
+   "viaAlt": [],
+   "noWords": []
+  }
+ },
+ "library": {},
+ "problems": [],
+ "summary": {
+  "sheikhs": 5,
+  "sheikhSurahsOk": 538,
+  "library": 0,
+  "libraryFilesOk": 0,
+  "recitersWithProblems": 0,
+  "failedChecks": 0,
+  "group": "ea",
+  "full": true
+ }
+}

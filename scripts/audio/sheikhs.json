@@ -412,6 +412,15 @@
    "missing": []
   },
   {
+   "id": "mq4-ayman-muallim",
+   "name": "Ayman Suwayd, teaching recording",
+   "src": {
+    "kind": "mq4",
+    "code": "ayman-rushdi-swaid/r1"
+   },
+   "missing": []
+  },
+  {
    "id": "in-ar.parhizgar",
    "name": "Shahriar Parhizgar",
    "src": {
@@ -587,50 +596,7 @@
     }
    },
    "missing": [
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12,
-    13,
-    14,
-    15,
-    16,
-    17,
-    18,
-    19,
-    20,
-    21,
-    22,
-    23,
-    24,
-    25,
-    26,
-    27,
-    28,
-    29,
-    30,
-    31,
-    32,
-    33,
-    34,
-    35,
-    36,
-    37,
-    38,
-    39,
-    40,
-    41,
-    42,
-    43,
-    44,
-    45,
-    74
+    37
    ]
   },
   {
@@ -987,7 +953,9 @@
     "read": 300,
     "folder": "saleh-shamrani/r1"
    },
-   "missing": []
+   "missing": [
+    79
+   ]
   },
   {
    "id": "mq-314",

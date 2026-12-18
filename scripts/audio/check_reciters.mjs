@@ -192,7 +192,8 @@ async function surahCheck(src, s, verses) {
 const out = { ran: new Date().toISOString(), sheikhs: {}, library: {}, problems: [] };
 
 if (ONLY !== 'library' && ONLY !== 'translations' && ONLY !== 'aqtext') {
-  const mine = GROUP ? sheikhs.filter((r) => r.src.kind === GROUP) : sheikhs;
+  const IDS = (process.env.IDS || '').split(',').filter(Boolean);
+  const mine = (GROUP ? sheikhs.filter((r) => r.src.kind === GROUP) : sheikhs).filter((r) => !IDS.length || IDS.includes(r.id));
   const list = LIMIT ? mine.slice(0, LIMIT) : mine;
   const jobs = list.flatMap((r) => counts.map((v, i) => [r, i + 1, v]));
   console.log(`Sheikhs: ${list.length} reciters, ${jobs.length} surah checks`);

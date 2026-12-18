@@ -27,11 +27,11 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: (which ffprobe || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)) && node scripts/audio/probe4.mjs
+      - run: echo 'no probe this time'
       - name: Save probe
         if: always()
         run: |
-          mkdir -p results && cp docs/audio/probe4.json results/ || exit 0
+          exit 0
           git config user.name "adhan-home-bot"
           git config user.email "adhan-home-bot@users.noreply.github.com"
           git add results && git commit -q -m "Probe results" || exit 0
@@ -65,6 +65,7 @@ jobs:
           GROUP: ${{ startsWith(matrix.group, 'only-') && '' || matrix.group }}
           ONLY: ${{ matrix.group == 'only-aqall' && 'translations' || (matrix.group == 'only-aqtext' && 'aqtext' || '') }}
           TR: ${{ matrix.group == 'only-aqall' && 'aqall' || '' }}
+          IDS: ${{ vars.RECHECK_IDS || (matrix.group == 'mq4' && 'mq4-ayman-muallim,ea-ismail' || '') }}
           FULL: '1'
           OUT: docs/audio/recheck-${{ matrix.group }}.json
         run: node scripts/audio/check_reciters.mjs

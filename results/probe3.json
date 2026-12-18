@@ -1,5 +1,5 @@
 {
- "recitations": [],
+ "reciters": [],
  "matches": {
   "in-ar.aymanswoaid": [],
   "in-ar.parhizgar": [],
@@ -9,5 +9,10 @@
   "ea-w-jazaery": [],
   "ea-w-basit": []
  },
- "total": 0
+ "log": [
+  "400 https://api.mp3quran.net/v4/reciters?locale=en&page=1",
+  "400 https://api.mp3quran.net/v4/reciters?locale=en&page=1",
+  "400 https://api.mp3quran.net/v4/reciters?locale=en&page=1",
+  "400 https://api.mp3quran.net/v4/reciters?locale=en&page=1"
+ ]
 }

@@ -1,0 +1,70 @@
+{
+ "ran": "2026-12-18T17:50:07.481Z",
+ "sheikhs": {},
+ "library": {},
+ "problems": [],
+ "translations": {
+  "en.walk": {
+   "lang": "en",
+   "ok": 114,
+   "bad": []
+  },
+  "fa.hedayatfarfooladvand": {
+   "lang": "fa",
+   "ok": 114,
+   "bad": []
+  },
+  "ur.khan": {
+   "lang": "ur",
+   "ok": 114,
+   "bad": []
+  },
+  "zh.chinese": {
+   "lang": "zh",
+   "ok": 114,
+   "bad": []
+  },
+  "fr.leclerc": {
+   "lang": "fr",
+   "ok": 114,
+   "bad": []
+  },
+  "ru.kuliev-audio": {
+   "lang": "ru",
+   "ok": 114,
+   "bad": []
+  },
+  "ru.kuliev-audio-2": {
+   "lang": "ru",
+   "ok": 114,
+   "bad": []
+  },
+  "kk.khalifahaltai-audio": {
+   "lang": "kk",
+   "ok": 114,
+   "bad": []
+  },
+  "tr.vakfi-audio": {
+   "lang": "tr",
+   "ok": 114,
+   "bad": []
+  },
+  "uz.sodik-audio": {
+   "lang": "uz",
+   "ok": 114,
+   "bad": []
+  }
+ },
+ "summary": {
+  "sheikhs": 0,
+  "sheikhSurahsOk": 0,
+  "library": 0,
+  "libraryFilesOk": 0,
+  "recitersWithProblems": 0,
+  "failedChecks": 0,
+  "translationEditions": 10,
+  "translationSurahsOk": 1140,
+  "group": "only-aqall",
+  "full": true
+ }
+}

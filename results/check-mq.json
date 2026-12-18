@@ -1,0 +1,310 @@
+{
+ "ran": "2026-12-18T17:31:39.715Z",
+ "sheikhs": {
+  "mq-3": {
+   "name": "Ibrahim Al-Asiri",
+   "kind": "mq",
+   "ok": 114,
+   "bad": [],
+   "hiddenAndBad": 0,
+   "hiddenButAnswers": [],
+   "viaAlt": [],
+   "noWords": []
+  },
+  "mq-12": {
+   "name": "Idrees Abkar",
+   "kind": "mq",
+   "ok": 114,
+   "bad": [],
+   "hiddenAndBad": 0,
+   "hiddenButAnswers": [],
+   "viaAlt": [],
+   "noWords": []
+  },
+  "mq-20": {
+   "name": "Khalid Al-Jaleel",
+   "kind": "mq",
+   "ok": 114,
+   "bad": [],
+   "hiddenAndBad": 0,
+   "hiddenButAnswers": [],
+   "viaAlt": [],
+   "noWords": []
+  },
+  "mq-25": {
+   "name": "Dawood Hamza",
+   "kind": "mq",
+   "ok": 114,
+   "bad": [],
+   "hiddenAndBad": 0,
+   "hiddenButAnswers": [],
+   "viaAlt": [],
+   "noWords": []
+  },
+  "mq-39": {
+   "name": "Saber Abdulhakam",
+   "kind": "mq",
+   "ok": 114,
+   "bad": [],
+   "hiddenAndBad": 0,
+   "hiddenButAnswers": [],
+   "viaAlt": [],
+   "noWords": []
+  },
+  "mq-42": {
+   "name": "Saleh Al-Habdan",
+   "kind": "mq",
+   "ok": 114,
+   "bad": [],
+   "hiddenAndBad": 0,
+   "hiddenButAnswers": [],
+   "viaAlt": [],
+   "noWords": []
+  },
+  "mq-48": {
+   "name": "Adel Rayyan",
+   "kind": "mq",
+   "ok": 114,
+   "bad": [],
+   "hiddenAndBad": 0,
+   "hiddenButAnswers": [],
+   "viaAlt": [],
+   "noWords": []
+  },
+  "mq-49": {
+   "name": "Abdulbari Ath-Thubaiti",
+   "kind": "mq",
+   "ok": 114,
+   "bad": [],
+   "hiddenAndBad": 0,
+   "hiddenButAnswers": [],
+   "viaAlt": [],
+   "noWords": []
+  },
+  "mq-56": {
+   "name": "Abdulaziz Az-Zahrani",
+   "kind": "mq",
+   "ok": 114,
+   "bad": [],
+   "hiddenAndBad": 0,
+   "hiddenButAnswers": [],
+   "viaAlt": [],
+   "noWords": []
+  },
+  "mq-61": {
+   "name": "Abdullah Khayyat",
+   "kind": "mq",
+   "ok": 114,
+   "bad": [],
+   "hiddenAndBad": 0,
+   "hiddenButAnswers": [],
+   "viaAlt": [],
+   "noWords": []
+  },
+  "mq-69": {
+   "name": "Abdulmohsen Al-Obaikan",
+   "kind": "mq",
+   "ok": 114,
+   "bad": [],
+   "hiddenAndBad": 0,
+   "hiddenButAnswers": [],
+   "viaAlt": [],
+   "noWords": [
+    89
+   ]
+  },
+  "mq-71": {
+   "name": "Abdulwadood Haneef",
+   "kind": "mq",
+   "ok": 114,
+   "bad": [],
+   "hiddenAndBad": 0,
+   "hiddenButAnswers": [],
+   "viaAlt": [],
+   "noWords": []
+  },
+  "mq-72": {
+   "name": "Abdulwali Al-Arkani",
+   "kind": "mq",
+   "ok": 114,
+   "bad": [],
+   "hiddenAndBad": 0,
+   "hiddenButAnswers": [],
+   "viaAlt": [],
+   "noWords": []
+  },
+  "mq-78": {
+   "name": "Emad Hafez",
+   "kind": "mq",
+   "ok": 114,
+   "bad": [],
+   "hiddenAndBad": 0,
+   "hiddenButAnswers": [],
+   "viaAlt": [],
+   "noWords": []
+  },
+  "mq-87": {
+   "name": "Nabil Ar-Rifai",
+   "kind": "mq",
+   "ok": 114,
+   "bad": [],
+   "hiddenAndBad": 0,
+   "hiddenButAnswers": [],
+   "viaAlt": [],
+   "noWords": []
+  },
+  "mq-110": {
+   "name": "Muhammad Saleh Alim Shah",
+   "kind": "mq",
+   "ok": 114,
+   "bad": [],
+   "hiddenAndBad": 0,
+   "hiddenButAnswers": [],
+   "viaAlt": [],
+   "noWords": []
+  },
+  "mq-139": {
+   "name": "Majed Az-Zamil",
+   "kind": "mq",
+   "ok": 114,
+   "bad": [],
+   "hiddenAndBad": 0,
+   "hiddenButAnswers": [],
+   "viaAlt": [],
+   "noWords": []
+  },
+  "mq-159": {
+   "name": "Khalid Al-Mohanna",
+   "kind": "mq",
+   "ok": 114,
+   "bad": [],
+   "hiddenAndBad": 0,
+   "hiddenButAnswers": [],
+   "viaAlt": [],
+   "noWords": []
+  },
+  "mq-181": {
+   "name": "Jamaan Al-Osaimi",
+   "kind": "mq",
+   "ok": 114,
+   "bad": [],
+   "hiddenAndBad": 0,
+   "hiddenButAnswers": [],
+   "viaAlt": [],
+   "noWords": []
+  },
+  "mq-198": {
+   "name": "Muhammad Rashad Ash-Shareef",
+   "kind": "mq",
+   "ok": 114,
+   "bad": [],
+   "hiddenAndBad": 0,
+   "hiddenButAnswers": [],
+   "viaAlt": [],
+   "noWords": []
+  },
+  "mq-219": {
+   "name": "Wadee Al-Yamani",
+   "kind": "mq",
+   "ok": 114,
+   "bad": [],
+   "hiddenAndBad": 0,
+   "hiddenButAnswers": [],
+   "viaAlt": [],
+   "noWords": []
+  },
+  "mq-221": {
+   "name": "Raad Al-Kurdi",
+   "kind": "mq",
+   "ok": 114,
+   "bad": [],
+   "hiddenAndBad": 0,
+   "hiddenButAnswers": [],
+   "viaAlt": [],
+   "noWords": []
+  },
+  "mq-236": {
+   "name": "Abdulrahman Al-Majed",
+   "kind": "mq",
+   "ok": 114,
+   "bad": [],
+   "hiddenAndBad": 0,
+   "hiddenButAnswers": [],
+   "viaAlt": [],
+   "noWords": []
+  },
+  "mq-259": {
+   "name": "Ahmad An-Nufais",
+   "kind": "mq",
+   "ok": 114,
+   "bad": [],
+   "hiddenAndBad": 0,
+   "hiddenButAnswers": [],
+   "viaAlt": [],
+   "noWords": []
+  },
+  "mq-273": {
+   "name": "Haitham Ad-Dukhain",
+   "kind": "mq",
+   "ok": 114,
+   "bad": [],
+   "hiddenAndBad": 0,
+   "hiddenButAnswers": [],
+   "viaAlt": [],
+   "noWords": []
+  },
+  "mq-300": {
+   "name": "Saleh Ash-Shamrani",
+   "kind": "mq",
+   "ok": 113,
+   "bad": [
+    "79: timings cover 0 of 46 ayahs"
+   ],
+   "hiddenAndBad": 0,
+   "hiddenButAnswers": [],
+   "viaAlt": [],
+   "noWords": []
+  },
+  "mq-314": {
+   "name": "Anas Al-Emadi",
+   "kind": "mq",
+   "ok": 114,
+   "bad": [],
+   "hiddenAndBad": 0,
+   "hiddenButAnswers": [],
+   "viaAlt": [],
+   "noWords": []
+  },
+  "mq-10905": {
+   "name": "Hassan Ad-Daghriri",
+   "kind": "mq",
+   "ok": 114,
+   "bad": [],
+   "hiddenAndBad": 0,
+   "hiddenButAnswers": [],
+   "viaAlt": [],
+   "noWords": []
+  }
+ },
+ "library": {},
+ "problems": [
+  {
+   "id": "mq-300",
+   "name": "Saleh Ash-Shamrani",
+   "bad": 1,
+   "first": [
+    "79: timings cover 0 of 46 ayahs"
+   ]
+  }
+ ],
+ "summary": {
+  "sheikhs": 28,
+  "sheikhSurahsOk": 3191,
+  "library": 0,
+  "libraryFilesOk": 0,
+  "recitersWithProblems": 1,
+  "failedChecks": 1,
+  "group": "mq",
+  "full": true
+ }
+}

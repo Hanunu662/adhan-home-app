@@ -19,10 +19,7 @@
   "mp3/112001.mp3"
  ],
  "Reader settings list the person recordings with their translator": true,
- "Choosing Kuliev’s recording shows Kuliev (Quran.com 45)": [
-  85,
-  "device"
- ],
+ "Choosing Kuliev’s recording shows Kuliev (Quran.com 45)": true,
  "…and the screen says what you hear is the translation on screen": true,
  "Repeat 2: each ayah twice, in order": [
   "mp3/112001.mp3"
@@ -39,5 +36,5 @@
  "Lock screen still shows the surah after leaving the reader": "no metadata",
  "Interruption: it stays paused, nothing restarts by itself": true
 }
-Quran audio, end to end (browser emulation): 13/24 passed; FAILED: ['lock screen: surah and sheikh shown while playing', 'Arabic only: every ayah in order, none skipped', 'Arabic then translation: alternates, in order, nothing skipped', 'Mismatch: the device voice reads the translation on screen (Abdel Haleem)', 'Turkish: its recording follows each ayah', 'Choosing Kuliev’s recording shows Kuliev (Quran.com 45)', 'Repeat 2: each ayah twice, in order', 'Repeat 2 with translation after each: A1 T1 A1 T1 A2 …', 'Pause 1 s between ayahs (0.35 s file + 1 s)', 'Keeps playing on Home, Quran, Learn and Me, still in order', 'Lock screen still shows the surah after leaving the reader']
+Quran audio, end to end (browser emulation): 14/24 passed; FAILED: ['lock screen: surah and sheikh shown while playing', 'Arabic only: every ayah in order, none skipped', 'Arabic then translation: alternates, in order, nothing skipped', 'Mismatch: the device voice reads the translation on screen (Abdel Haleem)', 'Turkish: its recording follows each ayah', 'Repeat 2: each ayah twice, in order', 'Repeat 2 with translation after each: A1 T1 A1 T1 A2 …', 'Pause 1 s between ayahs (0.35 s file + 1 s)', 'Keeps playing on Home, Quran, Learn and Me, still in order', 'Lock screen still shows the surah after leaving the reader']
 exit 1

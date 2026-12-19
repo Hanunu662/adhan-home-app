@@ -1,0 +1,28 @@
+{
+ "tasbih: sound choices": true,
+ "tasbih: voice plays SubhanAllah": true,
+ "tasbih: bead click loads no recording": true,
+ "tasbih: counted 4": true,
+ "tasbih: credit": true,
+ "names: card name and round button both say it": true,
+ "names: tap the name says it": true,
+ "names: list says a name": true,
+ "/kalimas: practice opens": true,
+ "/adhkar/morning: practice opens": true,
+ "urdu: tutor line plays a recording": true,
+ "story: tap a paragraph hint": true,
+ "story: pause and part controls": true,
+ "opens /duas": true,
+ "opens /adhkar": true,
+ "opens /hadith": true,
+ "opens /hisn": true,
+ "opens /classics": true,
+ "opens /wellbeing": true,
+ "opens /notifications": true,
+ "opens /quran-reminders": true,
+ "opens /kalimas": true,
+ "opens /seerah": true,
+ "no page errors": true
+}
+features19: 24/24 passed
+exit 0

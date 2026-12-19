@@ -1,0 +1,19 @@
+{
+ "reader shows the surah": true,
+ "plays ayah 1 then the next ones by itself": true,
+ "one audio element for every ayah (iPhone-safe)": true,
+ "pause stops the sound": true,
+ "and it stays paused": true,
+ "while the next ayah loads, the button still says Pause": true,
+ "Pause while it loads: the ayah doesn’t start when it arrives": true,
+ "Hifz: repeat 5 plays it 5 times": true,
+ "Hifz: repeat 20 plays it 20 times": true,
+ "Hifz: a typed number (7) plays 7 times": true,
+ "Quranic dhikr offers the sheikh": true,
+ "Quranic dhikr plays a recitation": true,
+ "Quranic dhikr is never read by a made voice": true,
+ "tafsir shows commentary for 2:255": true,
+ "tafsir never shows another ayah’s commentary": true
+}
+quran_flows: 15/15 passed
+exit 0

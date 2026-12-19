@@ -1,0 +1,9 @@
+PASS live: Recite it now button
+PASS live: every word heard
+PASS live: words marked heard
+PASS live: a wrong word is marked
+PASS live: summary counts
+PASS iPhone: record-then-check instead
+live_words: 6/6 passed
+errors: []
+exit 0

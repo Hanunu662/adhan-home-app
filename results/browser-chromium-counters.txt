@@ -1,0 +1,27 @@
+{
+ "list: salawat and tasbih after salah": true,
+ "list: pictures": true,
+ "list: duas to count": true,
+ "opens tasbih after salah": true,
+ "after 34: SubhanAllah done, now Alhamdulillah 1/33": true,
+ "saved for today": false,
+ "picture says how far": true,
+ "stops at 100 (33 + 33 + 34)": false,
+ "source shown": true,
+ "start again": false,
+ "video: made": true,
+ "video: saved as a clip": true,
+ "salawat: source and virtue": true,
+ "salawat: goal changes": false,
+ "dua: Count it opens its counter": true,
+ "dua: its words and source": true,
+ "Home: the counter card": true,
+ "Home: opens the counter": true,
+ "Tasbih: links to the counter": true,
+ "hub: one page for Tasbih and counters": true,
+ "hub: Quick tasbih opens the free counter": true,
+ "Explore: one entry, not two": true,
+ "no page errors": true
+}
+Counters with a picture: 19/23 passed; FAILED: ['saved for today', 'stops at 100 (33 + 33 + 34)', 'start again', 'salawat: goal changes']
+exit 1

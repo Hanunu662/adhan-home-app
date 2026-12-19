@@ -25,7 +25,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        engine: [firefox]
+        engine: [webkit, chromium]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/checkout@v4
@@ -56,6 +56,10 @@ jobs:
           cd tests/browser
           (python quran_audio_full_test.py; echo "exit $?") > ../../results/browser-${{ matrix.engine }}-audio.txt 2>&1 || true
           (PORT=8951 SLOW=1 python quran_flows_test.py; echo "exit $?") > ../../results/browser-${{ matrix.engine }}-flows.txt 2>&1 || true
+          # 19 Dec: redesign A, the player, sheikh picker, tasbih, counters, 99 Names, live word marks (rc12).
+          (PORT=8953 python redesign_shots.py; echo "exit $?") > ../../results/browser-${{ matrix.engine }}-redesign.txt 2>&1 || true
+          (PORT=8954 python counters_test.py; echo "exit $?") > ../../results/browser-${{ matrix.engine }}-counters.txt 2>&1 || true
+          (PORT=8955 python live_words_test.py; echo "exit $?") > ../../results/browser-${{ matrix.engine }}-live-words.txt 2>&1 || true
           # The same flows on the live v178 build, to tell a new problem from an old one.
           (PORT=8952 SLOW=1 BASE_PATH=/adhan-home-app python quran_flows_test.py; echo "exit $?") > ../../results/browser-${{ matrix.engine }}-flows-live-v178.txt 2>&1 || true
           tail -n 3 ../../results/browser-${{ matrix.engine }}-*.txt

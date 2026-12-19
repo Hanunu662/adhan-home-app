@@ -60,6 +60,8 @@ jobs:
           (PORT=8953 python redesign_shots.py; echo "exit $?") > ../../results/browser-${{ matrix.engine }}-redesign.txt 2>&1 || true
           (PORT=8954 python counters_test.py; echo "exit $?") > ../../results/browser-${{ matrix.engine }}-counters.txt 2>&1 || true
           (PORT=8955 python live_words_test.py; echo "exit $?") > ../../results/browser-${{ matrix.engine }}-live-words.txt 2>&1 || true
+          # 19 Dec afternoon (rc14): tasbih sounds, 99 Names, dua practice, Urdu recordings, stories, the listed pages.
+          (PORT=8956 python features19_test.py; echo "exit $?") > ../../results/browser-${{ matrix.engine }}-features19.txt 2>&1 || true
           # The same flows on the live v178 build, to tell a new problem from an old one.
           (PORT=8952 SLOW=1 BASE_PATH=/adhan-home-app python quran_flows_test.py; echo "exit $?") > ../../results/browser-${{ matrix.engine }}-flows-live-v178.txt 2>&1 || true
           tail -n 3 ../../results/browser-${{ matrix.engine }}-*.txt

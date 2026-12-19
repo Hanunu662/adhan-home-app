@@ -19,7 +19,7 @@ jobs:
           pip install -q piper-tts==1.9.0 unicode-rbnf sentence-stream
           sudo apt-get install -y -qq ffmpeg espeak-ng > /dev/null
       - name: Record the new Urdu lines (Piper ur_PK fasih, MIT)
-        run: python3 scripts/voices/record_lines.py
+        run: mkdir -p app/src/content app/public/audio/lines && python3 scripts/voices/record_lines.py && ls app/public/audio/lines/ur-PK | wc -l
       - name: Save
         run: |
           mkdir -p results/urdu-lines && cp -r app/public/audio/lines/ur-PK results/urdu-lines/ && cp app/src/content/lineAudio.ts results/urdu-lines/

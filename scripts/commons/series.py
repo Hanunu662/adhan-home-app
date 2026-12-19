@@ -43,7 +43,7 @@ for cat in sorted(cats):
     while True:
         r = get({"action": "query", "list": "categorymembers", "cmtitle": cat, "cmtype": "file", "cmlimit": "500", **cont})
         titles += [m["title"] for m in r.get("query", {}).get("categorymembers", [])]
-        if "continue" not in r:
+        if "continue" not in r or len(titles) > 400:
             break
         cont = r["continue"]
     print(cat, len(titles))

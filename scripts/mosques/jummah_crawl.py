@@ -107,6 +107,8 @@ async def read_site(ctx, m, sem):
         out["site_times"] = [f["at"] for f in out["found"]]
         out["more_on_site"] = len(out["site_times"]) > len(db_times)
         print(f"{m['id'][:40]:40} db={db_times} site={out['site_times']} {'ERR ' + out['error'] if out['error'] else ''}", flush=True)
+        with open(f"{OUT}/jummah-{os.environ.get('SHARD', '0')}.jsonl", "a") as fh:
+            fh.write(json.dumps(out, ensure_ascii=False) + "\n")
         return out
 
 
@@ -117,9 +119,17 @@ async def main():
         ctx = await b.new_context(user_agent="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131 Safari/537.36 AdhanestMosqueCheck/1.0", ignore_https_errors=True)
         await ctx.route(re.compile(r"\.(png|jpe?g|gif|webp|mp4|webm|woff2?|ttf)(\?|$)", re.I), lambda r: r.abort())
         sem = asyncio.Semaphore(int(os.environ.get("PAR", "8")))
-        res = await asyncio.gather(*[read_site(ctx, m, sem) for m in LIST[:LIMIT]])
+        done = set()
+        for fn in ("results/mosques/done-run1.txt",):
+            if os.path.exists(fn):
+                done |= {x.strip() for x in open(fn) if x.strip()}
+        todo = [m for m in LIST[:LIMIT] if m["id"] not in done]
+        k, n = int(os.environ.get("SHARD", "0")), int(os.environ.get("SHARDS", "1"))
+        todo = todo[k::n]
+        print(f"shard {k}/{n}: {len(todo)} mosques", flush=True)
+        res = await asyncio.gather(*[read_site(ctx, m, sem) for m in todo])
         await b.close()
-    json.dump(res, open(f"{OUT}/jummah.json", "w"), ensure_ascii=False, indent=1)
+    json.dump(res, open(f"{OUT}/jummah-shard{os.environ.get('SHARD', '0')}.json", "w"), ensure_ascii=False, indent=1)
     ca = [r for r in res if r["set"] == "CA-directory"]
     summ = {
         "checked": len(res),
@@ -132,7 +142,7 @@ async def main():
         "canada_site_lists_jummah": sum(1 for r in ca if r["site_times"]),
         "canada_app_has_none_but_site_does": sum(1 for r in ca if r["site_times"] and not r["db_times"]),
     }
-    json.dump(summ, open(f"{OUT}/summary.json", "w"), indent=1)
+    json.dump(summ, open(f"{OUT}/summary-shard{os.environ.get('SHARD', '0')}.json", "w"), indent=1)
     print(json.dumps(summ, indent=1))
 
 

@@ -3,24 +3,19 @@ Keeps only CC0, public domain, CC BY and CC BY-SA files, at least 1600 px wide, 
 with who made it and the licence (results/photos/manifest.json). Photos are for places, sky and objects, not people."""
 import json, os, re, time, urllib.parse, urllib.request
 
-OUT = "results/photos"
+OUT = "results/photos2"
 os.makedirs(OUT, exist_ok=True)
 UA = "AdhanestDesignBot/1.0 (https://github.com/Hanunu662/adhan-home-app; design research)"
 QUERIES = {
-    "madinah": "Al-Masjid an-Nabawi green dome",
-    "makkah": "Masjid al-Haram Kaaba night",
-    "zayed": "Sheikh Zayed Grand Mosque night",
-    "blue": "Sultan Ahmed Mosque dusk",
-    "arches": "mosque courtyard arches",
-    "interior": "mosque interior dome ceiling",
-    "lantern": "Ramadan lantern fanous",
-    "beads": "prayer beads misbaha",
-    "quran": "Quran rehal stand",
-    "dunes": "desert dunes night stars",
-    "mountains": "mountains sunrise fog",
-    "sky": "crescent moon night sky",
-    "minaret": "minaret sunset silhouette",
-    "tiles": "Islamic geometric tiles",
+    "beads": "Misbaha",
+    "beads2": "tasbih prayer beads",
+    "beads3": "Islamic prayer beads",
+    "nabawi": "Prophet's Mosque Medina",
+    "nabawi2": "Masjid an-Nabawi dome",
+    "lantern": "mosque lantern",
+    "fanous": "Fanous Ramadan",
+    "zayed": "Sheikh Zayed Mosque",
+    "rehal": "Quran on rehal",
 }
 OK = re.compile(r"^(cc0|public domain|pd|cc by( |-)?(sa )?\d|cc-by(-sa)?-\d)", re.I)
 
@@ -44,7 +39,7 @@ for key, q in QUERIES.items():
         ii = (p.get("imageinfo") or [{}])[0]
         md = ii.get("extmetadata") or {}
         lic = (md.get("LicenseShortName") or {}).get("value", "")
-        if not OK.search(lic.strip()) or ii.get("width", 0) < 1600 or ii.get("mime") not in ("image/jpeg", "image/png"):
+        if not OK.search(lic.strip()) or ii.get("width", 0) < 1200 or ii.get("mime") not in ("image/jpeg", "image/png"):
             continue
         artist = re.sub(r"<[^>]+>", "", (md.get("Artist") or {}).get("value", "")).strip()
         thumb = ii.get("thumburl")

@@ -3,11 +3,6 @@ name: Mosque Jummah check (public runner)
 # Reads mosque websites and lists the Jumu'ah times they publish, to compare with Adhanest's. Read-only.
 on:
   workflow_dispatch:
-  push:
-    branches: [quran-recheck]
-    paths:
-      - .github/workflows/mosque-jummah.yml
-      - scripts/mosques/**
 
 permissions:
   contents: write

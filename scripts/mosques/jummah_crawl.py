@@ -8,11 +8,14 @@ from playwright.async_api import async_playwright
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = "results/mosques"
 os.makedirs(OUT, exist_ok=True)
-LIST = json.load(open(os.path.join(HERE, "list.json")))
+LIST = json.load(open(os.path.join(HERE, os.environ.get("LIST_FILE", "list.json"))))
+TAG = os.environ.get("TAG", "jummah")
 LIMIT = int(os.environ.get("LIMIT", "0")) or len(LIST)
 
-TIME = re.compile(r"\b(\d{1,2})[:.](\d{2})\s*(a\.?\s?m\.?|p\.?\s?m\.?)?", re.I)
-JUM = re.compile(r"\bjum[mu]*['’]?a?h?\b|jumu|friday prayer|friday salah|khutb|خطبة|الجمعة", re.I)
+TIME = re.compile(r"\b(\d{1,2})[:.h](\d{2})\s*(a\.?\s?m\.?|p\.?\s?m\.?)?", re.I)
+# English and Arabic like the app's reader, plus the words mosques use elsewhere (worldwide check): Malay/Indonesian
+# Jumaat/Jum'at, Turkish Cuma, German Freitagsgebet, French vendredi/joumou'a, Dutch vrijdaggebed, Urdu, Bengali.
+JUM = re.compile(r"\bjum[mu]*['’]?a?h?\b|jumu|jum['’]?aa?t\b|friday prayer|friday salah|khutb|cuma\b|freitag|vendredi|joumou|vrijdag|خطبة|الجمعة|جمعہ|জুম", re.I)
 LINK = re.compile(r"prayer|salah|salat|namaz|iqam|jumu|jumm|juma|friday|timing|schedule|times", re.I)
 
 
@@ -107,7 +110,7 @@ async def read_site(ctx, m, sem):
         out["site_times"] = [f["at"] for f in out["found"]]
         out["more_on_site"] = len(out["site_times"]) > len(db_times)
         print(f"{m['id'][:40]:40} db={db_times} site={out['site_times']} {'ERR ' + out['error'] if out['error'] else ''}", flush=True)
-        with open(f"{OUT}/jummah-{os.environ.get('SHARD', '0')}.jsonl", "a") as fh:
+        with open(f"{OUT}/{TAG}-{os.environ.get('SHARD', '0')}.jsonl", "a") as fh:
             fh.write(json.dumps(out, ensure_ascii=False) + "\n")
         return out
 
@@ -121,15 +124,22 @@ async def main():
         sem = asyncio.Semaphore(int(os.environ.get("PAR", "8")))
         done = set()
         for fn in ("results/mosques/done-run1.txt",):
-            if os.path.exists(fn):
+            if os.path.exists(fn) and TAG == "jummah":
                 done |= {x.strip() for x in open(fn) if x.strip()}
+        import glob
+        for fn in glob.glob(f"{OUT}/{TAG}-*.jsonl"):  # resume: skip what an earlier run already read
+            for line in open(fn):
+                try:
+                    done.add(json.loads(line)["id"])
+                except Exception:  # noqa: BLE001
+                    pass
         todo = [m for m in LIST[:LIMIT] if m["id"] not in done]
         k, n = int(os.environ.get("SHARD", "0")), int(os.environ.get("SHARDS", "1"))
         todo = todo[k::n]
         print(f"shard {k}/{n}: {len(todo)} mosques", flush=True)
         res = await asyncio.gather(*[read_site(ctx, m, sem) for m in todo])
         await b.close()
-    json.dump(res, open(f"{OUT}/jummah-shard{os.environ.get('SHARD', '0')}.json", "w"), ensure_ascii=False, indent=1)
+    json.dump(res, open(f"{OUT}/{TAG}-shard{os.environ.get('SHARD', '0')}.json", "w"), ensure_ascii=False, indent=1)
     ca = [r for r in res if r["set"] == "CA-directory"]
     summ = {
         "checked": len(res),
@@ -142,7 +152,7 @@ async def main():
         "canada_site_lists_jummah": sum(1 for r in ca if r["site_times"]),
         "canada_app_has_none_but_site_does": sum(1 for r in ca if r["site_times"] and not r["db_times"]),
     }
-    json.dump(summ, open(f"{OUT}/summary-shard{os.environ.get('SHARD', '0')}.json", "w"), indent=1)
+    json.dump(summ, open(f"{OUT}/{TAG}-summary-shard{os.environ.get('SHARD', '0')}.json", "w"), indent=1)
     print(json.dumps(summ, indent=1))
 
 

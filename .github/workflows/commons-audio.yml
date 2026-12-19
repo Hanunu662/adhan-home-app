@@ -27,7 +27,7 @@ jobs:
         with:
           python-version: '3.12'
       - run: sudo apt-get update -q && sudo apt-get install -y -q ffmpeg >/dev/null
-      - run: python3 scripts/commons/series.py
+      - run: python3 scripts/commons/fetch_missing.py
       - name: Durations and loudness
         run: |
           cd results/commons/series 2>/dev/null || exit 0

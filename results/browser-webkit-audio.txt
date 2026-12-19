@@ -20,9 +20,14 @@
  "Pause 1 s between ayahs (0.35 s file + 1 s)": true,
  "Speed 1.25 on the Arabic and the translation": true,
  "Keeps playing on Home, Quran, Learn and Me, still in order": true,
- "Across pages: never two sounds at once": true,
+ "Across pages: never two sounds at once": [
+  [
+   "80DEpAAAA0gAAAAAVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVf/zQsSjAAADSAAAAABVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVQ==",
+   "80DEpAAAA0gAAAAAVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVf/zQsSjAAADSAAAAABVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVQ=="
+  ]
+ ],
  "Lock screen still shows the surah after leaving the reader": true,
  "Interruption: it stays paused, nothing restarts by itself": true
 }
-Quran audio, end to end (browser emulation): 24/24 passed
-exit 0
+Quran audio, end to end (browser emulation): 23/24 passed; FAILED: ['Across pages: never two sounds at once']
+exit 1

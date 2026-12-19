@@ -1,0 +1,16 @@
+PASS home: big tiles
+PASS home: shape chips
+FAIL home: shape saved  -> False
+PASS reader: sheikh named with Change
+PASS reader: listen modes on the bar
+FAIL reader: mode saved  -> False
+FAIL reader: speed chip cycles  -> False
+PASS picker: search finds Sudais
+FAIL picker: star saved  -> False
+FAIL picker: choose saves sheikh and recent  -> [None, None]
+FAIL tasbih: counts  -> False
+PASS names: plays the recording
+PASS names: vowelled Arabic in Scheherazade New
+PASS counter: title over the scene
+errors: []
+exit 0

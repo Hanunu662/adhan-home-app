@@ -27,11 +27,11 @@ jobs:
         with:
           python-version: '3.12'
       - run: sudo apt-get update -q && sudo apt-get install -y -q ffmpeg >/dev/null
-      - run: python3 scripts/commons/search.py
+      - run: python3 scripts/commons/series.py
       - name: Durations and loudness
         run: |
-          cd results/commons/files 2>/dev/null || exit 0
-          for f in *; do d=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$f"); echo "$f|$d"; done > ../durations.txt
+          cd results/commons/series 2>/dev/null || exit 0
+          for f in */*; do d=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$f"); echo "$f|$d"; done > ../durations.txt
       - name: Save results
         if: always()
         run: |

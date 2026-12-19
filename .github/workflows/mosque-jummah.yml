@@ -1,0 +1,36 @@
+name: Mosque Jummah check (public runner)
+
+# Reads mosque websites and lists the Jumu'ah times they publish, to compare with Adhanest's. Read-only.
+on:
+  workflow_dispatch:
+  push:
+    branches: [quran-recheck]
+    paths:
+      - .github/workflows/mosque-jummah.yml
+      - scripts/mosques/**
+
+permissions:
+  contents: write
+
+concurrency:
+  group: mosque-jummah-${{ github.sha }}
+  cancel-in-progress: true
+
+jobs:
+  crawl:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -q playwright && python -m playwright install --with-deps chromium
+      - run: PAR=10 python scripts/mosques/jummah_crawl.py
+      - name: Save results
+        if: always()
+        run: |
+          git config user.name "adhan-home-bot"
+          git config user.email "adhan-home-bot@users.noreply.github.com"
+          git add results/mosques && git commit -q -m "Mosque Jummah check results" || exit 0
+          for i in 1 2 3 4 5 6 7 8; do git pull --rebase -q origin "${GITHUB_REF_NAME}" && git push -q origin "HEAD:${GITHUB_REF_NAME}" && break; sleep $((RANDOM % 10 + 5)); done

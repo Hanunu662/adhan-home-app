@@ -1,0 +1,51 @@
+[
+ {
+  "id": "tasbih-subhanallah",
+  "title": "SubhanAllah (tasbih voice)",
+  "arabic": "سُبْحَانَ اللَّهِ",
+  "source": "",
+  "close": ""
+ },
+ {
+  "id": "tasbih-alhamdulillah",
+  "title": "Alhamdulillah (tasbih voice)",
+  "arabic": "الْحَمْدُ لِلَّهِ",
+  "source": "",
+  "close": ""
+ },
+ {
+  "id": "tasbih-allahuakbar",
+  "title": "Allahu Akbar (tasbih voice)",
+  "arabic": "اللَّهُ أَكْبَرُ",
+  "source": "",
+  "close": ""
+ },
+ {
+  "id": "tasbih-lailaha",
+  "title": "La ilaha illallah (tasbih voice)",
+  "arabic": "لَا إِلَٰهَ إِلَّا اللَّهُ",
+  "source": "",
+  "close": ""
+ },
+ {
+  "id": "tasbih-astaghfirullah",
+  "title": "Astaghfirullah (tasbih voice)",
+  "arabic": "أَسْتَغْفِرُ اللَّهَ",
+  "source": "",
+  "close": ""
+ },
+ {
+  "id": "tasbih-subhanallahwabihamdihi",
+  "title": "SubhanAllahi wa bihamdihi (tasbih voice)",
+  "arabic": "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ",
+  "source": "",
+  "close": ""
+ },
+ {
+  "id": "tasbih-lahawla",
+  "title": "La hawla wa la quwwata illa billah (tasbih voice)",
+  "arabic": "لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ",
+  "source": "",
+  "close": ""
+ }
+]

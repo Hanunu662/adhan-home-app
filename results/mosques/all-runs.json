@@ -1,0 +1,8468 @@
+[
+{
+"id": "osm-node-13248626299",
+"db": [],
+"site": [],
+"err": true
+},
+{
+"id": "osm-node-12253978378",
+"db": [
+"14:00",
+"14:30"
+],
+"site": [],
+"err": false
+},
+{
+"id": "osm-node-8694180472",
+"db": [],
+"site": [],
+"err": false
+},
+{
+"id": "osm-node-13420546521",
+"db": [],
+"site": [
+"14:00"
+],
+"err": false
+},
+{
+"id": "osm-node-5155817234",
+"db": [],
+"site": [],
+"err": false
+},
+{
+"id": "osm-node-13275652357",
+"db": [
+"13:00"
+],
+"site": [],
+"err": false
+},
+{
+"id": "osm-node-10794039084",
+"db": [],
+"site": [],
+"err": false
+},
+{
+"id": "osm-node-11375843499",
+"db": [
+"13:30"
+],
+"site": [
+"13:30"
+],
+"err": false
+},
+{
+"id": "osm-node-14049628802",
+"db": [],
+"site": [],
+"err": false
+},
+{
+"id": "osm-node-13176969514",
+"db": [],
+"site": [
+"12:15"
+],
+"err": false
+},
+{
+"id": "osm-node-5119682350",
+"db": [],
+"site": [
+"13:30"
+],
+"err": false
+},
+{
+"id": "osm-node-14077163402",
+"db": [],
+"site": [
+"13:20"
+],
+"err": false
+},
+{
+"id": "osm-node-13773122501",
+"db": [
+"13:30",
+"14:20",
+"14:30"
+],
+"site": [
+"13:30",
+"14:30",
+"14:20"
+],
+"err": false
+},
+{
+"id": "osm-way-32999667",
+"db": [],
+"site": [],
+"err": false
+},
+{
+"id": "osm-way-59024052",
+"db": [],
+"site": [],
+"err": false
+},
+{
+"id": "osm-node-11647718246",
+"db": [
+"13:30"
+],
+"site": [
+"13:30",
+"12:30"
+],
+"err": false
+},
+{
+"id": "osm-way-60119177",
+"db": [],
+"site": [
+"13:45",
+"14:25"
+],
+"err": false
+},
+{
+"id": "osm-way-96069027",
+"db": [
+"13:30",
+"14:45"
+],
+"site": [],
+"err": false
+},
+{
+"id": "osm-way-170023709",
+"db": [],
+"site": [],
+"err": true
+},
+{
+"id": "osm-way-93988220",
+"db": [],
+"site": [
+"12:15"
+],
+"err": false
+},
+{
+"id": "osm-way-68588551",
+"db": [],
+"site": [
+"12:15"
+],
+"err": false
+},
+{
+"id": "osm-way-58566249",
+"db": [],
+"site": [
+"12:30",
+"13:30"
+],
+"err": false
+},
+{
+"id": "osm-way-33042529",
+"db": [],
+"site": [],
+"err": false
+},
+{
+"id": "osm-way-145387376",
+"db": [],
+"site": [
+"12:40",
+"13:55"
+],
+"err": false
+},
+{
+"id": "osm-way-288678255",
+"db": [],
+"site": [
+"13:30",
+"14:00",
+"13:40",
+"13:00",
+"13:35"
+],
+"err": false
+},
+{
+"id": "osm-way-292259770",
+"db": [],
+"site": [],
+"err": false
+},
+{
+"id": "osm-way-219208845",
+"db": [],
+"site": [],
+"err": false
+},
+{
+"id": "osm-way-314470878",
+"db": [],
+"site": [],
+"err": false
+},
+{
+"id": "osm-way-46841471",
+"db": [],
+"site": [],
+"err": false
+},
+{
+"id": "osm-way-206928941",
+"db": [],
+"site": [
+"12:30",
+"13:30"
+],
+"err": false
+},
+{
+"id": "osm-way-326461584",
+"db": [
+"13:25",
+"14:00"
+],
+"site": [
+"13:25",
+"14:00"
+],
+"err": false
+},
+{
+"id": "osm-way-162136224",
+"db": [],
+"site": [
+"12:30"
+],
+"err": false
+},
+{
+"id": "osm-way-326793119",
+"db": [],
+"site": [
+"13:30"
+],
+"err": false
+},
+{
+"id": "osm-way-366594888",
+"db": [],
+"site": [],
+"err": false
+},
+{
+"id": "osm-way-135778701",
+"db": [],
+"site": [
+"13:30",
+"14:30"
+],
+"err": false
+},
+{
+"id": "osm-way-372984153",
+"db": [],
+"site": [],
+"err": false
+},
+{
+"id": "osm-way-365774365",
+"db": [],
+"site": [],
+"err": false
+},
+{
+"id": "osm-way-391094356",
+"db": [],
+"site": [
+"12:30",
+"13:15"
+],
+"err": false
+},
+{
+"id": "osm-way-427638556",
+"db": [],
+"site": [
+"13:30"
+],
+"err": false
+},
+{
+"id": "osm-way-322047145",
+"db": [],
+"site": [],
+"err": false
+},
+{
+"id": "osm-way-427494852",
+"db": [],
+"site": [],
+"err": false
+},
+{
+"id": "osm-way-456251299",
+"db": [],
+"site": [],
+"err": false
+},
+{
+"id": "osm-way-456253681",
+"db": [
+"13:25",
+"14:15"
+],
+"site": [
+"13:25",
+"14:15"
+],
+"err": false
+},
+{
+"id": "osm-way-373443926",
+"db": [
+"13:15",
+"13:45"
+],
+"site": [],
+"err": false
+},
+{
+"id": "osm-way-494034593",
+"db": [],
+"site": [],
+"err": false
+},
+{
+"id": "osm-way-452100145",
+"db": [],
+"site": [],
+"err": false
+},
+{
+"id": "osm-way-550368196",
+"db": [],
+"site": [],
+"err": false
+},
+{
+"id": "osm-way-559772759",
+"db": [
+"12:30"
+],
+"site": [],
+"err": false
+},
+{
+"id": "osm-way-485777709",
+"db": [],
+"site": [
+"13:45",
+"14:30"
+],
+"err": false
+},
+{
+"id": "osm-way-550569008",
+"db": [],
+"site": [
+"13:10"
+],
+"err": false
+},
+{
+"id": "osm-way-617731420",
+"db": [],
+"site": [],
+"err": false
+},
+{
+"id": "osm-way-781917069",
+"db": [],
+"site": [
+"12:35"
+],
+"err": false
+},
+{
+"id": "osm-way-819982968",
+"db": [],
+"site": [],
+"err": false
+},
+{
+"id": "osm-way-931652604",
+"db": [],
+"site": [
+"13:30"
+],
+"err": false
+},
+{
+"id": "osm-way-973426297",
+"db": [],
+"site": [
+"13:30"
+],
+"err": false
+},
+{
+"id": "osm-way-1082829360",
+"db": [],
+"site": [],
+"err": false
+},
+{
+"id": "osm-way-478964239",
+"db": [],
+"site": [
+"12:00"
+],
+"err": false
+},
+{
+"id": "osm-way-605740007",
+"db": [],
+"site": [],
+"err": false
+},
+{
+"id": "osm-way-1461914495",
+"db": [],
+"site": [
+"13:30"
+],
+"err": false
+},
+{
+"id": "osm-way-1009553789",
+"db": [],
+"site": [],
+"err": false
+},
+{
+"id": "osm-way-1212404165",
+"db": [],
+"site": [
+"13:30",
+"13:50"
+],
+"err": false
+},
+{
+"id": "osm-way-1148051859",
+"db": [],
+"site": [
+"12:23",
+"14:30",
+"12:10",
+"13:00",
+"15:04",
+"15:45"
+],
+"err": false
+},
+{
+"id": "osm-node-10859096139",
+"db": [],
+"site": [
+"12:20"
+],
+"err": false
+},
+{
+"id": "osm-way-662151879",
+"db": [],
+"site": [
+"13:00",
+"13:05",
+"13:30"
+],
+"err": false
+},
+{
+"id": "osm-way-427923391",
+"db": [],
+"site": [
+"12:55",
+"13:30",
+"14:00",
+"13:15",
+"13:45",
+"14:15"
+],
+"err": false
+},
+{
+"id": "osm-way-1462985077",
+"db": [],
+"site": [
+"13:33"
+],
+"err": false
+},
+{
+"id": "osm-way-178564272",
+"db": [],
+"site": [],
+"err": false
+},
+{
+"id": "osm-way-458493343",
+"db": [
+"12:35",
+"13:15",
+"14:00",
+"14:35"
+],
+"site": [
+"12:35",
+"13:15",
+"14:00",
+"14:35"
+],
+"err": false
+},
+{
+"id": "osm-way-279149911",
+"db": [],
+"site": [
+"13:30",
+"14:30"
+],
+"err": false
+},
+{
+"id": "osm-way-33729099",
+"db": [],
+"site": [],
+"err": false
+},
+{
+"id": "osm-way-1285001440",
+"db": [],
+"site": [],
+"err": true
+},
+{
+"id": "osm-way-34749303",
+"db": [],
+"site": [
+"13:30",
+"13:15",
+"14:00"
+],
+"err": false
+},
+{
+"id": "osm-way-98057018",
+"db": [],
+"site": [],
+"err": false
+},
+{
+"id": "osm-way-421916933",
+"db": [],
+"site": [],
+"err": false
+},
+{
+"id": "osm-way-67298317",
+"db": [],
+"site": [
+"12:35",
+"13:50"
+],
+"err": false
+},
+{
+"id": "osm-way-660074754",
+"db": [],
+"site": [
+"13:00",
+"13:50",
+"14:45",
+"15:35",
+"12:15",
+"12:06"
+],
+"err": false
+},
+{
+"id": "osm-node-5026623651",
+"db": [],
+"site": [
+"12:15",
+"13:15"
+],
+"err": false
+},
+{
+"id": "osm-way-34204564",
+"db": [],
+"site": [
+"13:00"
+],
+"err": false
+},
+{
+"id": "osm-way-482524672",
+"db": [],
+"site": [
+"13:15",
+"14:15"
+],
+"err": false
+},
+{
+"id": "osm-node-3507916762",
+"db": [],
+"site": [],
+"err": false
+},
+{
+"id": "osm-node-1307891413",
+"db": [],
+"site": [
+"13:00",
+"13:45"
+],
+"err": false
+},
+{
+"id": "osm-node-9972630089",
+"db": [],
+"site": [
+"13:00",
+"13:50"
+],
+"err": false
+},
+{
+"id": "osm-node-10087958870",
+"db": [
+"13:00",
+"13:30",
+"14:00"
+],
+"site": [],
+"err": true
+},
+{
+"id": "osm-node-281671453",
+"db": [],
+"site": [],
+"err": false
+},
+{
+"id": "osm-way-282523880",
+"db": [],
+"site": [
+"12:30",
+"14:40"
+],
+"err": false
+},
+{
+"id": "overture-26451a08-6adf-484a-81b1-6bd78f3",
+"db": [],
+"site": [],
+"err": false
+},
+{
+"id": "overture-0734958a-95dd-44c5-9f76-14b4fb9",
+"db": [],
+"site": [
+"13:30"
+],
+"err": false
+},
+{
+"id": "osm-node-14357117601",
+"db": [
+"13:15",
+"13:30",
+"14:00",
+"14:40"
+],
+"site": [],
+"err": false
+},
+{
+"id": "overture-08f0e930-d855-4a90-8e67-38fc7f9",
+"db": [],
+"site": [],
+"err": true
+},
+{
+"id": "overture-0b48f3fe-4501-4555-9611-8fe2226",
+"db": [],
+"site": [],
+"err": false
+},
+{
+"id": "overture-1aeeda4f-7bba-466f-a05f-eebf634",
+"db": [],
+"site": [],
+"err": false
+},
+{
+"id": "overture-0628cd13-f278-479c-bcbf-051c0b3",
+"db": [],
+"site": [],
+"err": false
+},
+{
+"id": "overture-2e7708d0-edc7-4135-84ce-ac2d931",
+"db": [],
+"site": [],
+"err": false
+},
+{
+"id": "overture-33719f9b-d6e5-4e89-8fb1-3e40b1b",
+"db": [],
+"site": [],
+"err": false
+},
+{
+"id": "overture-03ea966b-59b9-4cce-b351-8b45a4b",
+"db": [],
+"site": [
+"14:30"
+],
+"err": false
+},
+{
+"id": "overture-2e535321-6f33-44e2-a45f-f29ee5f",
+"db": [],
+"site": [],
+"err": false
+},
+{
+"id": "overture-5ce617ac-54ff-4623-971d-4cdf79b",
+"db": [],
+"site": [],
+"err": false
+},
+{
+"id": "overture-82d269fb-9771-44c3-bab2-6df2672",
+"db": [],
+"site": [],
+"err": true
+},
+{
+"id": "overture-3ac1c9ff-65e9-471e-8f62-bfaf2be",
+"db": [],
+"site": [],
+"err": true
+},
+{
+"id": "overture-68a8087b-960a-4e4b-9809-a7217b4",
+"db": [],
+"site": [],
+"err": false
+},
+{
+"id": "overture-2751dfc6-9da7-4fd4-aa07-bf6516f",
+"db": [],
+"site": [],
+"err": false
+},
+{
+"id": "overture-51b83874-6228-4529-992a-8f6c9cc",
+"db": [],
+"site": [],
+"err": false
+},
+{
+"id": "overture-8fbd13fa-3c44-4391-9ebb-7574d4b",
+"db": [],
+"site": [
+"13:30",
+"15:02",
+"15:01",
+"15:05",
+"14:30"
+],
+"err": false
+},
+{
+"id": "overture-732e8d05-c605-478d-9c3d-8d74df2",
+"db": [],
+"site": [],
+"err": false
+},
+{
+"id": "overture-5581dbb6-0ea6-4742-aa44-1eb10c5",
+"db": [
+"13:00"
+],
+"site": [],
+"err": false
+},
+{
+"id": "overture-41511cf0-9c19-483e-8ae4-cd04779",
+"db": [],
+"site": [],
+"err": true
+},
+{
+"id": "overture-77b09823-7d5e-4cad-9999-f578251",
+"db": [
+"12:15",
+"13:00"
+],
+"site": [
+"12:15",
+"13:00"
+],
+"err": false
+},
+{
+"id": "overture-8dbf74f1-f3a9-44b7-adcd-4d68077",
+"db": [],
+"site": [],
+"err": false
+},
+{
+"id": "overture-5a15dbca-55cc-43fc-8872-116d579",
+"db": [],
+"site": [],
+"err": true
+},
+{
+"id": "overture-453e408e-261b-42a1-a2d0-aac3338",
+"db": [],
+"site": [
+"12:10",
+"13:10"
+],
+"err": false
+},
+{
+"id": "overture-52f5ca61-67c5-47ab-a29a-6b3cc53",
+"db": [],
+"site": [
+"13:30"
+],
+"err": false
+},
+{
+"id": "overture-84f3a183-2127-4484-8a00-f3b28de",
+"db": [],
+"site": [
+"13:30"
+],
+"err": false
+},
+{
+"id": "overture-89e7541d-913e-4a83-9726-59177c5",
+"db": [],
+"site": [],
+"err": false
+},
+{
+"id": "overture-830a1424-67b2-4500-9cd2-98718f7",
+"db": [],
+"site": [],
+"err": true
+},
+{
+"id": "overture-514e1d1e-0ddf-4280-8fc1-bfd4957",
+"db": [],
+"site": [],
+"err": false
+},
+{
+"id": "overture-81a5ad39-714a-4b16-9896-fe11d76",
+"db": [],
+"site": [
+"13:00"
+],
+"err": false
+},
+{
+"id": "overture-3f82030f-3259-4892-8a79-2d65630",
+"db": [],
+"site": [
+"13:25"
+],
+"err": false
+},
+{
+"id": "overture-3e8dec1f-bc49-4f7b-9f71-26f7743",
+"db": [],
+"site": [],
+"err": false
+},
+{
+"id": "overture-49cab3eb-99a4-4ee5-a665-f853a6b",
+"db": [],
+"site": [
+"13:30"
+],
+"err": false
+},
+{
+"id": "overture-432b7206-c10a-4799-a06e-dd4011c",
+"db": [],
+"site": [
+"13:00",
+"13:30"
+],
+"err": false
+},
+{
+"id": "overture-91576730-b34f-4231-b368-ba03a22",
+"db": [],
+"site": [],
+"err": false
+},
+{
+"id": "overture-709b658e-8ac1-4a29-b916-0cfc542",
+"db": [],
+"site": [],
+"err": false
+},
+{
+"id": "overture-74b3458b-1194-46e3-a2e8-d391258",
+"db": [],
+"site": [
+"13:30"
+],
+"err": false
+},
+{
+"id": "overture-7e4d62c5-a3b7-4268-846c-76372cc",
+"db": [],
+"site": [
+"13:30"
+],
+"err": false
+},
+{
+"id": "overture-9842091d-e6a7-4cac-bc4b-15b37be",
+"db": [],
+"site": [],
+"err": false
+},
+{
+"id": "overture-60762b1b-b738-49e9-b0ba-905bfda",
+"db": [],
+"site": [],
+"err": false
+},
+{
+"id": "overture-77b5d946-82b5-4b0f-a442-6d51130",
+"db": [],
+"site": [
+"12:15"
+],
+"err": false
+},
+{
+"id": "overture-6ed8e7c3-04ed-48e1-b38a-9dab4e5",
+"db": [],
+"site": [],
+"err": true
+},
+{
+"id": "overture-52fd5bb1-675b-4896-817f-074f553",
+"db": [],
+"site": [],
+"err": false
+},
+{
+"id": "overture-3c451389-c70f-4680-ab37-93d94b2",
+"db": [],
+"site": [],
+"err": false
+},
+{
+"id": "overture-47875bfe-a87b-4dfc-9a2e-ac4d1fb",
+"db": [],
+"site": [],
+"err": true
+},
+{
+"id": "overture-c5b4d84e-792e-419d-8eb9-f68f06b",
+"db": [],
+"site": [],
+"err": false
+},
+{
+"id": "overture-c6acbc1b-f79d-48c0-ab81-cd53ae4",
+"db": [],
+"site": [
+"14:00"
+],
+"err": false
+},
+{
+"id": "overture-9e7a95fc-d022-43b1-8f2e-1690bca",
+"db": [
+"12:45",
+"13:00",
+"13:45",
+"14:30"
+],
+"site": [
+"12:45",
+"13:00",
+"13:45",
+"14:00",
+"14:30",
+"14:45"
+],
+"err": false
+},
+{
+"id": "overture-c2a104e0-b93d-453f-a696-85d4d70",
+"db": [],
+"site": [],
+"err": false
+},
+{
+"id": "overture-e3cb2b7c-3f29-4499-889a-0598ab1",
+"db": [],
+"site": [
+"13:30",
+"14:15"
+],
+"err": false
+},
+{
+"id": "overture-d7552c99-429f-41db-b37d-8f1d629",
+"db": [],
+"site": [],
+"err": false
+},
+{
+"id": "overture-a6b62482-f374-4ceb-bbbb-11bcd6f",
+"db": [],
+"site": [
+"13:30",
+"14:00"
+],
+"err": false
+},
+{
+"id": "overture-a6de1e6d-95de-4b75-9edf-34446ec",
+"db": [],
+"site": [],
+"err": false
+},
+{
+"id": "overture-a0dd8e1e-3652-41fa-8b98-2338b41",
+"db": [],
+"site": [
+"13:30",
+"14:30",
+"13:45",
+"15:15"
+],
+"err": false
+},
+{
+"id": "overture-ef0c22b7-9526-41af-b219-0a17a9c",
+"db": [],
+"site": [],
+"err": false
+},
+{
+"id": "overture-d2f50e82-b50c-4ad7-b1b8-cca0b42",
+"db": [],
+"site": [
+"12:45",
+"13:45",
+"14:30"
+],
+"err": false
+},
+{
+"id": "overture-bfccd3a0-d3d6-459f-a0c3-c9072bd",
+"db": [],
+"site": [],
+"err": true
+},
+{
+"id": "overture-db10b07d-6fb2-4602-9c83-0a67746",
+"db": [],
+"site": [],
+"err": false
+},
+{
+"id": "overture-fd934139-6b49-49d9-ab24-3781582",
+"db": [],
+"site": [],
+"err": false
+},
+{
+"id": "overture-c93ddc6d-e9d8-4bb1-9af8-e9bc642",
+"db": [],
+"site": [],
+"err": false
+},
+{
+"id": "overture-a11cb6a1-23c5-4f3f-ab85-708769a",
+"db": [],
+"site": [],
+"err": false
+},
+{
+"id": "overture-e2d90186-b924-4cd1-8131-a1aed61",
+"db": [],
+"site": [
+"13:00"
+],
+"err": false
+},
+{
+"id": "overture-ca2cb0ef-0070-493b-9e84-3baa922",
+"db": [],
+"site": [],
+"err": true
+},
+{
+"id": "overture-f1a85f9f-b101-484d-ba60-5e3c2e9",
+"db": [],
+"site": [],
+"err": false
+},
+{
+"id": "overture-bcaeb652-a879-48cf-856d-a167670",
+"db": [],
+"site": [
+"12:30"
+],
+"err": false
+},
+{
+"id": "overture-ae6accd8-b3f4-439b-a2c2-a613fa6",
+"db": [],
+"site": [
+"12:13",
+"14:58"
+],
+"err": false
+},
+{
+"id": "overture-ae0b2a8e-afb1-4ded-9a89-52929c1",
+"db": [],
+"site": [],
+"err": false
+},
+{
+"id": "overture-b0ecb73a-de78-44b9-977a-447c590",
+"db": [],
+"site": [],
+"err": false
+},
+{
+"id": "overture-d1e49fd0-b4af-4e46-b7fc-6948bca",
+"db": [],
+"site": [],
+"err": false
+},
+{
+"id": "overture-fca46e56-517d-41be-87e7-2a2da67",
+"db": [
+"14:30"
+],
+"site": [
+"14:00",
+"14:30"
+],
+"err": false
+},
+{
+"id": "overture-f7ae90b1-5dc5-421f-b60d-6d2e921",
+"db": [],
+"site": [],
+"err": false
+},
+{
+"id": "overture-be3f67ff-cbee-4848-adea-83e3307",
+"db": [],
+"site": [],
+"err": false
+},
+{
+"id": "overture-a570381e-49f5-4cb3-95bb-33ab1b0",
+"db": [],
+"site": [],
+"err": false
+},
+{
+"id": "overture-fc8f41e6-e947-46c4-bcdc-2f8f2ca",
+"db": [],
+"site": [],
+"err": false
+},
+{
+"id": "overture-cdba5c59-31ce-4f10-a5f5-ece6c7e",
+"db": [],
+"site": [],
+"err": false
+},
+{
+"id": "overture-ea17a103-d127-4d99-a5ed-96c13ef",
+"db": [],
+"site": [],
+"err": false
+},
+{
+"id": "overture-afb57005-b396-4346-9e38-1df878a",
+"db": [],
+"site": [
+"12:30",
+"13:00"
+],
+"err": false
+},
+{
+"id": "overture-cf430fb2-6890-4ae4-8369-01cb702",
+"db": [],
+"site": [],
+"err": false
+},
+{
+"id": "overture-c6ac00a6-dfe4-446d-90b5-e07560a",
+"db": [],
+"site": [],
+"err": true
+},
+{
+"id": "overture-d7e19142-dc97-4b93-be01-bb4cf88",
+"db": [],
+"site": [],
+"err": false
+},
+{
+"id": "overture-a106e4f0-1c2e-4244-b9ec-57c47b6",
+"db": [],
+"site": [
+"12:30"
+],
+"err": false
+},
+{
+"id": "overture-9c7d405e-3f03-4e75-878c-a42552d",
+"db": [],
+"site": [
+"13:30",
+"13:45",
+"14:00"
+],
+"err": false
+},
+{
+"id": "overture-fd1ea099-137f-4dd6-94b6-5f857e1",
+"db": [],
+"site": [],
+"err": false
+},
+{
+"id": "overture-c6708227-c841-4954-9887-7da82fd",
+"db": [],
+"site": [
+"13:55"
+],
+"err": false
+},
+{
+"id": "overture-f1c6e140-a856-4de4-9c2a-e6c8afd",
+"db": [],
+"site": [
+"12:50",
+"13:20"
+],
+"err": false
+},
+{
+"id": "osm-way-1366369641",
+"db": [],
+"site": [
+"12:18"
+],
+"err": false
+},
+{
+"id": "overture-7cfe0cd1-db29-46a3-9e2c-81cca50",
+"db": [],
+"site": [],
+"err": false
+},
+{
+"id": "overture-8948628f-9126-49a5-8615-0ad1c1a",
+"db": [],
+"site": [
+"13:30"
+],
+"err": false
+},
+{
+"id": "overture-d75d96c0-f6b8-4439-ab88-36d7719",
+"db": [],
+"site": [],
+"err": false
+},
+{
+"id": "overture-945fb07f-6a41-4c38-ba6c-2246af5",
+"db": [],
+"site": [],
+"err": false
+},
+{
+"id": "overture-b2c4752c-b325-4cb3-b038-92914d4",
+"db": [],
+"site": [
+"12:15",
+"12:45"
+],
+"err": false
+},
+{
+"id": "osm-way-331321271",
+"db": [
+"12:10",
+"12:40"
+],
+"site": [
+"12:10",
+"12:40"
+],
+"err": false
+},
+{
+"id": "osm-way-56202083",
+"db": [
+"12:30",
+"13:20"
+],
+"site": [],
+"err": false
+},
+{
+"id": "osm-node-13415406894",
+"db": [
+"14:00"
+],
+"site": [
+"14:00"
+],
+"err": false
+},
+{
+"id": "osm-way-67141470",
+"db": [
+"13:00",
+"14:00"
+],
+"site": [],
+"err": false
+},
+{
+"id": "iqamah-9173aecb-d298-41b3-940c-cc8c0d377",
+"db": [],
+"site": [],
+"err": false
+},
+{
+"id": "osm-way-43940186",
+"db": [
+"13:30"
+],
+"site": [
+"13:30"
+],
+"err": false
+},
+{
+"id": "osm-way-421342729",
+"db": [],
+"site": [],
+"err": false
+},
+{
+"id": "osm-node-6594754978",
+"db": [],
+"site": [
+"13:10",
+"14:10"
+],
+"err": false
+},
+{
+"id": "overture-bc969469-58dd-4b9a-b1de-aea01c8",
+"db": [],
+"site": [],
+"err": false
+},
+{
+"id": "overture-107c263d-fa87-4c0d-b5df-924c435",
+"db": [],
+"site": [],
+"err": false
+},
+{
+"id": "overture-b91f8d61-161d-409b-853c-8b3960c",
+"db": [],
+"site": [],
+"err": false
+},
+{
+"id": "overture-032d9207-1f89-4490-8081-cda1164",
+"db": [],
+"site": [],
+"err": false
+},
+{
+"id": "osm-way-326394261",
+"db": [
+"13:45",
+"14:00"
+],
+"site": [
+"13:45",
+"14:00"
+],
+"err": false
+},
+{
+"id": "osm-node-9063283315",
+"db": [],
+"site": [],
+"err": false
+},
+{
+"id": "overture-5a15dbca-55cc-43fc-8872-116d57994249",
+"db": [],
+"site": [],
+"err": true,
+"set": "CA-directory",
+"name": "Islamic Centre of Port Moody",
+"url": "http://www.alihsan-centre.org/"
+},
+{
+"id": "overture-ca2cb0ef-0070-493b-9e84-3baa9224f225",
+"db": [],
+"site": [],
+"err": true,
+"set": "CA-directory",
+"name": "Airdrie Islamic Education & Wellness Centre",
+"url": "http://www.airdriemuslims.ca/"
+},
+{
+"id": "overture-c2a104e0-b93d-453f-a696-85d4d704dc5f",
+"db": [],
+"site": [],
+"err": false,
+"set": "CA-directory",
+"name": "Alrasoul Islamic Society",
+"url": "http://www.alrasoul.ca/"
+},
+{
+"id": "overture-26451a08-6adf-484a-81b1-6bd78f3afefc",
+"db": [],
+"site": [],
+"err": false,
+"set": "CA-directory",
+"name": "Kincardine Islamic Centre",
+"url": "http://www.kincardineic.com/"
+},
+{
+"id": "overture-c6ac00a6-dfe4-446d-90b5-e07560a9145d",
+"db": [],
+"site": [],
+"err": true,
+"set": "CA-directory",
+"name": "Islamic Information Centre",
+"url": "http://www.islamicinfocenter.org"
+},
+{
+"id": "overture-51b83874-6228-4529-992a-8f6c9cca8ad0",
+"db": [],
+"site": [],
+"err": false,
+"set": "CA-directory",
+"name": "Baitul 'Afiyat Mosque",
+"url": "http://baitulafiyatmosque1.placeweb.site/"
+},
+{
+"id": "overture-52fd5bb1-675b-4896-817f-074f553a9c77",
+"db": [],
+"site": [],
+"err": false,
+"set": "CA-directory",
+"name": "Al-Ummah Mosque",
+"url": "https://twitter.com/AlUmmahMosque"
+},
+{
+"id": "overture-d2f50e82-b50c-4ad7-b1b8-cca0b4213d02",
+"db": [],
+"site": [
+"12:45",
+"13:45",
+"14:30"
+],
+"err": false,
+"set": "CA-directory",
+"name": "Masjid-e-Ayesha — Whitby",
+"url": "http://www.whitbymasjid.com/"
+},
+{
+"id": "overture-be3f67ff-cbee-4848-adea-83e3307d099c",
+"db": [],
+"site": [],
+"err": false,
+"set": "CA-directory",
+"name": "Noor Al Islam Masjid",
+"url": "http://www.ammn.ca"
+},
+{
+"id": "overture-03ea966b-59b9-4cce-b351-8b45a4b573b1",
+"db": [],
+"site": [
+"14:30"
+],
+"err": false,
+"set": "CA-directory",
+"name": "Islamic Association of Sault Ste. Marie",
+"url": "http://iassm.ca/"
+},
+{
+"id": "overture-49cab3eb-99a4-4ee5-a665-f853a6b2f479",
+"db": [],
+"site": [
+"13:30"
+],
+"err": false,
+"set": "CA-directory",
+"name": "Masjid Alhakeem Bowmanville",
+"url": "http://alhakeem.ca/"
+},
+{
+"id": "osm-way-483089921",
+"db": [
+"13:30"
+],
+"site": [],
+"err": true,
+"set": "CA-directory",
+"name": "Masjid ar-Rahmah",
+"url": "https://www.mymasjid.ca/"
+},
+{
+"id": "overture-032d9207-1f89-4490-8081-cda1164f51d5",
+"db": [],
+"site": [],
+"err": false,
+"set": "CA-directory",
+"name": "Islamic Centre of South Calgary",
+"url": "http://www.icsouthcalgary.com/"
+},
+{
+"id": "overture-edd91dcb-9f63-46e3-8d64-87eda58a9fe7",
+"db": [],
+"site": [],
+"err": true,
+"set": "CA-directory",
+"name": "Daru-Al-Ullum Education Community Centre",
+"url": "http://www.darualullum.com"
+},
+{
+"id": "overture-15615368-8ecb-42c8-a77f-4293dabbbee7",
+"db": [],
+"site": [
+"12:35",
+"13:30"
+],
+"err": false,
+"set": "CA-directory",
+"name": "Masjid Alberr",
+"url": "https://www.masjidalber.com/"
+},
+{
+"id": "overture-49a1ad10-447d-473f-8b1d-e33cd6914f9f",
+"db": [],
+"site": [],
+"err": false,
+"set": "CA-directory",
+"name": "Franklin Jamatkhana",
+"url": "http://ismaili.net"
+},
+{
+"id": "osm-node-5177462058",
+"db": [],
+"site": [
+"13:15",
+"14:15"
+],
+"err": false,
+"set": "CA-directory",
+"name": "Dar Al Sunnah",
+"url": "https://daralsunnah.com/"
+},
+{
+"id": "overture-731fa46b-9a50-4bfe-92ad-90d152e8406b",
+"db": [],
+"site": [],
+"err": false,
+"set": "CA-directory",
+"name": "Al-Madinah Center",
+"url": "https://www.almadinah-center.org/"
+},
+{
+"id": "osm-way-773659063",
+"db": [],
+"site": [],
+"err": false,
+"set": "CA-directory",
+"name": "Masjid Aisha",
+"url": "http://masjidaisha.ca/"
+},
+{
+"id": "overture-559f11fc-fc4b-4fba-b42d-ce49dafd3115",
+"db": [],
+"site": [
+"14:00"
+],
+"err": false,
+"set": "CA-directory",
+"name": "Jamia Riyadhul Jannah",
+"url": "http://www.jrjedmonton.org/"
+},
+{
+"id": "overture-0a2e3098-6374-48a8-9c87-73c05722cc2f",
+"db": [],
+"site": [
+"12:15",
+"12:06",
+"13:00",
+"14:58",
+"15:45"
+],
+"err": false,
+"set": "CA-directory",
+"name": "Masjid Zakariya",
+"url": "http://www.masjidzakariya.com/"
+},
+{
+"id": "osm-way-1164425831",
+"db": [],
+"site": [
+"11:30"
+],
+"err": false,
+"set": "CA-directory",
+"name": "Al-Andalous Islamic Center",
+"url": "https://www.icandalous.ca/"
+},
+{
+"id": "osm-way-976180054",
+"db": [],
+"site": [
+"13:40"
+],
+"err": false,
+"set": "CA-directory",
+"name": "Masjid al-Hidayah - Islamic Society of BC",
+"url": "https://theisbc.ca/"
+},
+{
+"id": "overture-f65e2475-da92-4ebe-8b59-3564a29a9f93",
+"db": [],
+"site": [
+"13:30"
+],
+"err": false,
+"set": "CA-directory",
+"name": "Abu Bakr Islamic Centre NE Calgary",
+"url": "https://www.abubakrislamiccenter.ca/"
+},
+{
+"id": "osm-way-919104649",
+"db": [],
+"site": [
+"12:30",
+"13:15"
+],
+"err": false,
+"set": "timed",
+"name": "Islamic Centre of Plymouth and Cornwall",
+"url": "https://icpc.org.uk/"
+},
+{
+"id": "overture-b232a7c9-8d1e-40a9-b118-e12c173bd4bb",
+"db": [
+"12:20"
+],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Al Huda Cultural Centre & Mosque",
+"url": "https://www.alhudamosque.com/"
+},
+{
+"id": "osm-way-1465303679",
+"db": [
+"13:00"
+],
+"site": [
+"13:00"
+],
+"err": false,
+"set": "timed",
+"name": "Masjid Bilal ... (Sunni)",
+"url": "https://www.masjidbilal.uk/"
+},
+{
+"id": "overture-fa20abe2-511c-4e98-9072-2fc991cdb06e",
+"db": [
+"12:15",
+"13:15"
+],
+"site": [
+"12:15",
+"13:15"
+],
+"err": false,
+"set": "timed",
+"name": "Masjid Adam",
+"url": "https://masjidadam.co.uk/"
+},
+{
+"id": "overture-d6d69317-5073-48d2-b15a-7d153fdea3fc",
+"db": [],
+"site": [],
+"err": false,
+"set": "CA-directory",
+"name": "Mecca Islamic Center",
+"url": "https://www.dawateislami.net"
+},
+{
+"id": "osm-node-3041794467",
+"db": [],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Moskee Zuilen",
+"url": "https://www.moskeezuilen.nl/"
+},
+{
+"id": "osm-way-304926128",
+"db": [],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Masjid Anas Bin Malik",
+"url": "https://masjidanasbinmalik.org/"
+},
+{
+"id": "overture-a788ab9b-c1b7-4b85-844f-d6143ac7a5a9",
+"db": [
+"13:00",
+"13:30"
+],
+"site": [
+"13:00",
+"13:30",
+"14:00",
+"11:36",
+"13:53",
+"16:12"
+],
+"err": false,
+"set": "timed",
+"name": "Windham NH - Muslim Community Center",
+"url": "https://wmccmosque.org/"
+},
+{
+"id": "osm-way-282392380",
+"db": [
+"13:00"
+],
+"site": [
+"13:00"
+],
+"err": false,
+"set": "timed",
+"name": "Masjid Ahlul Qur'aan Wa Sunnah",
+"url": "https://www.maqws.org/"
+},
+{
+"id": "overture-75a9dffe-590e-4ed8-bce4-4cc82e61a6a6",
+"db": [
+"13:10"
+],
+"site": [
+"13:10"
+],
+"err": false,
+"set": "timed",
+"name": "Islamic Center of San Gabriel Valley",
+"url": "https://icsgv.com/"
+},
+{
+"id": "overture-25c3f07d-fd93-4ceb-9693-47d4415ef7be",
+"db": [
+"13:00"
+],
+"site": [],
+"err": true,
+"set": "timed",
+"name": "Ashton Jame Mosque",
+"url": "https://ajmic.org.uk/newsroom/"
+},
+{
+"id": "osm-way-138383866",
+"db": [
+"12:05",
+"13:05"
+],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Central Illinois Mosque and Islamic Center",
+"url": "https://www.cimic.org/"
+},
+{
+"id": "osm-way-374987612",
+"db": [
+"13:20"
+],
+"site": [
+"13:20"
+],
+"err": false,
+"set": "timed",
+"name": "Islamic Foundation North",
+"url": "https://ifnonline.com/"
+},
+{
+"id": "osm-way-164021756",
+"db": [
+"13:10",
+"14:39",
+"14:40",
+"14:44"
+],
+"site": [
+"13:30"
+],
+"err": false,
+"set": "timed",
+"name": "Islamic Center of Chicago",
+"url": "https://www.icconline.org/"
+},
+{
+"id": "osm-way-944115993",
+"db": [
+"13:00"
+],
+"site": [
+"12:30",
+"13:00"
+],
+"err": false,
+"set": "timed",
+"name": "Islamic Center of New London",
+"url": "https://www.icnl.com/"
+},
+{
+"id": "osm-way-277668500",
+"db": [
+"12:36"
+],
+"site": [
+"12:36"
+],
+"err": false,
+"set": "timed",
+"name": "El Feth",
+"url": "https://moskeeelfeth.nl/"
+},
+{
+"id": "overture-a1664a33-1b4a-4178-a5f7-cc95fdf4349c",
+"db": [
+"12:30",
+"13:30"
+],
+"site": [
+"12:15",
+"12:30",
+"13:15",
+"13:30"
+],
+"err": false,
+"set": "timed",
+"name": "Borehamwood Islamic Society and Mosque",
+"url": "https://ebic.org.uk/"
+},
+{
+"id": "osm-way-1185740951",
+"db": [
+"12:30",
+"13:30"
+],
+"site": [],
+"err": true,
+"set": "timed",
+"name": "Bentonville Islamic Center",
+"url": "https://bic-ar.org/"
+},
+{
+"id": "osm-way-130648288",
+"db": [
+"12:00"
+],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Fittja moské",
+"url": "https://fittjamoske.se/"
+},
+{
+"id": "osm-way-898569117",
+"db": [],
+"site": [
+"12:00",
+"12:20"
+],
+"err": false,
+"set": "timed",
+"name": "Islamic Center of Brushy Creek",
+"url": "https://icbrushycreek.org/"
+},
+{
+"id": "overture-6419b6b4-c895-4ea7-9773-9ab4c2992061",
+"db": [
+"12:00",
+"13:00"
+],
+"site": [
+"12:00",
+"13:00"
+],
+"err": false,
+"set": "timed",
+"name": "Islamic Center of Williamson County",
+"url": "https://www.icwctn.org/"
+},
+{
+"id": "osm-way-625997510",
+"db": [
+"12:00",
+"13:00",
+"14:00"
+],
+"site": [
+"12:00",
+"13:00",
+"14:00",
+"12:30"
+],
+"err": false,
+"set": "timed",
+"name": "Islamic Center of East Lansing",
+"url": "https://www.lansingislam.com/"
+},
+{
+"id": "osm-way-1172902815",
+"db": [
+"13:15"
+],
+"site": [],
+"err": true,
+"set": "timed",
+"name": "Masjid Al-Huda",
+"url": "https://masjidal-huda.org/wp-content/uploads/2026/11/Masjid-al-Huda-December-2026-Timetable.pdf"
+},
+{
+"id": "osm-way-467493315",
+"db": [
+"12:30",
+"14:30"
+],
+"site": [
+"12:30",
+"13:30"
+],
+"err": false,
+"set": "timed",
+"name": "Falkirk Central Mosque",
+"url": "https://falkirkcentralmosque.com/"
+},
+{
+"id": "osm-way-163226157",
+"db": [],
+"site": [
+"13:00"
+],
+"err": false,
+"set": "timed",
+"name": "Chicago Mosque",
+"url": "https://www.chicagomosque.org/"
+},
+{
+"id": "osm-way-1368028798",
+"db": [
+"14:00"
+],
+"site": [
+"14:00"
+],
+"err": false,
+"set": "timed",
+"name": "Masjid Usman E Ghani",
+"url": "https://jamaat360.com/pakistan-1/sindh-244/karachi-10068/masjid-usman-e-ghani---sea-view-32965"
+},
+{
+"id": "osm-node-13099129562",
+"db": [
+"12:15",
+"13:30"
+],
+"site": [
+"12:15",
+"13:30",
+"15:30"
+],
+"err": false,
+"set": "timed",
+"name": "Muslim Community Association",
+"url": "https://www.mcabayarea.org/"
+},
+{
+"id": "osm-way-34992640",
+"db": [
+"12:25"
+],
+"site": [
+"12:25"
+],
+"err": false,
+"set": "timed",
+"name": "Islamic Center of Tucson",
+"url": "https://ictucson.org/"
+},
+{
+"id": "osm-way-739734737",
+"db": [
+"13:00"
+],
+"site": [
+"13:00"
+],
+"err": false,
+"set": "timed",
+"name": "Muslim Community Center of Tucson",
+"url": "https://www.mcctucson.org/"
+},
+{
+"id": "osm-way-362331030",
+"db": [
+"12:30",
+"13:30"
+],
+"site": [
+"13:30",
+"14:00"
+],
+"err": false,
+"set": "timed",
+"name": "West Valley Muslim Association",
+"url": "https://wvmuslim.org/"
+},
+{
+"id": "overture-7a2beafe-a413-46ed-8256-da440a232d13",
+"db": [
+"13:15",
+"13:45",
+"14:30",
+"15:00"
+],
+"site": [
+"15:08",
+"13:15",
+"14:30",
+"13:45",
+"15:00"
+],
+"err": false,
+"set": "timed",
+"name": "Al Muhajreen",
+"url": "https://almuhajreen.org/"
+},
+{
+"id": "osm-node-3012746390",
+"db": [
+"12:45",
+"13:25"
+],
+"site": [
+"12:45",
+"13:25"
+],
+"err": false,
+"set": "timed",
+"name": "Al Furqan Mosque",
+"url": "https://alfurqanmosque.com/"
+},
+{
+"id": "overture-7facb959-43b2-4ba4-b88e-7cc53110ab87",
+"db": [],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Thaqwa Masjid & Madrasah",
+"url": "https://bmf1.co.uk/prayer-time/"
+},
+{
+"id": "overture-4d973062-6f2d-4ac9-8590-141be01e62dc",
+"db": [],
+"site": [
+"13:15"
+],
+"err": false,
+"set": "timed",
+"name": "Islamic Society Of The Washington Area",
+"url": "https://www.iswamd.org/"
+},
+{
+"id": "overture-2ef3180f-ac8f-4c20-80d2-1c1cbe914be4",
+"db": [
+"12:40"
+],
+"site": [
+"12:40"
+],
+"err": false,
+"set": "timed",
+"name": "Masjid Daar At Tawheed Wa Sunnah",
+"url": "https://daarattawheedws.com/"
+},
+{
+"id": "osm-way-361926795",
+"db": [
+"12:00",
+"12:30",
+"13:00"
+],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Medina Mosque & Islamic Centre",
+"url": "https://themadinamosque.com/"
+},
+{
+"id": "overture-0565311a-d413-427e-aba8-35ff7cc46f8d",
+"db": [
+"13:15"
+],
+"site": [
+"13:15",
+"13:30"
+],
+"err": false,
+"set": "timed",
+"name": "Darussalam Masjid and Cultural Centre",
+"url": "https://www.darussalamcentre.org/"
+},
+{
+"id": "overture-8e4b31f0-eed6-4f57-b6be-a16b6a77e860",
+"db": [
+"13:00"
+],
+"site": [
+"13:00"
+],
+"err": false,
+"set": "timed",
+"name": "Masjid Gibrael",
+"url": "https://www.masjidgibrael.org/"
+},
+{
+"id": "overture-28ce471a-da42-467f-b517-b696d5ab1ec3",
+"db": [
+"13:00"
+],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Roxburgh street Masjid",
+"url": "https://roxburgh-street-masjid.co.uk/"
+},
+{
+"id": "overture-73e947a0-4363-487c-a713-a7d4d9e0d89f",
+"db": [
+"12:45",
+"13:10"
+],
+"site": [
+"12:45",
+"13:10",
+"13:15",
+"13:25"
+],
+"err": false,
+"set": "timed",
+"name": "Masjid al-Jannah",
+"url": "https://aljannah.org.uk/"
+},
+{
+"id": "osm-way-269845515",
+"db": [
+"13:30",
+"14:00",
+"14:40",
+"14:50"
+],
+"site": [
+"13:30",
+"14:00",
+"14:40",
+"14:50",
+"13:50",
+"14:55"
+],
+"err": false,
+"set": "timed",
+"name": "Al-Farooq Masjid of Atlanta",
+"url": "https://alfarooqmasjid.org/"
+},
+{
+"id": "osm-way-1089126890",
+"db": [
+"12:25",
+"12:30",
+"13:25",
+"13:30"
+],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Swindon Masjid",
+"url": "https://www.swindonmasjid.com/wp-content/uploads/st.php?source=homepage"
+},
+{
+"id": "osm-way-1478870898",
+"db": [],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Baytul Ihsaan",
+"url": "https://dfhtrust.org/locations/baytul-ihsaan/"
+},
+{
+"id": "overture-eb214497-20f7-44c0-9a18-7831d3d40d8f",
+"db": [
+"12:45",
+"13:30"
+],
+"site": [
+"12:45",
+"13:30"
+],
+"err": false,
+"set": "timed",
+"name": "Islamic Center of Bothell",
+"url": "https://bothellmosque.org/"
+},
+{
+"id": "osm-node-13897776361",
+"db": [
+"12:15",
+"13:10"
+],
+"site": [
+"13:10",
+"14:15"
+],
+"err": false,
+"set": "timed",
+"name": "Noor Ul Islam",
+"url": "https://www.noorulislam.org.uk/"
+},
+{
+"id": "overture-770568d2-9e4e-4f6f-a2d3-cce73b249dcf",
+"db": [
+"12:30",
+"13:15"
+],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Harlow Islamic Centre",
+"url": "https://harlowislamiccentre.org.uk/"
+},
+{
+"id": "osm-way-163950538",
+"db": [
+"13:40"
+],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Madinah Masjid (sunni sufi qadri)",
+"url": "https://madinahmasjid.us/"
+},
+{
+"id": "osm-node-2700417831",
+"db": [
+"12:45"
+],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Islamic Center of Burlington",
+"url": "https://icburlington.org/"
+},
+{
+"id": "overture-41511cf0-9c19-483e-8ae4-cd047792d8f9",
+"db": [],
+"site": [],
+"err": true,
+"set": "CA-directory",
+"name": "Islamic Association of Grande Prairie",
+"url": "http://gpislamicassociation.com"
+},
+{
+"id": "overture-82d269fb-9771-44c3-bab2-6df26729ddd6",
+"db": [],
+"site": [],
+"err": true,
+"set": "CA-directory",
+"name": "Shah Jalal Mosque",
+"url": "http://shahjalalislamiccenter.webs.com/"
+},
+{
+"id": "overture-830a1424-67b2-4500-9cd2-98718f70a33e",
+"db": [],
+"site": [],
+"err": true,
+"set": "CA-directory",
+"name": "Masjid Anwaar e Madina Surrey, BC Canada.",
+"url": "http://www.masjidanwaaremadina.com/"
+},
+{
+"id": "overture-9842091d-e6a7-4cac-bc4b-15b37bea0d3a",
+"db": [],
+"site": [],
+"err": false,
+"set": "CA-directory",
+"name": "Masjid Al Farouq",
+"url": "http://masjidalfarouq1.placeweb.site/"
+},
+{
+"id": "overture-c5b4d84e-792e-419d-8eb9-f68f06bb2d58",
+"db": [],
+"site": [],
+"err": false,
+"set": "CA-directory",
+"name": "Kelowna Islamic Center",
+"url": "http://www.thebcma.com/paypal/kelowna.html"
+},
+{
+"id": "overture-d1e49fd0-b4af-4e46-b7fc-6948bca3ca42",
+"db": [],
+"site": [],
+"err": false,
+"set": "CA-directory",
+"name": "Mosquée Bel Agir",
+"url": "https://centre-belagir.ca/"
+},
+{
+"id": "overture-0628cd13-f278-479c-bcbf-051c0b3b5367",
+"db": [],
+"site": [],
+"err": false,
+"set": "CA-directory",
+"name": "Brampton and Regional Islamic Centre",
+"url": "https://baric.ca/"
+},
+{
+"id": "overture-470d5dd1-4ac0-410a-9cf4-1b33d0982a4d",
+"db": [],
+"site": [],
+"err": true,
+"set": "CA-directory",
+"name": "Almuhdi Almutazar Union",
+"url": "http://almehdiln.org"
+},
+{
+"id": "overture-a6de1e6d-95de-4b75-9edf-34446ecdee1c",
+"db": [],
+"site": [],
+"err": false,
+"set": "CA-directory",
+"name": "The Quran & Sunnah Society of Canada Masjid",
+"url": "http://qssc.org/"
+},
+{
+"id": "overture-c93ddc6d-e9d8-4bb1-9af8-e9bc642ab3ef",
+"db": [],
+"site": [],
+"err": false,
+"set": "CA-directory",
+"name": "Centre Kawtar de Laval",
+"url": "http://www.Centrekawtar.net/"
+},
+{
+"id": "overture-cf430fb2-6890-4ae4-8369-01cb7023c1e7",
+"db": [],
+"site": [],
+"err": false,
+"set": "CA-directory",
+"name": "Taiba Musallah",
+"url": "https://www.cicsnw.org/"
+},
+{
+"id": "overture-bc969469-58dd-4b9a-b1de-aea01c8e91e5",
+"db": [],
+"site": [],
+"err": false,
+"set": "CA-directory",
+"name": "Association Musulmane Turque de Montréal",
+"url": "http://www.elfath.ca/association-musulmane-turque-de-montreal"
+},
+{
+"id": "overture-f1c6e140-a856-4de4-9c2a-e6c8afd45e11",
+"db": [],
+"site": [
+"12:50",
+"13:20"
+],
+"err": false,
+"set": "CA-directory",
+"name": "Masjid-an-Noor, Newfoundland",
+"url": "http://manal.ca"
+},
+{
+"id": "overture-6f31612d-66cc-4281-8297-061b351d1e8f",
+"db": [],
+"site": [],
+"err": false,
+"set": "CA-directory",
+"name": "Masjid E aqsa Brampton",
+"url": "http://www.sunniyat.org/"
+},
+{
+"id": "overture-39ef8237-bf27-4f05-a9c7-559288ca0d2a",
+"db": [],
+"site": [],
+"err": false,
+"set": "CA-directory",
+"name": "ABCCO",
+"url": "https://ahlul-bayt.ca/en/home/"
+},
+{
+"id": "overture-9e22160a-2c47-45a6-b781-42f8a0f1045e",
+"db": [],
+"site": [
+"13:30"
+],
+"err": false,
+"set": "CA-directory",
+"name": "Masjid Al-Iman Center",
+"url": "http://al-imancenter.com/"
+},
+{
+"id": "osm-way-79880277",
+"db": [],
+"site": [
+"12:30"
+],
+"err": false,
+"set": "CA-directory",
+"name": "Ottawa Muslim Association",
+"url": "https://www.ottawamosque.ca/"
+},
+{
+"id": "osm-node-12470604106",
+"db": [],
+"site": [
+"13:30",
+"13:45"
+],
+"err": false,
+"set": "CA-directory",
+"name": "Muslim Association of Tillsonburg",
+"url": "https://muslimassociationtillsonburg.ca/"
+},
+{
+"id": "overture-50e87c13-103c-4fe9-9050-24fb5c541e1b",
+"db": [],
+"site": [
+"13:30",
+"14:30"
+],
+"err": false,
+"set": "CA-directory",
+"name": "Toronto Masjid of God",
+"url": "https://torontomasjidofgod.com/"
+},
+{
+"id": "overture-24c7f4ec-da29-43f1-977c-0d59334f00f7",
+"db": [],
+"site": [],
+"err": false,
+"set": "CA-directory",
+"name": "Maison Masjid Canada (M.M.C)",
+"url": "http://www.masjidcanada.org/"
+},
+{
+"id": "osm-node-13025316001",
+"db": [],
+"site": [
+"13:20",
+"14:15"
+],
+"err": false,
+"set": "CA-directory",
+"name": "Faizan-E-Makkah Masjid (Mosque)",
+"url": "https://calgaryprayertimes.ca/faizan-e-makkah-calgary-locations/"
+},
+{
+"id": "overture-7cb29a33-08c7-42bb-b8b6-1d3b99199457",
+"db": [],
+"site": [],
+"err": false,
+"set": "CA-directory",
+"name": "Danforth Islamic Centre -DIC",
+"url": "http://www.danforthislamiccentre.com/"
+},
+{
+"id": "overture-f1a48f38-2282-4dc8-981e-6c16dabee170",
+"db": [],
+"site": [
+"12:16"
+],
+"err": false,
+"set": "CA-directory",
+"name": "Makki Masjid",
+"url": "http://www.maltonmasjid.ca"
+},
+{
+"id": "overture-9eb5a88a-413d-4ed1-a96e-1daf3511a017",
+"db": [],
+"site": [],
+"err": true,
+"set": "timed",
+"name": "Penge Mosque",
+"url": "https://www.pengemosque.org/assets/images/prayer_Times/Penge_Mosque_December_2026_prayer_times.pdf"
+},
+{
+"id": "wikidata-q1492495",
+"db": [
+"13:35",
+"13:40",
+"14:20"
+],
+"site": [
+"13:40",
+"13:35",
+"14:20"
+],
+"err": false,
+"set": "timed",
+"name": "Auburn Gallipoli Mosque",
+"url": "https://gallipolimosque.org.au/"
+},
+{
+"id": "mah-hamilton",
+"db": [
+"12:15"
+],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Hamilton Mountain Mosque (MAH)",
+"url": "https://www.mahcanada.com/mosques/hamilton"
+},
+{
+"id": "osm-way-966317583",
+"db": [
+"12:30",
+"13:10"
+],
+"site": [
+"12:30",
+"13:10"
+],
+"err": false,
+"set": "timed",
+"name": "Hockwell Ring Masjid",
+"url": "https://hockwellringmasjid.org.uk/mobile/"
+},
+{
+"id": "osm-way-1356769144",
+"db": [],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Tayside Islamic Centre",
+"url": "https://taysideislamiccentre.com/"
+},
+{
+"id": "osm-way-489620635",
+"db": [
+"12:00",
+"12:30",
+"13:00",
+"13:30"
+],
+"site": [
+"12:00",
+"13:00"
+],
+"err": false,
+"set": "timed",
+"name": "The Islamic Center of the Shenandoah Valley",
+"url": "https://iasv.org/"
+},
+{
+"id": "osm-way-242780311",
+"db": [],
+"site": [
+"12:00",
+"11:40"
+],
+"err": false,
+"set": "CA-directory",
+"name": "Masumeen Islamic Centre",
+"url": "https://jaffari.org/"
+},
+{
+"id": "osm-way-1359913156",
+"db": [],
+"site": [
+"11:30",
+"12:00",
+"13:15"
+],
+"err": false,
+"set": "timed",
+"name": "Palos Islamic Center",
+"url": "https://palosic.org/"
+},
+{
+"id": "osm-way-1481929611",
+"db": [
+"13:00"
+],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Welwyn Islamic Society",
+"url": "https://www.welwynis.org/"
+},
+{
+"id": "osm-way-733442524",
+"db": [],
+"site": [
+"13:45",
+"14:15",
+"15:00",
+"15:30"
+],
+"err": false,
+"set": "timed",
+"name": "Islamic Center of Pflugerville",
+"url": "https://www.icptx.org/assets/index-C0enZuMr.js"
+},
+{
+"id": "osm-way-1074970223",
+"db": [
+"13:20"
+],
+"site": [
+"13:20"
+],
+"err": false,
+"set": "timed",
+"name": "Islamic Center of North Louisiana",
+"url": "https://icnlruston.net/index.html"
+},
+{
+"id": "osm-node-4525103353",
+"db": [
+"12:15",
+"13:15"
+],
+"site": [
+"12:15",
+"13:15"
+],
+"err": false,
+"set": "timed",
+"name": "Islamic Society of Springfield",
+"url": "https://isogs.org/"
+},
+{
+"id": "osm-way-431416813",
+"db": [
+"12:30",
+"13:00",
+"14:00"
+],
+"site": [
+"12:30",
+"14:00"
+],
+"err": false,
+"set": "timed",
+"name": "Islamic Center of Reseda",
+"url": "https://islamiccenterofreseda.com/"
+},
+{
+"id": "osm-node-14013645049",
+"db": [
+"13:45"
+],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Mountain House Muslim Association",
+"url": "https://mhma.us/"
+},
+{
+"id": "osm-node-14013637726",
+"db": [],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Zaytech Academy",
+"url": "https://zaytechacademy.org/"
+},
+{
+"id": "osm-way-462266622",
+"db": [
+"13:20"
+],
+"site": [
+"13:20",
+"12:30"
+],
+"err": false,
+"set": "timed",
+"name": "Islamic Center of Alameda",
+"url": "https://icabayarea.org/"
+},
+{
+"id": "osm-way-584726498",
+"db": [
+"13:00"
+],
+"site": [
+"13:00"
+],
+"err": false,
+"set": "timed",
+"name": "Masjid Ibrahim",
+"url": "https://www.masjidibrahim.org/"
+},
+{
+"id": "osm-node-26756585",
+"db": [
+"12:25",
+"13:00"
+],
+"site": [
+"13:00",
+"12:25"
+],
+"err": false,
+"set": "timed",
+"name": "Wimbledon Mosque",
+"url": "https://wimbledonmosque.org/"
+},
+{
+"id": "osm-way-322308036",
+"db": [
+"12:45"
+],
+"site": [],
+"err": true,
+"set": "timed",
+"name": "Ayrshire Central Masjid",
+"url": "https://ayrshirecentralmosque.org.uk/"
+},
+{
+"id": "osm-way-529632310",
+"db": [
+"12:30",
+"13:15"
+],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Masjid Al Yaqeen",
+"url": "https://masjidalyaqeen.co.uk/"
+},
+{
+"id": "osm-node-4594020544",
+"db": [
+"12:30",
+"13:15"
+],
+"site": [
+"12:30"
+],
+"err": false,
+"set": "timed",
+"name": "Kettering Muslim Association",
+"url": "https://www.ketteringmosque.co.uk/"
+},
+{
+"id": "osm-way-944122399",
+"db": [
+"13:15"
+],
+"site": [
+"13:15"
+],
+"err": false,
+"set": "timed",
+"name": "Masjid Al-Islam",
+"url": "https://masjidal-islam.com/prayer-times"
+},
+{
+"id": "osm-way-1020215557",
+"db": [],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Islamic Society of Triplex – Beaumont Mosque",
+"url": "https://istweb.org/"
+},
+{
+"id": "osm-way-564076354",
+"db": [],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Leicester Mosque",
+"url": "https://www.islamiccentre.org/"
+},
+{
+"id": "overture-25d7ae89-e496-4100-a289-3f01df67b750",
+"db": [
+"13:05",
+"13:30"
+],
+"site": [
+"13:05",
+"13:30"
+],
+"err": false,
+"set": "timed",
+"name": "Ifsws - Islamic Foundation Of Southwest Suburbs",
+"url": "https://ifsws.org/"
+},
+{
+"id": "osm-way-955588870",
+"db": [],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Masjid Al-Rawdah",
+"url": "https://www.masjidalrawdah.org/"
+},
+{
+"id": "overture-844fa413-3d95-46e1-843f-56c54b8300c7",
+"db": [
+"12:30",
+"13:45"
+],
+"site": [
+"13:45",
+"15:00"
+],
+"err": false,
+"set": "timed",
+"name": "Dar Al Taqwa Islamic Center",
+"url": "https://taqwa.net/"
+},
+{
+"id": "overture-90df02b5-1269-49a7-8953-6acaa031f708",
+"db": [
+"12:00",
+"12:30",
+"13:00",
+"13:30"
+],
+"site": [
+"12:30",
+"13:30"
+],
+"err": false,
+"set": "timed",
+"name": "Masjid Ibrahim",
+"url": "https://muslimsocietyinc.org/"
+},
+{
+"id": "osm-way-925372524",
+"db": [
+"13:00"
+],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Goldington Islamic Centre",
+"url": "https://www.goldingtonislamiccentre.org/"
+},
+{
+"id": "overture-82acfb93-82b2-403d-98bd-66ab7e54283d",
+"db": [
+"13:00",
+"13:30"
+],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Masjid Badrudeen Inc.",
+"url": "https://badrudeen.net/"
+},
+{
+"id": "osm-node-4354770764",
+"db": [],
+"site": [
+"12:30",
+"13:15"
+],
+"err": false,
+"set": "timed",
+"name": "Hazrath Shahjahal Jamie Masjid",
+"url": "https://hsjm.co.uk/"
+},
+{
+"id": "overture-1e27f0ea-82a7-4743-a4ad-0fa889f00c77",
+"db": [
+"13:30"
+],
+"site": [],
+"err": true,
+"set": "timed",
+"name": "Lovejoy Madinah Masjid",
+"url": "https://lovejoymadinahmasjid.org/"
+},
+{
+"id": "overture-1db09738-44ee-43cf-8c30-6a0339ac700d",
+"db": [],
+"site": [],
+"err": true,
+"set": "timed",
+"name": "Iona",
+"url": "https://ionamasjid.org/wp-content/uploads/2026/12/December-2026-Prayer-Times.pdf"
+},
+{
+"id": "overture-e2139105-b1cd-4119-83f5-7f6e2ef23392",
+"db": [
+"13:10"
+],
+"site": [
+"13:10"
+],
+"err": false,
+"set": "timed",
+"name": "Islamic Society of Simi Valley",
+"url": "https://islamicsocietysv.org/"
+},
+{
+"id": "osm-way-58702154",
+"db": [
+"12:15",
+"13:15"
+],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Madina Masjid",
+"url": "https://madina-masjid.org.uk/"
+},
+{
+"id": "osm-way-1410546769",
+"db": [
+"12:15"
+],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Helsingborgs moské",
+"url": "https://www.helsingborgsmoske.se/"
+},
+{
+"id": "osm-way-218636830",
+"db": [
+"13:00"
+],
+"site": [
+"13:00"
+],
+"err": false,
+"set": "timed",
+"name": "Masjid-at-Tauwheed Mosque",
+"url": "https://masjidtauwheed.co.uk/prayer-times/"
+},
+{
+"id": "overture-4c7faf68-942a-4cb7-baf5-ef2cf327c9ef",
+"db": [
+"13:30"
+],
+"site": [
+"13:00"
+],
+"err": false,
+"set": "timed",
+"name": "ISSA Masjid",
+"url": "https://www.issa-nh.org/"
+},
+{
+"id": "osm-way-1172468596",
+"db": [
+"12:30",
+"13:15"
+],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Al Falah Islamic Education Centre",
+"url": "https://www.alfalahcentre.org/donation/"
+},
+{
+"id": "overture-f1fe76dc-f46e-4de8-87df-64530c03531f",
+"db": [
+"13:45",
+"14:45"
+],
+"site": [
+"13:45",
+"14:45"
+],
+"err": false,
+"set": "timed",
+"name": "Quba Academy",
+"url": "https://www.qubahouston.org/prayer-times"
+},
+{
+"id": "overture-f0d53f2b-8301-4df8-a7df-6883c4ff4daf",
+"db": [
+"12:25",
+"13:30"
+],
+"site": [
+"12:25",
+"13:30"
+],
+"err": false,
+"set": "timed",
+"name": "Islamic Center of Kent",
+"url": "https://islamiccenterofkent.org/"
+},
+{
+"id": "overture-e65b6fe2-9e8c-448d-a853-e1cafe450e77",
+"db": [
+"12:00",
+"13:15"
+],
+"site": [
+"12:00",
+"13:15"
+],
+"err": false,
+"set": "timed",
+"name": "Islamic Center Of Yorba Linda",
+"url": "https://www.icyl.org/"
+},
+{
+"id": "osm-way-627546095",
+"db": [
+"13:00"
+],
+"site": [
+"12:15"
+],
+"err": false,
+"set": "timed",
+"name": "Masjid Ghousia",
+"url": "https://masjidghousia.org/"
+},
+{
+"id": "overture-cbfac31c-e181-44b8-9b2d-106d996964a1",
+"db": [
+"13:00",
+"14:30",
+"15:30"
+],
+"site": [
+"13:00",
+"13:30",
+"14:30",
+"15:30"
+],
+"err": false,
+"set": "timed",
+"name": "Alhuda Foundation",
+"url": "https://alhudafoundation.org/"
+},
+{
+"id": "osm-way-1093781495",
+"db": [],
+"site": [],
+"err": true,
+"set": "timed",
+"name": "Greenwich Islamic Centre",
+"url": "https://gicuk.org/timetable/"
+},
+{
+"id": "overture-f12400fe-9588-4500-af73-03f5413b3619",
+"db": [
+"12:10",
+"13:10",
+"15:00"
+],
+"site": [
+"12:10",
+"13:10"
+],
+"err": false,
+"set": "timed",
+"name": "Masjid Darul Quran",
+"url": "https://masjiddarulquran.com/"
+},
+{
+"id": "osm-way-110166864",
+"db": [
+"12:15",
+"13:30"
+],
+"site": [
+"12:15",
+"13:30"
+],
+"err": false,
+"set": "timed",
+"name": "IMAAM Center",
+"url": "https://imaamcenter.org/"
+},
+{
+"id": "osm-way-564111405",
+"db": [
+"12:45",
+"13:00"
+],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Masjid at-Taqwa Islamic Education Centre",
+"url": "https://www.attaqwa.co.uk/"
+},
+{
+"id": "osm-way-186972121",
+"db": [
+"12:30",
+"13:30"
+],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Harrow Central Mosque",
+"url": "https://harrowmosque.org.uk/"
+},
+{
+"id": "overture-3ac1c9ff-65e9-471e-8f62-bfaf2be04d11",
+"db": [],
+"site": [],
+"err": true,
+"set": "CA-directory",
+"name": "Al Ansar Islamic Center",
+"url": "http://www.alansarislamiccenter.org"
+},
+{
+"id": "overture-2e7708d0-edc7-4135-84ce-ac2d931a6fa0",
+"db": [],
+"site": [],
+"err": false,
+"set": "CA-directory",
+"name": "Moose Jaw Islamic Association",
+"url": "http://iasmoosejaw.com"
+},
+{
+"id": "overture-514e1d1e-0ddf-4280-8fc1-bfd4957099bc",
+"db": [],
+"site": [],
+"err": false,
+"set": "CA-directory",
+"name": "Manitoba Islamic Association Inc",
+"url": "http://miaonline.org"
+},
+{
+"id": "overture-c6acbc1b-f79d-48c0-ab81-cd53ae4e5eae",
+"db": [],
+"site": [
+"14:00"
+],
+"err": false,
+"set": "CA-directory",
+"name": "Leduc Islamic Center",
+"url": "http://www.leducislamiccenter.ca/"
+},
+{
+"id": "overture-fd934139-6b49-49d9-ab24-3781582de642",
+"db": [],
+"site": [],
+"err": false,
+"set": "CA-directory",
+"name": "Centre Al-Iman",
+"url": "http://www.centrealiman.ca/"
+},
+{
+"id": "overture-60762b1b-b738-49e9-b0ba-905bfdadd7bf",
+"db": [],
+"site": [],
+"err": false,
+"set": "CA-directory",
+"name": "Mosque Ar-Rahma",
+"url": "https://centres.macnet.ca/mac-quebec/fr"
+},
+{
+"id": "overture-f7ae90b1-5dc5-421f-b60d-6d2e92152a9c",
+"db": [],
+"site": [],
+"err": false,
+"set": "CA-directory",
+"name": "Ihis Edmonton",
+"url": "http://ihisedmonton.com/en/bankinfo"
+},
+{
+"id": "overture-afb57005-b396-4346-9e38-1df878a69aa8",
+"db": [],
+"site": [
+"12:30",
+"13:00"
+],
+"err": false,
+"set": "CA-directory",
+"name": "Penticton Islamic Centre",
+"url": "https://org.thebcma.com/penticton"
+},
+{
+"id": "overture-107c263d-fa87-4c0d-b5df-924c435f0453",
+"db": [],
+"site": [],
+"err": false,
+"set": "CA-directory",
+"name": "مرکز اسلامی ایرانیان مونتریال",
+"url": "http://www.iicmontreal.com/"
+},
+{
+"id": "overture-7cfe0cd1-db29-46a3-9e2c-81cca50e1242",
+"db": [],
+"site": [],
+"err": false,
+"set": "CA-directory",
+"name": "Islamic Community of West Niagara",
+"url": "https://www.icwn.ca/"
+},
+{
+"id": "overture-3263a2af-eab3-4dc4-b976-957803f50cf3",
+"db": [],
+"site": [],
+"err": false,
+"set": "CA-directory",
+"name": "Fleetwood Islamic Center",
+"url": "https://Fleetwoodislamiccenter.com"
+},
+{
+"id": "overture-a2b0187e-f28a-410e-ab57-30d5413fcd1b",
+"db": [],
+"site": [],
+"err": false,
+"set": "CA-directory",
+"name": "Orangeville Muslim Community Centre",
+"url": "http://www.muslim-dufferin.com/"
+},
+{
+"id": "overture-a2bace9e-75c4-44b1-bbc2-55027000f546",
+"db": [],
+"site": [
+"12:00",
+"13:30"
+],
+"err": false,
+"set": "CA-directory",
+"name": "MAC Noor Gardens",
+"url": "https://centres.macnet.ca/macnoorgardens/"
+},
+{
+"id": "overture-81a5ad39-714a-4b16-9896-fe11d76bfb52",
+"db": [],
+"site": [
+"13:00"
+],
+"err": false,
+"set": "CA-directory",
+"name": "NSICC - Kearney Lake Masjid",
+"url": "http://www.nsicc.ca/"
+},
+{
+"id": "osm-way-249272479",
+"db": [
+"13:00",
+"13:45"
+],
+"site": [
+"13:00",
+"13:45"
+],
+"err": false,
+"set": "CA-directory",
+"name": "Ottawa South Mosque",
+"url": "https://ottawasouthmosque.ca/"
+},
+{
+"id": "osm-way-398280219",
+"db": [
+"13:00",
+"14:00"
+],
+"site": [
+"13:00",
+"14:00",
+"13:30",
+"14:15"
+],
+"err": false,
+"set": "CA-directory",
+"name": "Islamic Centre of Cambridge",
+"url": "https://www.iccambridge.com/"
+},
+{
+"id": "overture-0e559caf-aa40-4f7f-8450-83b48d086f65",
+"db": [],
+"site": [
+"12:30",
+"12:55",
+"13:30",
+"13:55"
+],
+"err": false,
+"set": "CA-directory",
+"name": "North York Muslim Association",
+"url": "http://northyorkma.com/"
+},
+{
+"id": "overture-ba967b0a-9e02-43ed-a1a5-9e1d4f288ad0",
+"db": [],
+"site": [],
+"err": false,
+"set": "CA-directory",
+"name": "Masjid Khadijah",
+"url": "https://www.zeffy.com/en-CA/ticketing/masjid-khadijah-fundraising-dinner"
+},
+{
+"id": "osm-way-89342355",
+"db": [
+"12:35",
+"13:35"
+],
+"site": [
+"12:35",
+"13:35"
+],
+"err": false,
+"set": "CA-directory",
+"name": "Shalimar Islamic Centre",
+"url": "https://shalimarislamiccentre.ca/"
+},
+{
+"id": "overture-80ea3d02-1c02-4385-aa76-48e42d33dfb8",
+"db": [
+"12:45",
+"13:40"
+],
+"site": [],
+"err": false,
+"set": "CA-directory",
+"name": "Saskatoon Dawah and Community Center",
+"url": "https://dawahcenter.ca/"
+},
+{
+"id": "osm-node-11495864137",
+"db": [
+"13:00"
+],
+"site": [],
+"err": false,
+"set": "CA-directory",
+"name": "Imam Bukhari Centre",
+"url": "https://ahlehadithcanada.org/toronto/"
+},
+{
+"id": "overture-4bb06fca-260c-4512-a5c4-4df32ac985cb",
+"db": [],
+"site": [
+"13:30",
+"14:30"
+],
+"err": false,
+"set": "CA-directory",
+"name": "Jamia Masjid Aulia Allah",
+"url": "http://www.iawc.ca/"
+},
+{
+"id": "osm-node-3939878199",
+"db": [],
+"site": [
+"12:30"
+],
+"err": false,
+"set": "CA-directory",
+"name": "966 ICNA Masjid",
+"url": "https://icna.website/966icnamasjid/"
+},
+{
+"id": "osm-way-250440627",
+"db": [
+"13:30"
+],
+"site": [
+"13:30"
+],
+"err": false,
+"set": "timed",
+"name": "Masjid Al-Nur Islamic Center of Olympia",
+"url": "https://islamiccenterofolympia.org/"
+},
+{
+"id": "overture-7b195391-997c-4a41-bb79-3030bbd4a049",
+"db": [
+"13:30"
+],
+"site": [
+"13:30"
+],
+"err": false,
+"set": "CA-directory",
+"name": "Masjid AL Noor Center of Canada",
+"url": "https://alnoorcanada.ca/"
+},
+{
+"id": "osm-way-78514733",
+"db": [
+"12:50"
+],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Leeds Grand Mosque",
+"url": "https://leedsgrandmosque.com/"
+},
+{
+"id": "osm-way-101594312",
+"db": [
+"13:00"
+],
+"site": [
+"13:00"
+],
+"err": false,
+"set": "timed",
+"name": "Dar Al-Arqam",
+"url": "https://www.dar-alarqam.org/"
+},
+{
+"id": "osm-node-12978199608",
+"db": [
+"12:30",
+"12:35",
+"13:00"
+],
+"site": [
+"12:30",
+"12:35",
+"13:00"
+],
+"err": false,
+"set": "timed",
+"name": "Masjid Khulafa’a Rashideen",
+"url": "https://masjidkr.org/"
+},
+{
+"id": "osm-node-4638703648",
+"db": [
+"12:15"
+],
+"site": [],
+"err": true,
+"set": "timed",
+"name": "Mevlana Rumi",
+"url": "https://rumimosque.org.uk/wp-content/uploads/2026/11/12-Dec-2026.pdf"
+},
+{
+"id": "overture-fca46e56-517d-41be-87e7-2a2da6786331",
+"db": [
+"14:30"
+],
+"site": [
+"14:00",
+"14:30"
+],
+"err": false,
+"set": "CA-directory",
+"name": "Baitul Aman Islamic Society",
+"url": "https://www.baitulamanedmonton.ca/"
+},
+{
+"id": "osm-way-1315345013",
+"db": [
+"13:25"
+],
+"site": [
+"13:25",
+"13:20"
+],
+"err": false,
+"set": "timed",
+"name": "Ross Street Masjid",
+"url": "https://rossstreetmasjid.org/"
+},
+{
+"id": "osm-node-9487716854",
+"db": [
+"12:15"
+],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Islamic Center Of Melville",
+"url": "https://icmny.org/"
+},
+{
+"id": "wikidata-q124252110",
+"db": [
+"12:45",
+"13:00"
+],
+"site": [],
+"err": true,
+"set": "timed",
+"name": "Sleaford Islamic Centre",
+"url": "https://sleafordislamiccentre.org/"
+},
+{
+"id": "osm-node-5455339712",
+"db": [
+"12:30"
+],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Beaumont Leys Muslims",
+"url": "https://www.blmuslims.org/"
+},
+{
+"id": "osm-way-235772340",
+"db": [
+"12:00",
+"12:30",
+"13:00"
+],
+"site": [
+"12:30",
+"12:00",
+"13:00"
+],
+"err": false,
+"set": "timed",
+"name": "First Hijrah Foundation",
+"url": "https://www.firsthijrah.com/"
+},
+{
+"id": "overture-42763b92-7477-46d1-aaff-0e8c53cb84d0",
+"db": [
+"13:45"
+],
+"site": [
+"13:45"
+],
+"err": false,
+"set": "timed",
+"name": "Al-Noor Muslim Community Center of Manor",
+"url": "https://alnoormcc.org/"
+},
+{
+"id": "osm-way-805894557",
+"db": [
+"12:05",
+"13:15"
+],
+"site": [
+"12:05",
+"13:15"
+],
+"err": false,
+"set": "timed",
+"name": "Sacred Learning Center",
+"url": "https://www.sacredlearning.org/"
+},
+{
+"id": "osm-node-13290005626",
+"db": [],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Islamic Center of Charlotte",
+"url": "https://iccharlotte.org/"
+},
+{
+"id": "overture-5f6f890d-7194-45e1-8751-2d0b560d2686",
+"db": [
+"12:30",
+"13:30",
+"14:30"
+],
+"site": [
+"12:30",
+"13:30",
+"14:30"
+],
+"err": false,
+"set": "timed",
+"name": "Sachse Muslim Society",
+"url": "https://sachsemasjid.org/"
+},
+{
+"id": "overture-85e8d070-0dc0-46bd-b6a9-80951cd46dd1",
+"db": [
+"13:25",
+"14:15"
+],
+"site": [
+"12:25",
+"13:25",
+"14:15"
+],
+"err": false,
+"set": "timed",
+"name": "Islamic Center of Southlake",
+"url": "https://www.southlakemasjid.com/"
+},
+{
+"id": "osm-way-392332872",
+"db": [
+"13:15"
+],
+"site": [
+"12:00",
+"13:15",
+"14:00",
+"13:35"
+],
+"err": false,
+"set": "timed",
+"name": "SALAM",
+"url": "https://salamcenter.org/"
+},
+{
+"id": "osm-way-911543587",
+"db": [
+"13:00",
+"14:00"
+],
+"site": [
+"13:00",
+"13:25",
+"14:00",
+"14:25"
+],
+"err": false,
+"set": "timed",
+"name": "Masjid Bilal",
+"url": "https://masjidbilalky.org/"
+},
+{
+"id": "osm-node-14278618874",
+"db": [
+"12:30"
+],
+"site": [
+"12:30"
+],
+"err": false,
+"set": "timed",
+"name": "Den Centrale Albanske Moske",
+"url": "https://dcam.dk/"
+},
+{
+"id": "osm-node-8079022397",
+"db": [
+"12:30",
+"12:55",
+"13:15",
+"13:40"
+],
+"site": [
+"12:30",
+"13:15",
+"14:00"
+],
+"err": false,
+"set": "timed",
+"name": "Mosque",
+"url": "https://utislamiccenter.org/"
+},
+{
+"id": "osm-way-505569790",
+"db": [
+"13:15"
+],
+"site": [
+"13:15"
+],
+"err": false,
+"set": "timed",
+"name": "Dunstable Masjid",
+"url": "https://dunstablemasjid.org.uk/prayer-timetable/"
+},
+{
+"id": "osm-way-962407301",
+"db": [],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Faizan-e-Madinah",
+"url": "https://www.langleymasjid.com/"
+},
+{
+"id": "osm-way-324438167",
+"db": [],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Blackheath Jamia Mosque",
+"url": "https://www.blackheathjamiamosque.co.uk/prayer-timetable/"
+},
+{
+"id": "osm-way-963306871",
+"db": [
+"14:10"
+],
+"site": [
+"14:10"
+],
+"err": false,
+"set": "timed",
+"name": "Islamic Society of Sarasota and Bradenton",
+"url": "https://issb.net/monthly-prayer-times"
+},
+{
+"id": "osm-node-14396516428",
+"db": [],
+"site": [],
+"err": true,
+"set": "timed",
+"name": "Ashrafi Study Centre",
+"url": "https://ashrafistudycentre.org.uk/wp-content/uploads/2026/01/December-1086x1536.jpg"
+},
+{
+"id": "osm-way-1022069820",
+"db": [
+"14:10"
+],
+"site": [
+"12:00",
+"13:00"
+],
+"err": false,
+"set": "timed",
+"name": "Muslim Community Association",
+"url": "https://mca-a2.org/monthly-prayer/"
+},
+{
+"id": "osm-node-14143624048",
+"db": [
+"12:30",
+"13:30"
+],
+"site": [
+"12:30",
+"13:30"
+],
+"err": false,
+"set": "timed",
+"name": "ElFarouq Mosque",
+"url": "https://www.elfarouq.org/"
+},
+{
+"id": "osm-way-242049090",
+"db": [
+"13:00"
+],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Rose Lane Masjid",
+"url": "https://roselanemasjid.co.uk/"
+},
+{
+"id": "overture-b169f4a7-dc0d-407d-bef5-a496e79369bf",
+"db": [
+"12:50",
+"13:45",
+"14:30"
+],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Richmond Islamic Community Center",
+"url": "https://richmondmasjid.org/"
+},
+{
+"id": "overture-eb9af1e0-64fc-41df-a304-a6b68c4b54da",
+"db": [
+"13:00",
+"14:15"
+],
+"site": [
+"13:00",
+"14:15",
+"12:04"
+],
+"err": false,
+"set": "timed",
+"name": "Islamic Association of Collin County",
+"url": "https://planomasjid.org/"
+},
+{
+"id": "overture-64100225-4ed6-4654-9765-466699d19ce3",
+"db": [
+"12:30",
+"13:30"
+],
+"site": [
+"12:30",
+"13:30"
+],
+"err": false,
+"set": "timed",
+"name": "Quran Academy Cardiff",
+"url": "https://www.quranacademy.org.uk/"
+},
+{
+"id": "osm-node-4351595082",
+"db": [
+"13:30"
+],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Islamic Society of Norman",
+"url": "https://isnok.org/"
+},
+{
+"id": "overture-14634cce-552c-4c2d-a3aa-2ea1cdb25ec0",
+"db": [
+"13:30"
+],
+"site": [],
+"err": true,
+"set": "timed",
+"name": "Masjid Aisha",
+"url": "http://www.masjidaisha.com/"
+},
+{
+"id": "osm-way-713472616",
+"db": [
+"12:15",
+"12:55",
+"13:00"
+],
+"site": [
+"16:30",
+"12:15",
+"12:55",
+"13:00",
+"12:00",
+"12:50"
+],
+"err": false,
+"set": "timed",
+"name": "Ashton Central Mosque",
+"url": "https://www.ashtoncentralmosque.com/"
+},
+{
+"id": "osm-way-520337625",
+"db": [
+"13:00"
+],
+"site": [
+"13:45",
+"13:00"
+],
+"err": false,
+"set": "timed",
+"name": "Islamic Center of Baton Rouge",
+"url": "https://icbrsite.org/"
+},
+{
+"id": "overture-2556e53f-c514-4dfe-b3a0-3e1657f2bf8b",
+"db": [
+"13:15",
+"13:40",
+"14:05"
+],
+"site": [
+"14:05",
+"13:15",
+"13:40"
+],
+"err": false,
+"set": "timed",
+"name": "Islamic Society of Rancho Cordova",
+"url": "https://is-rc.org/"
+},
+{
+"id": "overture-7b8494f9-7cdd-429a-a1f5-035508f402ae",
+"db": [
+"13:15",
+"13:40"
+],
+"site": [
+"13:15"
+],
+"err": false,
+"set": "timed",
+"name": "Upper Westchester Muslim Society",
+"url": "https://uwms.org/"
+},
+{
+"id": "overture-d5ef3656-0b57-4045-be65-e227694b7ad5",
+"db": [
+"12:30",
+"13:00",
+"13:30",
+"14:00"
+],
+"site": [
+"12:30",
+"13:00",
+"13:30",
+"14:00"
+],
+"err": false,
+"set": "timed",
+"name": "Bayonne Masjid and Community Center",
+"url": "https://www.bayonnemuslims.com/"
+},
+{
+"id": "overture-a0fb907a-9414-4166-ad4e-9c79142474f5",
+"db": [
+"12:30",
+"13:30"
+],
+"site": [
+"12:30",
+"13:30"
+],
+"err": false,
+"set": "timed",
+"name": "Everett Muslim Community",
+"url": "http://www.everettmasjid.org/"
+},
+{
+"id": "overture-dc8191e1-59a2-4bab-8328-930529e6912a",
+"db": [
+"13:30"
+],
+"site": [
+"13:30"
+],
+"err": false,
+"set": "timed",
+"name": "Boston Islamic Center",
+"url": "https://bicmasjid.com/"
+},
+{
+"id": "osm-way-828805026",
+"db": [
+"13:00"
+],
+"site": [
+"13:00"
+],
+"err": false,
+"set": "timed",
+"name": "Al Falah Community Centre",
+"url": "https://alfalahmasjidluton.com/"
+},
+{
+"id": "overture-ad5dcfe7-35d1-433d-9624-84d1693af88a",
+"db": [],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Islamic Center of South River at Darul Arqam",
+"url": "https://icsrnj.org/"
+},
+{
+"id": "overture-1f71f298-0bd8-4cd0-98b8-61ab45c01917",
+"db": [],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Islamic Society of Melbourne Eastern Region",
+"url": "https://isomer.org.au/"
+},
+{
+"id": "osm-way-566466543",
+"db": [
+"12:35"
+],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Hamidiye Camii",
+"url": "https://www.suleymaniye.org/prayer-connection.js?v=20261114hero"
+},
+{
+"id": "overture-e5b9e899-9759-49db-8eb6-16795bab016c",
+"db": [
+"13:00",
+"14:00"
+],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Masjid Salahadeen",
+"url": "https://masjidsalahadeen.org/"
+},
+{
+"id": "overture-e3c11295-efa4-469b-97a0-0224577d4747",
+"db": [
+"12:30",
+"13:30"
+],
+"site": [
+"12:30",
+"13:30"
+],
+"err": false,
+"set": "timed",
+"name": "Masjid Al-Nur",
+"url": "https://alnurpa.alminaret.com/"
+},
+{
+"id": "overture-fbb65ccc-3bf7-4ff2-ac6b-275e63bcd61e",
+"db": [],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Islamic Center of Morrisville",
+"url": "https://www.icmnc.org/"
+},
+{
+"id": "overture-4f3adbc4-49fa-4f4d-a86f-04e1ee2525d0",
+"db": [
+"13:20"
+],
+"site": [
+"13:20",
+"12:30"
+],
+"err": false,
+"set": "timed",
+"name": "Masjid International Wahadah",
+"url": "https://icabayarea.org/"
+},
+{
+"id": "overture-2e535321-6f33-44e2-a45f-f29ee5f32967",
+"db": [],
+"site": [],
+"err": false,
+"set": "CA-directory",
+"name": "CCML",
+"url": "http://www.ccmlongueuil.ca/"
+},
+{
+"id": "overture-3e8dec1f-bc49-4f7b-9f71-26f77437efc7",
+"db": [],
+"site": [],
+"err": false,
+"set": "CA-directory",
+"name": "Timmins Masjid & Community Centre",
+"url": "https://masjidbox.com/prayer-times/timmins-islamic-centre"
+},
+{
+"id": "overture-0b48f3fe-4501-4555-9611-8fe222672d8b",
+"db": [],
+"site": [],
+"err": false,
+"set": "CA-directory",
+"name": "Imam Hussain Foundation",
+"url": "http://youtube.com/ihfwindsor"
+},
+{
+"id": "overture-5581dbb6-0ea6-4742-aa44-1eb10c527df6",
+"db": [
+"13:00"
+],
+"site": [],
+"err": false,
+"set": "CA-directory",
+"name": "Bin Abbas Mosque",
+"url": "http://binabbasmosque.org/"
+},
+{
+"id": "overture-e3cb2b7c-3f29-4499-889a-0598ab107b3b",
+"db": [],
+"site": [
+"13:30",
+"14:15"
+],
+"err": false,
+"set": "CA-directory",
+"name": "Fraserview Muslim Community Services",
+"url": "https://thefmcs.ca/"
+},
+{
+"id": "overture-47875bfe-a87b-4dfc-9a2e-ac4d1fb3e580",
+"db": [],
+"site": [],
+"err": true,
+"set": "CA-directory",
+"name": "Heyat Hossein jan Toronto",
+"url": "http://WWW.HOSSEINJAN.CA/"
+},
+{
+"id": "overture-d7e19142-dc97-4b93-be01-bb4cf883b9dd",
+"db": [],
+"site": [],
+"err": false,
+"set": "CA-directory",
+"name": "Islamic Centre of Nanaimo",
+"url": "http://www.msn.com/en-ca/news/world/german-train-axe-attacker-had-is-flag/ar-BBuuQUQ"
+},
+{
+"id": "overture-d75d96c0-f6b8-4439-ab88-36d771939534",
+"db": [],
+"site": [],
+"err": false,
+"set": "CA-directory",
+"name": "W.E.I.center",
+"url": "http://westendislamiccentre.placeweb.site"
+},
+{
+"id": "overture-fc8f41e6-e947-46c4-bcdc-2f8f2ca3e6e0",
+"db": [],
+"site": [],
+"err": false,
+"set": "CA-directory",
+"name": "CCIS - Mosquée Annour",
+"url": "http://ccis-annour.ca/"
+},
+{
+"id": "overture-ae6accd8-b3f4-439b-a2c2-a613fa6dbf51",
+"db": [],
+"site": [
+"12:13",
+"14:58"
+],
+"err": false,
+"set": "CA-directory",
+"name": "Masjid Subhan Ajax",
+"url": "http://www.subhanislamicassociation.org/"
+},
+{
+"id": "overture-3f82030f-3259-4892-8a79-2d656301bcbe",
+"db": [],
+"site": [
+"13:25"
+],
+"err": false,
+"set": "CA-directory",
+"name": "Russell-Embrun Musalla",
+"url": "https://www.embrunmusalla.com/"
+},
+{
+"id": "overture-e2d90186-b924-4cd1-8131-a1aed61a9bf9",
+"db": [],
+"site": [
+"13:00"
+],
+"err": false,
+"set": "CA-directory",
+"name": "Lethbridge Islamic Centre",
+"url": "http://www.lethbridgemuslims.ca/"
+},
+{
+"id": "osm-way-34204832",
+"db": [
+"14:05"
+],
+"site": [],
+"err": true,
+"set": "CA-directory",
+"name": "Jame Masjid",
+"url": "https://ipcontario.com/"
+},
+{
+"id": "wikidata-q12242683",
+"db": [],
+"site": [],
+"err": false,
+"set": "CA-directory",
+"name": "مسجد أهل البيت",
+"url": "http://ahlillbait.org"
+},
+{
+"id": "osm-way-427541508",
+"db": [],
+"site": [
+"13:15",
+"14:00"
+],
+"err": false,
+"set": "CA-directory",
+"name": "Islamic Association Of Saskatchewan - Regina",
+"url": "https://iaosregina.com/"
+},
+{
+"id": "overture-629b6707-4cf2-4519-814d-5195a493fae1",
+"db": [],
+"site": [
+"13:30"
+],
+"err": false,
+"set": "CA-directory",
+"name": "RCIC",
+"url": "https://centres.macnet.ca/rcic/"
+},
+{
+"id": "overture-e4cd5f7d-870b-4210-99ce-096c1fda7693",
+"db": [],
+"site": [],
+"err": false,
+"set": "CA-directory",
+"name": "NICE North-Valley Islamic Centre",
+"url": "http://www.nice-canada.com/"
+},
+{
+"id": "osm-way-324803316",
+"db": [],
+"site": [
+"12:30",
+"13:30"
+],
+"err": false,
+"set": "CA-directory",
+"name": "Sahaba Mosque",
+"url": "http://www.sahabamosque.ca/"
+},
+{
+"id": "overture-0a72e428-6090-4b47-aecc-1be987b0d1ef",
+"db": [],
+"site": [],
+"err": false,
+"set": "CA-directory",
+"name": "Masjid Toronto",
+"url": "http://www.masjidtoronto.com"
+},
+{
+"id": "osm-way-156973419",
+"db": [],
+"site": [],
+"err": false,
+"set": "CA-directory",
+"name": "Kitchener Masjid",
+"url": "http://kitchenermasjid.com/"
+},
+{
+"id": "overture-85ce42a1-ee33-4854-94f5-2634ca1c9c0d",
+"db": [],
+"site": [
+"12:05",
+"12:55",
+"13:45"
+],
+"err": false,
+"set": "CA-directory",
+"name": "Stittsville Muslims Association",
+"url": "http://www.stittsvillemuslims.ca/"
+},
+{
+"id": "osm-way-430114028",
+"db": [],
+"site": [],
+"err": true,
+"set": "timed",
+"name": "Mosque",
+"url": "https://shahjalalcambridge.org.uk/home/"
+},
+{
+"id": "osm-way-61955974",
+"db": [],
+"site": [],
+"err": false,
+"set": "CA-directory",
+"name": "Imam Mahdi Islamic Centre",
+"url": "https://imammahdi.ca/"
+},
+{
+"id": "overture-23a7e1e1-1167-45a5-85cc-907782a97e88",
+"db": [],
+"site": [],
+"err": false,
+"set": "CA-directory",
+"name": "Islamic Museum of Ontario",
+"url": "http://www.husainiyah.com"
+},
+{
+"id": "overture-bcca195c-1c23-4322-bb9a-42d02362e293",
+"db": [],
+"site": [
+"13:05"
+],
+"err": false,
+"set": "timed",
+"name": "NAFIS Reading Mosque",
+"url": "https://www.readingmosque.org/"
+},
+{
+"id": "overture-5860161f-166b-42c8-bdd8-027602a85a4e",
+"db": [],
+"site": [
+"12:50",
+"13:00",
+"13:40",
+"13:45"
+],
+"err": false,
+"set": "CA-directory",
+"name": "Yaseen Musalla",
+"url": "http://www.yaseenmusalla.com/"
+},
+{
+"id": "overture-d2689ed9-3d84-4e7d-bf27-d3ac40272f0e",
+"db": [],
+"site": [
+"13:30"
+],
+"err": false,
+"set": "CA-directory",
+"name": "Faizan-e-Madina Canada",
+"url": "http://Www.faizanemadinacanada.net/"
+},
+{
+"id": "osm-node-4324090066",
+"db": [],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Assahaba Moschee",
+"url": "https://assahaba.de/"
+},
+{
+"id": "osm-node-5891694701",
+"db": [
+"12:30"
+],
+"site": [
+"12:30"
+],
+"err": false,
+"set": "timed",
+"name": "Masjid al-Hikmah",
+"url": "https://www.masjidalhikmahnewyork.org/"
+},
+{
+"id": "osm-way-961391727",
+"db": [],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Shah Jalal Mosque",
+"url": "https://www.mpicc.org.uk/"
+},
+{
+"id": "overture-db44620f-f643-4326-a222-4eeb5c2ef72b",
+"db": [
+"13:15"
+],
+"site": [
+"13:15"
+],
+"err": false,
+"set": "timed",
+"name": "Widnes Deen Centre",
+"url": "https://widnesdeencentre.co.uk/"
+},
+{
+"id": "osm-node-8741232286",
+"db": [],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Islamic Center Of Vernon",
+"url": "https://islamiccenterofvernon.org/"
+},
+{
+"id": "osm-node-12974489799",
+"db": [],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Rejjan Moschee",
+"url": "https://rejjan.at/"
+},
+{
+"id": "osm-way-40880627",
+"db": [
+"12:30"
+],
+"site": [
+"12:30"
+],
+"err": false,
+"set": "timed",
+"name": "Qiyam Foundation For Community Development & Islamic Center Of Tacoma",
+"url": "https://icoft.com/"
+},
+{
+"id": "overture-4b031f4e-33f7-4adf-8163-2f6e9e7a2604",
+"db": [
+"13:30",
+"14:30"
+],
+"site": [
+"13:30",
+"14:30"
+],
+"err": false,
+"set": "timed",
+"name": "Muslim Community Center - Masjid Al-Taqwa",
+"url": "http://www.taqwacenter.com/about-us.html"
+},
+{
+"id": "osm-way-1339650368",
+"db": [],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Light of Islam Masjid",
+"url": "https://masjidlightofislam.com/"
+},
+{
+"id": "osm-way-183543515",
+"db": [
+"12:15",
+"13:00",
+"13:45"
+],
+"site": [
+"12:15",
+"13:00",
+"13:45"
+],
+"err": false,
+"set": "timed",
+"name": "Masjid-E-Suffah",
+"url": "https://suffaheducational.org/"
+},
+{
+"id": "osm-node-13362303129",
+"db": [],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Lammack Prayer Room",
+"url": "https://lammack.org/"
+},
+{
+"id": "overture-47ae3ce8-12f7-4463-8460-ff853bb95e41",
+"db": [],
+"site": [
+"13:30"
+],
+"err": false,
+"set": "timed",
+"name": "Barkaat-ul-Quran Center",
+"url": "https://www.barkaatulquran.org/prayer-timings/"
+},
+{
+"id": "osm-way-472619292",
+"db": [],
+"site": [
+"13:15"
+],
+"err": false,
+"set": "timed",
+"name": "Islamic Center of Santa Clarita Valley",
+"url": "https://icscv.org/pages/prayers.php"
+},
+{
+"id": "osm-way-155189605",
+"db": [
+"12:45"
+],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Hamad Bin Khalifa Civilisation Center",
+"url": "https://hbkcc.dk/"
+},
+{
+"id": "osm-way-1483961876",
+"db": [
+"13:15"
+],
+"site": [
+"13:15"
+],
+"err": false,
+"set": "timed",
+"name": "Yeovil Islamic Centre",
+"url": "https://yeovilislamiccentre.org.uk/"
+},
+{
+"id": "overture-2b7efe8d-494f-4e8d-9122-73b0b579fdf0",
+"db": [
+"12:50",
+"13:30"
+],
+"site": [
+"12:50",
+"13:30"
+],
+"err": false,
+"set": "timed",
+"name": "Sri Lankan Muslim Cultural Centre",
+"url": "https://www.slmcc.co.uk/"
+},
+{
+"id": "osm-way-209592172",
+"db": [
+"13:30"
+],
+"site": [
+"13:30"
+],
+"err": false,
+"set": "timed",
+"name": "Rahmat E Alam Foundation",
+"url": "https://rahmatealam.org/"
+},
+{
+"id": "osm-relation-19579764",
+"db": [
+"12:30"
+],
+"site": [
+"12:30"
+],
+"err": false,
+"set": "timed",
+"name": "York Mosque",
+"url": "https://www.yorkmosque.com/"
+},
+{
+"id": "osm-way-155155850",
+"db": [
+"13:45"
+],
+"site": [
+"13:45"
+],
+"err": false,
+"set": "timed",
+"name": "Muslim Association of Hawaii",
+"url": "https://www.hawaiimasjid.com/"
+},
+{
+"id": "osm-way-219102256",
+"db": [],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Islamic Center of Lawrence",
+"url": "https://iclks.org/"
+},
+{
+"id": "osm-way-428174400",
+"db": [
+"13:15"
+],
+"site": [
+"13:15"
+],
+"err": false,
+"set": "timed",
+"name": "Islamic Center of Amarillo",
+"url": "https://amarillomosque.org/"
+},
+{
+"id": "overture-34e74e0b-105b-42d0-9dd2-d7a50399573c",
+"db": [],
+"site": [
+"13:00"
+],
+"err": false,
+"set": "timed",
+"name": "Oshkosh Mosque",
+"url": "https://www.oshkoshmosque.us/"
+},
+{
+"id": "overture-018a7988-91e3-4c26-a603-012e4c151b5b",
+"db": [
+"13:15"
+],
+"site": [
+"13:15"
+],
+"err": false,
+"set": "timed",
+"name": "Islamic Community Center Of South Charlotte",
+"url": "https://iccsc.org/"
+},
+{
+"id": "osm-node-14027853957",
+"db": [
+"13:40"
+],
+"site": [
+"12:30",
+"13:40"
+],
+"err": false,
+"set": "timed",
+"name": "Islamic Center of Round Rock",
+"url": "https://roundrockmasjid.org/"
+},
+{
+"id": "overture-975330a5-aa13-4193-ac9b-1795780766eb",
+"db": [
+"13:30"
+],
+"site": [
+"13:30"
+],
+"err": false,
+"set": "timed",
+"name": "Boston Islamic Center",
+"url": "https://bicmasjid.com/"
+},
+{
+"id": "osm-node-13240108402",
+"db": [
+"13:45"
+],
+"site": [
+"13:45"
+],
+"err": false,
+"set": "timed",
+"name": "Momin Community Center",
+"url": "https://www.momincc.org/"
+},
+{
+"id": "osm-node-11166104823",
+"db": [],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Madni Masjid Zurich",
+"url": "https://masjid.ch/"
+},
+{
+"id": "overture-987e981d-ade4-4d83-bbc9-82b525443525",
+"db": [
+"13:15",
+"13:45"
+],
+"site": [
+"13:15",
+"13:45"
+],
+"err": false,
+"set": "timed",
+"name": "Islamic Center of Kane County",
+"url": "https://www.ickc.info/"
+},
+{
+"id": "osm-way-330359922",
+"db": [
+"13:00"
+],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Chesham Mosque",
+"url": "https://www.cheshammosque.org.uk/"
+},
+{
+"id": "osm-way-79405101",
+"db": [
+"12:15",
+"13:00"
+],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Northwood Hills Masjid and Commnity Centre",
+"url": "https://nhmcc.co.uk/"
+},
+{
+"id": "osm-node-12569715600",
+"db": [],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "The Hamilton Hub",
+"url": "https://dfhtrust.org/locations/the-hamilton-hub/"
+},
+{
+"id": "osm-node-357742128",
+"db": [
+"12:00",
+"13:15"
+],
+"site": [
+"12:00",
+"13:15"
+],
+"err": false,
+"set": "timed",
+"name": "Islamic Center of Passaic County",
+"url": "https://icpcnj.org/prayer-timings/"
+},
+{
+"id": "overture-1c4760c2-c5af-4aed-b6a3-31eebf62f1ae",
+"db": [
+"14:00"
+],
+"site": [
+"14:00"
+],
+"err": false,
+"set": "timed",
+"name": "Canton Islamic Center",
+"url": "https://cicmi.org/"
+},
+{
+"id": "overture-7d7a61a5-22b1-4f8b-b3fa-8d4cc2183c75",
+"db": [
+"12:30"
+],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Nursi Mosque :: مزگەوتی نوورسی",
+"url": "https://nawracymosque.org/"
+},
+{
+"id": "overture-306bd038-a880-4761-ac60-0c01046752b2",
+"db": [
+"13:30"
+],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Muslim Community of Shreveport Louisiana",
+"url": "https://www.mcshreveport.org/"
+},
+{
+"id": "overture-11ddf94f-bd20-4463-a6b3-1ea17c5c4a7a",
+"db": [
+"13:15"
+],
+"site": [
+"13:15"
+],
+"err": false,
+"set": "timed",
+"name": "Masjid ul-Emaan",
+"url": "https://masjidulemaan.com/"
+},
+{
+"id": "osm-way-200055168",
+"db": [
+"12:20",
+"12:50",
+"13:20"
+],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Islamic Centre of Edgware",
+"url": "https://islamiccentreedgware.org/"
+},
+{
+"id": "overture-bf851153-3122-4be3-9644-1c9ce25f6c31",
+"db": [
+"13:00"
+],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Ayrshire Muslim Education Centre",
+"url": "https://www.ayrshiremosque.org.uk/"
+},
+{
+"id": "overture-698e7893-3d06-4ea2-a5dc-e0651cfbb511",
+"db": [
+"12:20",
+"13:15"
+],
+"site": [
+"13:15",
+"12:20"
+],
+"err": false,
+"set": "timed",
+"name": "Islamic Center Of Owings Mills (icom)",
+"url": "http://www.icommd.org/"
+},
+{
+"id": "overture-8ae38511-b245-43cf-a1c6-d93a4d78bc43",
+"db": [
+"12:30",
+"13:30"
+],
+"site": [
+"12:30",
+"13:30"
+],
+"err": false,
+"set": "timed",
+"name": "Al-medina Education Center (mec Masjid)",
+"url": "https://www.mec1.org/"
+},
+{
+"id": "osm-way-156683355",
+"db": [
+"12:30"
+],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "AFECC Glasgow",
+"url": "https://www.afecc.co.uk/"
+},
+{
+"id": "osm-node-10909800105",
+"db": [
+"13:00",
+"14:15"
+],
+"site": [
+"13:00",
+"14:15"
+],
+"err": false,
+"set": "timed",
+"name": "West Cobb Islamic Center",
+"url": "https://www.wc-ic.org/"
+},
+{
+"id": "overture-e7903e4d-49df-4116-87dd-49f79d5225ab",
+"db": [
+"12:30",
+"13:30"
+],
+"site": [
+"13:10",
+"12:30",
+"13:30",
+"12:10",
+"11:40"
+],
+"err": false,
+"set": "timed",
+"name": "Islamic Center of Naperville",
+"url": "https://icnmasjid.org/"
+},
+{
+"id": "osm-way-1035381947",
+"db": [],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Hounslow Muslim Centre",
+"url": "https://www.hounslowmuslimcentre.com/"
+},
+{
+"id": "overture-0734958a-95dd-44c5-9f76-14b4fb9e1e19",
+"db": [],
+"site": [
+"13:30"
+],
+"err": false,
+"set": "CA-directory",
+"name": "North London Islamic Centre",
+"url": "http://www.nlic.ca/"
+},
+{
+"id": "overture-9e7a95fc-d022-43b1-8f2e-1690bcae0669",
+"db": [
+"12:45",
+"13:00",
+"13:45",
+"14:30"
+],
+"site": [
+"12:45",
+"13:00",
+"13:45",
+"14:00",
+"14:30",
+"14:45"
+],
+"err": false,
+"set": "CA-directory",
+"name": "Masjid Al-Aqsaa",
+"url": "http://masjidalaqsaa.com/"
+},
+{
+"id": "overture-33719f9b-d6e5-4e89-8fb1-3e40b1bad8cb",
+"db": [],
+"site": [],
+"err": false,
+"set": "CA-directory",
+"name": "Centretown Mosque",
+"url": "http://www.paypal.me/CentretownMosque"
+},
+{
+"id": "overture-ef0c22b7-9526-41af-b219-0a17a9c29203",
+"db": [],
+"site": [],
+"err": false,
+"set": "CA-directory",
+"name": "Prince Albert Masjid",
+"url": "https://www.paia.ca/"
+},
+{
+"id": "overture-77b5d946-82b5-4b0f-a442-6d511302fa52",
+"db": [],
+"site": [
+"12:15"
+],
+"err": false,
+"set": "CA-directory",
+"name": "Muslim Community Association of PEI",
+"url": "http://www.muslimpei.com/"
+},
+{
+"id": "overture-8fbd13fa-3c44-4391-9ebb-7574d4b8a4d9",
+"db": [],
+"site": [
+"13:30",
+"15:02",
+"15:01",
+"15:05",
+"14:30"
+],
+"err": false,
+"set": "CA-directory",
+"name": "Al Faruq Islamic Centre",
+"url": "https://www.alfaruqcentre.com/"
+},
+{
+"id": "overture-52f5ca61-67c5-47ab-a29a-6b3cc53a31dd",
+"db": [],
+"site": [
+"13:30"
+],
+"err": false,
+"set": "CA-directory",
+"name": "Baitul Mukarram Islamic Society (BMIS)",
+"url": "http://www.bmismosque.com/"
+},
+{
+"id": "overture-f1a85f9f-b101-484d-ba60-5e3c2e906fc0",
+"db": [],
+"site": [],
+"err": false,
+"set": "CA-directory",
+"name": "Medicine Hat Masjid",
+"url": "http://medicinehatmasjid.placeweb.site"
+},
+{
+"id": "overture-f2825c79-cc3f-41c3-9d13-47ebac0736c4",
+"db": [],
+"site": [],
+"err": false,
+"set": "CA-directory",
+"name": "St. Thomas Islamic Centre",
+"url": "http://www.stislamiccentre.com/"
+},
+{
+"id": "overture-b91f8d61-161d-409b-853c-8b3960c3820d",
+"db": [],
+"site": [],
+"err": false,
+"set": "CA-directory",
+"name": "Association Musulmane de Lachine",
+"url": "http://amlachine.org"
+},
+{
+"id": "overture-8948628f-9126-49a5-8615-0ad1c1a42a77",
+"db": [],
+"site": [
+"13:30"
+],
+"err": false,
+"set": "CA-directory",
+"name": "Caledonia Islamic Center",
+"url": "http://www.caledoniaislamiccenter.ca/"
+},
+{
+"id": "overture-a106e4f0-1c2e-4244-b9ec-57c47b6617c3",
+"db": [],
+"site": [
+"12:30"
+],
+"err": false,
+"set": "CA-directory",
+"name": "Islamic Information Center",
+"url": "http://www.islamcare.ca"
+},
+{
+"id": "overture-4710b260-1b38-4d10-81ad-42a0a74d7ffc",
+"db": [],
+"site": [],
+"err": false,
+"set": "CA-directory",
+"name": "Shia Muslim Community Centre",
+"url": "http://az-zahraa.org"
+},
+{
+"id": "overture-7e4d62c5-a3b7-4268-846c-76372ccab530",
+"db": [],
+"site": [
+"13:30"
+],
+"err": false,
+"set": "CA-directory",
+"name": "Mac Islamic Center Of Cold Lake",
+"url": "https://centres.macnet.ca/coldlake"
+},
+{
+"id": "overture-b24102af-805d-4923-8606-ec844207e919",
+"db": [],
+"site": [
+"12:25",
+"13:00",
+"13:45"
+],
+"err": false,
+"set": "CA-directory",
+"name": "Islamic Centre of West Island",
+"url": "http://www.icwestisland.com/"
+},
+{
+"id": "osm-node-10555317739",
+"db": [
+"12:00",
+"12:30",
+"13:00",
+"14:00"
+],
+"site": [
+"12:00",
+"13:00",
+"14:00"
+],
+"err": false,
+"set": "CA-directory",
+"name": "Muslim Neighbour Nexus",
+"url": "https://mnnexus.ca/"
+},
+{
+"id": "overture-54f29622-16f1-474d-83a8-6d910715a133",
+"db": [],
+"site": [],
+"err": false,
+"set": "CA-directory",
+"name": "Masjid Khadijah (mosque)",
+"url": "https://www.zeffy.com/en-CA/ticketing/masjid-khadijah-fundraising-dinner"
+},
+{
+"id": "osm-way-60483157",
+"db": [
+"12:30"
+],
+"site": [
+"12:30"
+],
+"err": false,
+"set": "CA-directory",
+"name": "Toronto and Region Islamic Congregation",
+"url": "https://taric.org/"
+},
+{
+"id": "overture-121083ad-6918-4dda-b6e8-873df4eb6bf5",
+"db": [],
+"site": [
+"12:30",
+"12:55",
+"13:30",
+"13:55"
+],
+"err": false,
+"set": "CA-directory",
+"name": "North York Muslim Association",
+"url": "http://northyorkma.com/"
+},
+{
+"id": "osm-way-322096347",
+"db": [
+"13:50",
+"14:30"
+],
+"site": [
+"13:50",
+"14:30"
+],
+"err": false,
+"set": "CA-directory",
+"name": "Markaz-Ul-Islam",
+"url": "https://www.markaz.ca/"
+},
+{
+"id": "overture-ac906446-121a-4690-bdf8-1480852ca8ee",
+"db": [
+"14:00"
+],
+"site": [
+"14:00"
+],
+"err": false,
+"set": "timed",
+"name": "Al-Hedaya Masjid",
+"url": "http://www.masjidhedaya.com/"
+},
+{
+"id": "overture-e9d65a34-9b3e-4b8f-b091-98ade75429ff",
+"db": [
+"14:30"
+],
+"site": [],
+"err": false,
+"set": "CA-directory",
+"name": "Masjid Al Farooq",
+"url": "http://www.masjidalfarooq.ca/"
+},
+{
+"id": "overture-6ebdc0c3-6074-427e-8df9-dc4edd89b272",
+"db": [],
+"site": [
+"12:30",
+"12:45",
+"12:50",
+"13:20",
+"13:35",
+"13:40"
+],
+"err": false,
+"set": "CA-directory",
+"name": "Bolton Masjid",
+"url": "http://www.boltonmasjid.ca/"
+},
+{
+"id": "osm-way-330677110",
+"db": [
+"11:50",
+"12:50",
+"13:50"
+],
+"site": [
+"11:50",
+"12:10",
+"12:50",
+"13:10",
+"13:50",
+"14:10"
+],
+"err": false,
+"set": "CA-directory",
+"name": "Masjid Al Farooq",
+"url": "https://www.masjidfarooq.com/"
+},
+{
+"id": "overture-649adbd3-63b5-40fc-981d-ef7240646c86",
+"db": [],
+"site": [
+"13:30",
+"14:10",
+"14:45"
+],
+"err": false,
+"set": "CA-directory",
+"name": "Ajyal Islamic Centre",
+"url": "http://www.ajyal.ca/"
+},
+{
+"id": "overture-0806055b-6082-4980-9f18-23835bb73b11",
+"db": [],
+"site": [
+"12:00",
+"13:00"
+],
+"err": false,
+"set": "timed",
+"name": "Islamic Center of Kansas",
+"url": "https://ickansas.org/"
+},
+{
+"id": "overture-85021779-acd8-4a4e-a042-f904d6d1b0fb",
+"db": [],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Makkah Masjid (Garland Mosque)",
+"url": "https://makkahmasjid.net/"
+},
+{
+"id": "osm-way-380922453",
+"db": [
+"13:00",
+"14:00"
+],
+"site": [
+"13:00",
+"14:00",
+"15:00"
+],
+"err": false,
+"set": "timed",
+"name": "Nueces Mosque",
+"url": "https://www.nuecesmosque.com/"
+},
+{
+"id": "osm-way-659459666",
+"db": [
+"13:00"
+],
+"site": [
+"13:00"
+],
+"err": false,
+"set": "CA-directory",
+"name": "Islamic Institute of Toronto",
+"url": "https://islam.ca/"
+},
+{
+"id": "osm-way-447256078",
+"db": [
+"13:00"
+],
+"site": [
+"13:00"
+],
+"err": false,
+"set": "timed",
+"name": "NIA Masjid & Community Center",
+"url": "https://www.niamasjid.org/"
+},
+{
+"id": "overture-9d470266-f0ee-4932-97bb-1d84768f70a7",
+"db": [
+"13:30",
+"15:30"
+],
+"site": [
+"13:30",
+"15:30"
+],
+"err": false,
+"set": "timed",
+"name": "Tarbiya House Natomas",
+"url": "https://www.tarbiya.org/"
+},
+{
+"id": "osm-way-248267485",
+"db": [
+"13:30"
+],
+"site": [
+"13:30",
+"12:30"
+],
+"err": false,
+"set": "timed",
+"name": "Jamaica Muslim Center",
+"url": "https://jamaicamuslimcenter.org/"
+},
+{
+"id": "overture-18d735b0-8a50-4ddb-8c05-55db5c9ae630",
+"db": [
+"12:30",
+"13:10"
+],
+"site": [
+"13:25",
+"14:10",
+"12:30",
+"13:10"
+],
+"err": false,
+"set": "timed",
+"name": "Redbridge Islamic Centre",
+"url": "https://www.redbridgeislamiccentre.co.uk/"
+},
+{
+"id": "osm-node-13803264702",
+"db": [
+"13:00"
+],
+"site": [
+"12:00",
+"13:00"
+],
+"err": false,
+"set": "timed",
+"name": "Edgware Road Mosque",
+"url": "https://edgwareroadmosque.co.uk/assets/index-BM5JS2-0.js"
+},
+{
+"id": "osm-way-429740875",
+"db": [
+"12:15"
+],
+"site": [
+"12:15"
+],
+"err": false,
+"set": "timed",
+"name": "Broomfield Islamic Community Center (Masjid Al Barakah)",
+"url": "https://masjidalbarakah.org/prayer-times"
+},
+{
+"id": "wikidata-q6082354",
+"db": [
+"12:30",
+"13:45"
+],
+"site": [
+"12:30",
+"13:45",
+"15:15"
+],
+"err": false,
+"set": "timed",
+"name": "Islamic Center of Irvine",
+"url": "https://icoi.net/"
+},
+{
+"id": "osm-way-1367412821",
+"db": [
+"13:15",
+"15:30"
+],
+"site": [
+"13:15",
+"15:30",
+"12:15"
+],
+"err": false,
+"set": "timed",
+"name": "Sammamish Mosque",
+"url": "https://smamosque.org/"
+},
+{
+"id": "osm-way-382819523",
+"db": [
+"12:15",
+"13:30",
+"14:30"
+],
+"site": [
+"12:15",
+"13:30",
+"14:30"
+],
+"err": false,
+"set": "timed",
+"name": "North Austin Muslim Community Center",
+"url": "https://namcc.org/"
+},
+{
+"id": "osm-node-2697951618",
+"db": [],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Al Hijra",
+"url": "https://moskeealhijra.nl/"
+},
+{
+"id": "overture-882501e0-8e78-4556-a9e7-177c8ec5a625",
+"db": [],
+"site": [
+"13:30",
+"14:30"
+],
+"err": false,
+"set": "timed",
+"name": "Pearland Islamic Center",
+"url": "https://picisgh.org/"
+},
+{
+"id": "overture-2029a73b-37fc-4fe7-b368-cf829eb9c2fc",
+"db": [
+"13:30"
+],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Alkhair Islamic Society of Rio Grande Valley",
+"url": "https://us.mohid.co/tx/txrgn/alkhair"
+},
+{
+"id": "osm-way-922483193",
+"db": [
+"12:20",
+"12:55"
+],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Masjid Alhikmah & Community Centre",
+"url": "https://masjidalhikmah.org.uk/"
+},
+{
+"id": "overture-5a989362-e694-400a-ac2c-afe6ad5345eb",
+"db": [
+"13:00",
+"13:45",
+"14:30"
+],
+"site": [
+"13:00",
+"13:45",
+"14:30"
+],
+"err": false,
+"set": "timed",
+"name": "Masjid Faizan e Aisha",
+"url": "https://faizaneaisha.org/"
+},
+{
+"id": "osm-way-1098746879",
+"db": [
+"12:30",
+"13:30"
+],
+"site": [
+"12:30",
+"13:30"
+],
+"err": false,
+"set": "timed",
+"name": "Masjid Dar Al-Taqwa",
+"url": "https://daraltaqwa.org/"
+},
+{
+"id": "overture-2aabc1d6-8552-4312-854e-fcba3fc4190f",
+"db": [
+"12:00",
+"13:00"
+],
+"site": [
+"12:00",
+"13:00",
+"11:40",
+"14:39",
+"14:44",
+"16:20"
+],
+"err": false,
+"set": "timed",
+"name": "Illiana Islamic Association",
+"url": "https://www.highlandmasjid.org/"
+},
+{
+"id": "osm-way-664010566",
+"db": [
+"12:00",
+"13:15"
+],
+"site": [
+"13:15",
+"12:00"
+],
+"err": false,
+"set": "timed",
+"name": "Islamic Society of Milwaukee",
+"url": "https://www.ismonline.org/"
+},
+{
+"id": "overture-9a2ce78f-c4e2-40d8-8c68-8446bdfd10ec",
+"db": [
+"13:15"
+],
+"site": [
+"13:15"
+],
+"err": false,
+"set": "timed",
+"name": "Islamic Center of Cypress",
+"url": "https://iccypress.org/"
+},
+{
+"id": "osm-way-1043717658",
+"db": [
+"12:30"
+],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "AFECC Ardrossan",
+"url": "https://www.afecc.co.uk/"
+},
+{
+"id": "overture-8b7462da-700d-4463-ba0d-1fa5fdcffb41",
+"db": [
+"12:10"
+],
+"site": [
+"12:10",
+"13:15"
+],
+"err": false,
+"set": "timed",
+"name": "CMCC Colorado Muslims Community Center",
+"url": "https://ourcmcc.org/"
+},
+{
+"id": "osm-way-252993893",
+"db": [
+"12:20",
+"13:30",
+"14:40"
+],
+"site": [
+"12:20",
+"13:30",
+"14:40"
+],
+"err": false,
+"set": "timed",
+"name": "Islamic Society of Baltimore",
+"url": "https://isb.org/"
+},
+{
+"id": "osm-way-490108453",
+"db": [
+"12:30",
+"13:00",
+"13:30"
+],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Quwwatul Islam Markazi Jamia Mosque Mehria Ghousia",
+"url": "https://hemelmosque.org/"
+},
+{
+"id": "overture-63ef27e1-a7c3-4a90-9b12-ba424cdbd9a4",
+"db": [],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Pillars Mosque",
+"url": "https://www.charlottemcc.org/"
+},
+{
+"id": "osm-way-1484146702",
+"db": [
+"12:15"
+],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Kokni Community Luton",
+"url": "https://masjid.kokniluton.co.uk/"
+},
+{
+"id": "osm-way-404115764",
+"db": [
+"12:07",
+"12:30"
+],
+"site": [
+"12:30"
+],
+"err": false,
+"set": "timed",
+"name": "Masjid us Sunnah",
+"url": "https://masjid-us-sunnah.com/"
+},
+{
+"id": "overture-672e7beb-549f-45e9-a429-07363bf4925a",
+"db": [
+"12:05",
+"12:25",
+"13:00",
+"14:00"
+],
+"site": [
+"12:05",
+"13:00",
+"14:00"
+],
+"err": false,
+"set": "timed",
+"name": "Darululoom San Diego - Crescent Academy",
+"url": "https://darululoomsd.org/"
+},
+{
+"id": "osm-way-81204932",
+"db": [
+"12:30",
+"13:15"
+],
+"site": [
+"12:30",
+"13:15"
+],
+"err": false,
+"set": "timed",
+"name": "Aisha Masjid & Islamic Centre",
+"url": "https://aishamasjid.org.uk/timetable/"
+},
+{
+"id": "osm-way-134835587",
+"db": [
+"12:20",
+"13:15"
+],
+"site": [
+"12:20",
+"13:10",
+"13:15"
+],
+"err": false,
+"set": "timed",
+"name": "Abubakr Siddiq Islamic Centre",
+"url": "https://www.cambridgemosque.com/"
+},
+{
+"id": "osm-way-953590402",
+"db": [
+"12:30"
+],
+"site": [
+"12:30",
+"13:30"
+],
+"err": false,
+"set": "timed",
+"name": "Golden Mosque",
+"url": "https://goldenmosque.org/"
+},
+{
+"id": "osm-way-258458722",
+"db": [],
+"site": [
+"12:10",
+"12:40",
+"13:30"
+],
+"err": false,
+"set": "timed",
+"name": "Madinah Masjid & Community Centre",
+"url": "https://mmccbonnyriggmosque.co.uk/"
+},
+{
+"id": "osm-way-462698083",
+"db": [
+"12:02"
+],
+"site": [
+"12:03"
+],
+"err": false,
+"set": "timed",
+"name": "Faizan-e-Islam Centre",
+"url": "https://faizaneislam.com/"
+},
+{
+"id": "overture-c811a90f-b5f2-4509-8998-0e54ac4df3f3",
+"db": [
+"12:15",
+"13:30"
+],
+"site": [
+"13:15",
+"14:15",
+"12:15",
+"13:30"
+],
+"err": false,
+"set": "timed",
+"name": "Masjid Omar Al-Farouq مسجد عُمر الفاروق",
+"url": "https://masjidalfarouq.org/"
+},
+{
+"id": "overture-d3e88865-6889-40bd-94ba-473d8ba40baa",
+"db": [],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Masjid Quba'a - Islamic Center of Mableton",
+"url": "https://www.masjidqubaa.com/"
+},
+{
+"id": "overture-dbb534cb-58cf-4283-86ed-aedf8f0978d2",
+"db": [
+"12:30"
+],
+"site": [
+"12:30",
+"13:00"
+],
+"err": false,
+"set": "timed",
+"name": "Islamic Dawah Centre",
+"url": "https://idcuk.org/pt/"
+},
+{
+"id": "overture-a121ddbb-d814-41ac-98ed-c3af00662977",
+"db": [
+"13:00",
+"14:00"
+],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Masjid Al-Momineen of Stone Mountain",
+"url": "https://masjidalmomineen.com/"
+},
+{
+"id": "overture-5477166a-c5e5-44e3-b0db-71fe9dd44b02",
+"db": [
+"12:45"
+],
+"site": [
+"12:45"
+],
+"err": false,
+"set": "timed",
+"name": "Zakariyya Masjid",
+"url": "https://zakariyyamasjid.org.uk/"
+},
+{
+"id": "osm-way-1077767081",
+"db": [
+"12:20",
+"13:00",
+"13:20",
+"14:00"
+],
+"site": [],
+"err": true,
+"set": "timed",
+"name": "Alhidaya Croydon",
+"url": "https://alhidayacroydon.org/s/Alhidaya-Prayer-Times-2026.pdf"
+},
+{
+"id": "overture-ead7062f-f028-43ff-89a4-0b616f3cd56d",
+"db": [
+"13:00"
+],
+"site": [
+"13:00"
+],
+"err": false,
+"set": "timed",
+"name": "Islamic Center of Windsor Locks",
+"url": "http://www.icwlct.org/"
+},
+{
+"id": "overture-8d408972-aa7c-4b45-9ff8-78dbe457a5c9",
+"db": [
+"13:30"
+],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Alkhairia Islamic Center",
+"url": "https://www.alkhairia.org/"
+},
+{
+"id": "osm-way-540696739",
+"db": [
+"12:00",
+"12:35",
+"13:10"
+],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Belfast Islamic Centre",
+"url": "https://belfastislamiccentre.org.uk/"
+},
+{
+"id": "overture-1ee02fee-aa05-45fb-9e2d-800116f1849b",
+"db": [],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Mosquée de Montataire",
+"url": "https://www.mosquee-montataire.fr/"
+},
+{
+"id": "overture-85d7abd5-7a93-4f1f-8c72-084764fac26f",
+"db": [
+"12:55"
+],
+"site": [],
+"err": true,
+"set": "timed",
+"name": "Minhaj Ul Quran International Denmark",
+"url": "https://minhaj.dk/"
+},
+{
+"id": "osm-way-835585150",
+"db": [
+"12:14",
+"15:02"
+],
+"site": [
+"13:00",
+"12:14",
+"12:24",
+"14:52",
+"15:02",
+"12:17"
+],
+"err": false,
+"set": "timed",
+"name": "Muslim Education Center",
+"url": "https://www.meccharlotte.org/prayer-times"
+},
+{
+"id": "overture-cf85f7ab-baa2-461a-b414-2426734d9fb3",
+"db": [
+"13:30",
+"14:40"
+],
+"site": [
+"13:30",
+"14:00",
+"14:10",
+"14:40",
+"15:00",
+"15:10"
+],
+"err": false,
+"set": "timed",
+"name": "Noori Mosque",
+"url": "https://noorimasjid.net/"
+},
+{
+"id": "overture-8dbf74f1-f3a9-44b7-adcd-4d680779a166",
+"db": [],
+"site": [],
+"err": false,
+"set": "CA-directory",
+"name": "Hassnain-e-Karimain Masjid and Community Center",
+"url": "http://hkmasjid.ca/"
+},
+{
+"id": "overture-84f3a183-2127-4484-8a00-f3b28dec954c",
+"db": [],
+"site": [
+"13:30"
+],
+"err": false,
+"set": "CA-directory",
+"name": "Dar Al-Ihsan Islamic Center",
+"url": "http://muslimyv.ca/"
+},
+{
+"id": "overture-68a8087b-960a-4e4b-9809-a7217b460091",
+"db": [],
+"site": [],
+"err": false,
+"set": "CA-directory",
+"name": "Sunatul Jamaat",
+"url": "http://torontomuslims.com"
+},
+{
+"id": "overture-1aeeda4f-7bba-466f-a05f-eebf63451213",
+"db": [],
+"site": [],
+"err": false,
+"set": "CA-directory",
+"name": "Annour Mosque",
+"url": "http://www.cciq.org/"
+},
+{
+"id": "overture-3c451389-c70f-4680-ab37-93d94b283277",
+"db": [],
+"site": [],
+"err": false,
+"set": "CA-directory",
+"name": "Mosquee et Centre Assalam",
+"url": "http://www.associationlapaix.org/"
+},
+{
+"id": "overture-d7552c99-429f-41db-b37d-8f1d629ed001",
+"db": [],
+"site": [],
+"err": false,
+"set": "CA-directory",
+"name": "Mosquée Elfath",
+"url": "http://www.elfath.ca/"
+},
+{
+"id": "overture-91576730-b34f-4231-b368-ba03a2203785",
+"db": [],
+"site": [],
+"err": false,
+"set": "CA-directory",
+"name": "Canadian Islamic Dar Alfatwa Centre",
+"url": "http://www.canadiandaralfatwa.com/"
+},
+{
+"id": "overture-117c6d1c-c20b-4edb-9ba8-f8b973ffe11c",
+"db": [],
+"site": [],
+"err": true,
+"set": "CA-directory",
+"name": "Rhoda Institute",
+"url": "http://rhodainstitute.org"
+},
+{
+"id": "overture-ae0b2a8e-afb1-4ded-9a89-52929c1fe394",
+"db": [],
+"site": [],
+"err": false,
+"set": "CA-directory",
+"name": "High River Islamic Centre",
+"url": "http://highriverislamiccentre.ca/"
+},
+{
+"id": "overture-db10b07d-6fb2-4602-9c83-0a67746d9d8c",
+"db": [],
+"site": [],
+"err": false,
+"set": "CA-directory",
+"name": "Canadian Institute of Islamic Civilization",
+"url": "https://events.macnet.ca/ciic/donations/ciic-donations/"
+},
+{
+"id": "overture-b2c4752c-b325-4cb3-b038-92914d4f7e59",
+"db": [],
+"site": [
+"12:15",
+"12:45"
+],
+"err": false,
+"set": "CA-directory",
+"name": "Rowdah Centre (Meadowvale Musalla)",
+"url": "http://www.rowdahcentre.ca"
+},
+{
+"id": "overture-ea17a103-d127-4d99-a5ed-96c13efd6586",
+"db": [],
+"site": [],
+"err": false,
+"set": "CA-directory",
+"name": "West End Musalla and Community Services",
+"url": "https://westendmusalla.ca/"
+},
+{
+"id": "overture-85006ec1-63ee-4ee4-b396-2f2d673da145",
+"db": [],
+"site": [
+"13:00"
+],
+"err": false,
+"set": "CA-directory",
+"name": "Muslim Association of Woodstock",
+"url": "http://www.muslimassociationwoodstock.com/"
+},
+{
+"id": "osm-way-311209215",
+"db": [],
+"site": [
+"12:16"
+],
+"err": false,
+"set": "CA-directory",
+"name": "Malton Masjid",
+"url": "https://maltonmasjid.ad-din.site/"
+},
+{
+"id": "overture-ffeb223f-6d7b-4f69-9a62-1722e01a6c01",
+"db": [],
+"site": [],
+"err": false,
+"set": "CA-directory",
+"name": "Masjid Subhan Scarborough",
+"url": "https://www.subhanmasjid.com"
+},
+{
+"id": "overture-d77d619a-35d0-4fd3-a327-76cfc404a1cb",
+"db": [],
+"site": [
+"13:40"
+],
+"err": false,
+"set": "CA-directory",
+"name": "Islamic Information Society of Calgary",
+"url": "http://www.iisc.ca"
+},
+{
+"id": "overture-0d07358c-18fb-4c20-914e-c9280807953a",
+"db": [],
+"site": [],
+"err": false,
+"set": "CA-directory",
+"name": "Danforth Islamic Centre",
+"url": "http://www.torontomuslims.com"
+},
+{
+"id": "overture-c6708227-c841-4954-9887-7da82fd3a1af",
+"db": [],
+"site": [
+"13:55"
+],
+"err": false,
+"set": "CA-directory",
+"name": "Jamia Riyadhul Jannah - JRJ Saint John Mosque",
+"url": "http://www.jrjsj.ca/"
+},
+{
+"id": "osm-node-12253978379",
+"db": [
+"13:30",
+"13:45",
+"14:15"
+],
+"site": [
+"13:30",
+"14:15",
+"13:45"
+],
+"err": false,
+"set": "CA-directory",
+"name": "Hazrat Bilal Islamic Centre",
+"url": "https://hbic.ca/"
+},
+{
+"id": "osm-way-601868710",
+"db": [],
+"site": [
+"13:00",
+"13:45"
+],
+"err": false,
+"set": "CA-directory",
+"name": "Jamia Masjid Al-Aqsa",
+"url": "https://moonode.com/entity/al-aqsa-jamia-974445-507-pitt-st-cornwall"
+},
+{
+"id": "overture-2a5ad3a6-26f4-4eec-b3f1-57ce3180cbc5",
+"db": [],
+"site": [],
+"err": false,
+"set": "CA-directory",
+"name": "Centre islamique de Québec et de Canada",
+"url": "https://www.moonode.com/CentreIslamiqueAl-BainaduQuébecetduCanada_MjUzIUAjJCXLhiY=/HhQj7itZ6R6wTvOJqoI9"
+},
+{
+"id": "overture-65ac9dcc-0842-4ad4-8a8b-dce3dcdc5cee",
+"db": [],
+"site": [],
+"err": false,
+"set": "CA-directory",
+"name": "Masjid Ul-Haqq",
+"url": "https://www.thebcma.com/BranchProfile.aspx?BranchId=5"
+},
+{
+"id": "osm-way-486651359",
+"db": [],
+"site": [
+"14:00"
+],
+"err": false,
+"set": "CA-directory",
+"name": "Baitun Nur Mosque",
+"url": "https://baitunnur.org/"
+},
+{
+"id": "osm-way-325269803",
+"db": [],
+"site": [
+"13:45",
+"14:10",
+"14:45",
+"14:55"
+],
+"err": false,
+"set": "CA-directory",
+"name": "Masjid Quba",
+"url": "https://masjidquba.ca/"
+},
+{
+"id": "overture-dd9d4103-ce7e-43fa-9c81-9ddf20f5ea22",
+"db": [
+"13:15",
+"13:45"
+],
+"site": [
+"13:15",
+"13:45"
+],
+"err": false,
+"set": "CA-directory",
+"name": "Rahmah Centre INC",
+"url": "http://www.rahmahcentre.com/"
+},
+{
+"id": "overture-c85be717-d857-4b04-b4e9-f17817424887",
+"db": [
+"12:55"
+],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Idara Minhaj-ul-Quran",
+"url": "https://minhaj.dk/"
+},
+{
+"id": "overture-ef5ced8d-d854-40d1-b752-8f43fc0bad29",
+"db": [
+"13:10",
+"13:30",
+"14:00",
+"14:15"
+],
+"site": [
+"13:10",
+"13:30",
+"14:00",
+"14:15"
+],
+"err": false,
+"set": "CA-directory",
+"name": "Al Nadwa Islamic Center",
+"url": "http://www.alnadwacentre.com/"
+},
+{
+"id": "osm-node-12810115086",
+"db": [
+"13:30"
+],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Islamic Society of North West Ohio (ISNWO)",
+"url": "https://isnwo.org/"
+},
+{
+"id": "overture-cca96f0b-1a7e-47b5-8758-f02adf9b1c28",
+"db": [
+"13:30",
+"14:45"
+],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Najam Center Lilburn",
+"url": "https://www.najaminstitute.org/lilburn"
+},
+{
+"id": "osm-node-11247339039",
+"db": [
+"12:30"
+],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Islamic Center of North Seattle",
+"url": "https://islamiccenterofnorthseattle.com/prayer-times"
+},
+{
+"id": "overture-ae4c9b3b-8353-4aef-9a26-f0abd0475946",
+"db": [
+"13:15"
+],
+"site": [
+"13:15",
+"13:30"
+],
+"err": false,
+"set": "timed",
+"name": "Masjid Shehzada",
+"url": "https://masjidshehzada.org/"
+},
+{
+"id": "overture-e1da79c1-252b-42c7-a2e8-0ab1bd09b071",
+"db": [
+"13:35",
+"14:30"
+],
+"site": [
+"13:35",
+"14:30"
+],
+"err": false,
+"set": "timed",
+"name": "Islamic Center of Aubrey",
+"url": "https://www.aubreymasjid.org/"
+},
+{
+"id": "osm-way-498643090",
+"db": [],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Masjidu Nuur Islamic Center",
+"url": "https://www.masjidunuurkc.org/"
+},
+{
+"id": "osm-node-9137226650",
+"db": [
+"12:25",
+"13:30"
+],
+"site": [
+"12:00",
+"12:25"
+],
+"err": false,
+"set": "timed",
+"name": "Masjid Darussalam",
+"url": "https://masjidds.org/"
+},
+{
+"id": "overture-47d7a066-0048-4741-b8a3-099a74acb205",
+"db": [
+"13:20"
+],
+"site": [
+"13:20"
+],
+"err": false,
+"set": "timed",
+"name": "Islamic Society Of Greater Harrisburg (isgh)",
+"url": "https://isghpa.alminaret.com/"
+},
+{
+"id": "osm-way-511133038",
+"db": [
+"13:30"
+],
+"site": [
+"13:30"
+],
+"err": false,
+"set": "timed",
+"name": "Islamic Center of Springfield Missouri (ICSM)",
+"url": "https://www.icsmissouri.org/"
+},
+{
+"id": "osm-way-209571388",
+"db": [
+"13:30"
+],
+"site": [
+"13:30"
+],
+"err": false,
+"set": "timed",
+"name": "Masjid Rahmat-e-Alam",
+"url": "https://rahmatealam.org/"
+},
+{
+"id": "overture-38a41dc2-90f9-4283-a5f3-fa6f8802ad45",
+"db": [
+"13:00"
+],
+"site": [
+"13:00"
+],
+"err": false,
+"set": "timed",
+"name": "Al-Shareef Mosque",
+"url": "https://maslb.net/"
+},
+{
+"id": "osm-node-14071098144",
+"db": [
+"12:50"
+],
+"site": [
+"12:50"
+],
+"err": false,
+"set": "timed",
+"name": "Musalla Maryam",
+"url": "https://www.musallamaryam.com/"
+},
+{
+"id": "osm-way-209484648",
+"db": [
+"12:00"
+],
+"site": [
+"12:00"
+],
+"err": false,
+"set": "timed",
+"name": "Masjid Darul-Qur'an",
+"url": "https://www.chicagoquran.com/"
+},
+{
+"id": "osm-way-1088855597",
+"db": [
+"13:45"
+],
+"site": [
+"13:45"
+],
+"err": false,
+"set": "timed",
+"name": "Al-Noor Mosque (MCC)",
+"url": "https://alnoormcc.org/"
+},
+{
+"id": "osm-way-237029207",
+"db": [
+"12:10",
+"13:10"
+],
+"site": [
+"12:10",
+"13:10"
+],
+"err": false,
+"set": "timed",
+"name": "Islamic Centre of Fort Collins",
+"url": "https://www.icfc.org/"
+},
+{
+"id": "osm-way-1126413889",
+"db": [
+"13:30"
+],
+"site": [
+"13:15",
+"13:30"
+],
+"err": false,
+"set": "timed",
+"name": "Lakemba Mosque",
+"url": "https://www.lma.org.au/mosques-imams"
+},
+{
+"id": "osm-way-1524829882",
+"db": [
+"12:50"
+],
+"site": [
+"12:50"
+],
+"err": false,
+"set": "timed",
+"name": "Falkirk Islamic Centre",
+"url": "https://falkirkislamiccentre.org/"
+},
+{
+"id": "overture-be3f26b8-fe38-4bc5-9b21-9abe5e8b0381",
+"db": [
+"12:00",
+"13:15"
+],
+"site": [
+"12:00",
+"13:15"
+],
+"err": false,
+"set": "timed",
+"name": "Islamic Center of Tennessee",
+"url": "http://www.islamiccenteroftennessee.org/"
+},
+{
+"id": "overture-42c1464c-b0bf-4c8f-8c94-daa28b18d7e2",
+"db": [
+"13:00"
+],
+"site": [
+"13:00"
+],
+"err": false,
+"set": "timed",
+"name": "London Colney Islamic Centre",
+"url": "https://www.lcic.org.uk/services/prayer-timetable/"
+},
+{
+"id": "osm-way-70070852",
+"db": [
+"12:00",
+"12:30",
+"13:00"
+],
+"site": [
+"12:30",
+"12:00",
+"13:00"
+],
+"err": false,
+"set": "timed",
+"name": "First Hijrah Muslim Community Center",
+"url": "https://www.firsthijrah.com/"
+},
+{
+"id": "osm-node-361266226",
+"db": [
+"12:30"
+],
+"site": [
+"13:30"
+],
+"err": false,
+"set": "timed",
+"name": "Idara Taleem Ul Quran Trust",
+"url": "https://www.polwarth-masjid.co.uk/"
+},
+{
+"id": "overture-20cfd388-f079-4e24-9150-c0b5f502a0a8",
+"db": [
+"12:15",
+"13:15"
+],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Al-Hoda Islamic Center",
+"url": "https://www.alhodaic.com/"
+},
+{
+"id": "osm-way-918369656",
+"db": [
+"13:00"
+],
+"site": [
+"13:00"
+],
+"err": false,
+"set": "timed",
+"name": "Islamic Center of Cleveland",
+"url": "https://iccleveland.org/"
+},
+{
+"id": "osm-node-14167172401",
+"db": [
+"12:30",
+"13:45"
+],
+"site": [
+"12:30",
+"13:45"
+],
+"err": false,
+"set": "timed",
+"name": "Islamic Center of Virginia (ICVA)",
+"url": "https://icva.info/"
+},
+{
+"id": "overture-5879d26c-d3cf-455d-9381-081dc593f1bf",
+"db": [
+"13:15",
+"14:20"
+],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Upstate Islamic Center",
+"url": "http://www.greenvillemasjid.com/"
+},
+{
+"id": "osm-way-196905252",
+"db": [
+"12:25",
+"13:10"
+],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Masjid Abu Bakr",
+"url": "https://masjidabubakr.co.uk/"
+},
+{
+"id": "overture-7b771a07-204c-4e41-853d-b2cb74d4e7c9",
+"db": [],
+"site": [
+"12:30"
+],
+"err": false,
+"set": "timed",
+"name": "Masjid Muhajireen",
+"url": "https://www.masjidmuhajireen.org/"
+},
+{
+"id": "overture-c1edd2dc-6247-4d01-bf2a-c87a1824e5de",
+"db": [
+"12:30",
+"12:45",
+"13:30",
+"13:45"
+],
+"site": [
+"12:30",
+"12:45",
+"13:30",
+"13:45",
+"14:30",
+"14:45"
+],
+"err": false,
+"set": "timed",
+"name": "Valley Ranch Islamic Center",
+"url": "https://vric.org/"
+},
+{
+"id": "osm-node-14337367273",
+"db": [],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Andover Muslim Cultural Association",
+"url": "https://amca1.org/"
+},
+{
+"id": "overture-4bd6641a-84c0-48cc-93d4-876fde12930f",
+"db": [
+"14:00"
+],
+"site": [
+"13:30"
+],
+"err": false,
+"set": "timed",
+"name": "Masjid Rasool Allah",
+"url": "https://www.masjidrasoolallah.org/"
+},
+{
+"id": "osm-node-2809904792",
+"db": [
+"13:00"
+],
+"site": [
+"13:00"
+],
+"err": false,
+"set": "timed",
+"name": "North Bronx Islamic Center",
+"url": "https://nbicny.org/"
+},
+{
+"id": "osm-way-79636688",
+"db": [],
+"site": [
+"12:30"
+],
+"err": false,
+"set": "timed",
+"name": "Green Lane Masjid",
+"url": "https://greenlanemasjid.org/"
+},
+{
+"id": "overture-a7dc1dc2-8d6b-48de-8a35-2158260c16da",
+"db": [
+"12:30"
+],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Darussalam Education Centre",
+"url": "https://dec-blackburn.org.uk/"
+},
+{
+"id": "overture-07152cb4-ead6-4f0c-ba17-e6891dbccf37",
+"db": [
+"11:55",
+"12:30",
+"13:15"
+],
+"site": [
+"12:30",
+"11:55",
+"13:15"
+],
+"err": false,
+"set": "timed",
+"name": "As-Salaam Centre",
+"url": "https://as-salaam.org/"
+},
+{
+"id": "overture-b8555e75-50ee-428d-b9d7-759fdac44ebb",
+"db": [
+"13:30",
+"14:00"
+],
+"site": [
+"13:30",
+"14:00"
+],
+"err": false,
+"set": "timed",
+"name": "Masjid Abu Bakr",
+"url": "https://abubakrmasjid.org/"
+},
+{
+"id": "osm-way-170639451",
+"db": [
+"12:30"
+],
+"site": [
+"12:30",
+"13:15"
+],
+"err": false,
+"set": "timed",
+"name": "Norwich Central Mosque & Islamic Community Centre",
+"url": "https://norwich-central-mosque.co.uk/"
+},
+{
+"id": "overture-204666be-7c83-47d6-a60b-94ca92519f12",
+"db": [
+"13:05"
+],
+"site": [
+"13:05"
+],
+"err": false,
+"set": "timed",
+"name": "Association Of Islamic Charitable Projects - Revere",
+"url": "https://aicpma.org/"
+},
+{
+"id": "overture-3aa54a9d-6767-4af9-bbfd-59f18c5349a3",
+"db": [
+"12:15",
+"13:30"
+],
+"site": [
+"12:15",
+"13:30"
+],
+"err": false,
+"set": "timed",
+"name": "Islamic Circle of Mercer County",
+"url": "https://icmcmasjid.org/"
+},
+{
+"id": "overture-fab93b7e-ceea-4aab-94ea-a008445699fb",
+"db": [
+"12:15",
+"13:15"
+],
+"site": [
+"12:15",
+"13:15"
+],
+"err": false,
+"set": "timed",
+"name": "Darul Hikmah Islamic Center",
+"url": "https://www.dhicva.org/"
+},
+{
+"id": "overture-3ed46b55-0220-492c-9a0e-6e784abb75d1",
+"db": [
+"13:15",
+"14:15"
+],
+"site": [
+"13:15",
+"14:15"
+],
+"err": false,
+"set": "timed",
+"name": "West Cleveland Muslim Association",
+"url": "https://wcmamasjid.com/wcmabeta/"
+},
+{
+"id": "overture-4266dc0a-3057-4348-9db0-fb03b3ee0fcc",
+"db": [
+"12:30",
+"13:30"
+],
+"site": [
+"13:10",
+"12:30",
+"13:30",
+"12:10",
+"11:40"
+],
+"err": false,
+"set": "timed",
+"name": "Masjid An-Nour",
+"url": "https://icnmasjid.org/"
+},
+{
+"id": "osm-node-14156291165",
+"db": [
+"13:00",
+"13:30"
+],
+"site": [
+"13:30"
+],
+"err": false,
+"set": "timed",
+"name": "Islamic Center of Sioux Falls",
+"url": "https://islamiccenterofsiouxfalls.com/"
+},
+{
+"id": "overture-a95429e5-98d9-451a-9a3b-3b1d4eaab78e",
+"db": [
+"13:00"
+],
+"site": [
+"13:00",
+"12:00"
+],
+"err": false,
+"set": "timed",
+"name": "Islamic Center of South Bay (LA Lomita - Masjid Al Noor)",
+"url": "https://masjidalnoor.org/"
+},
+{
+"id": "osm-way-1279900410",
+"db": [
+"12:45"
+],
+"site": [
+"12:45",
+"13:15",
+"13:45"
+],
+"err": false,
+"set": "timed",
+"name": "Newbury Jamme Masjid",
+"url": "https://www.newburyjammemasjid.org.uk/"
+},
+{
+"id": "osm-way-98281103",
+"db": [],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Medina Mosque",
+"url": "https://medinamosque.org.uk/"
+},
+{
+"id": "overture-08f0e930-d855-4a90-8e67-38fc7f9f8e77",
+"db": [],
+"site": [],
+"err": true,
+"set": "CA-directory",
+"name": "The Brandon Islamic Center",
+"url": "http://www.bicmanitoba.ca/"
+},
+{
+"id": "overture-709b658e-8ac1-4a29-b916-0cfc542f1679",
+"db": [],
+"site": [],
+"err": false,
+"set": "CA-directory",
+"name": "Iqaluit Masjid - The Mosque Near The North Pole",
+"url": "http://www.iqaluitmasjid.com/"
+},
+{
+"id": "overture-a11cb6a1-23c5-4f3f-ab85-708769acec75",
+"db": [],
+"site": [],
+"err": false,
+"set": "CA-directory",
+"name": "CDS Balimaya",
+"url": "http://cdsbalimaya.org/"
+},
+{
+"id": "overture-453e408e-261b-42a1-a2d0-aac33381750a",
+"db": [],
+"site": [
+"12:10",
+"13:10"
+],
+"err": false,
+"set": "CA-directory",
+"name": "Centre Culturel Islamique de la Mauricie",
+"url": "http://www.ccim3r.ca/"
+},
+{
+"id": "overture-b0ecb73a-de78-44b9-977a-447c59028db5",
+"db": [],
+"site": [],
+"err": false,
+"set": "CA-directory",
+"name": "Centre Culturel Islamique de Lanaudiere",
+"url": "http://www.ccilanaudiere.org/"
+},
+{
+"id": "overture-a0dd8e1e-3652-41fa-8b98-2338b41b3211",
+"db": [],
+"site": [
+"13:30",
+"14:30",
+"13:45",
+"15:15"
+],
+"err": false,
+"set": "CA-directory",
+"name": "Abu Bakr Islamic Centre",
+"url": "http://www.abubakr.ca/"
+},
+{
+"id": "overture-fd1ea099-137f-4dd6-94b6-5f857e172492",
+"db": [],
+"site": [],
+"err": false,
+"set": "CA-directory",
+"name": "UCMA Edmonton",
+"url": "https://www.ucmaedmonton.org/"
+},
+{
+"id": "overture-1ea0c172-5653-4088-881c-919713a8c490",
+"db": [],
+"site": [],
+"err": true,
+"set": "CA-directory",
+"name": "Khaled ibn AlWaleed Islamic Centre of Canada",
+"url": "http://www.khaledcenter.com/"
+},
+{
+"id": "overture-cdba5c59-31ce-4f10-a5f5-ece6c7e34e64",
+"db": [],
+"site": [],
+"err": false,
+"set": "CA-directory",
+"name": "The Light Islamic Centre",
+"url": "http://www.thelightic.org/"
+},
+{
+"id": "overture-77b09823-7d5e-4cad-9999-f5782513a0c2",
+"db": [
+"12:15",
+"13:00"
+],
+"site": [
+"12:15",
+"13:00"
+],
+"err": false,
+"set": "CA-directory",
+"name": "Assuna Annabawiyah Mosque",
+"url": "http://www.assuna.org/"
+},
+{
+"id": "overture-49d5a90d-e918-46a6-b9de-169f101f8b24",
+"db": [],
+"site": [
+"13:00",
+"14:00",
+"12:19"
+],
+"err": false,
+"set": "CA-directory",
+"name": "Jamia Masjid Khaatam Ul Anbiyah",
+"url": "https://www.ktamasjid.ca/"
+},
+{
+"id": "iqamah-9173aecb-d298-41b3-940c-cc8c0d377b0b",
+"db": [],
+"site": [],
+"err": false,
+"set": "CA-directory",
+"name": "Brantford Mosque",
+"url": "https://brantfordmosque.ca/"
+},
+{
+"id": "overture-432b7206-c10a-4799-a06e-dd4011cd484a",
+"db": [],
+"site": [
+"13:00",
+"13:30"
+],
+"err": false,
+"set": "CA-directory",
+"name": "Mosquee Al Quba",
+"url": "http://www.iccbrossard.com/"
+},
+{
+"id": "osm-way-288668015",
+"db": [
+"13:00"
+],
+"site": [
+"12:00"
+],
+"err": false,
+"set": "CA-directory",
+"name": "Jami Omar",
+"url": "https://www.jamiomar.org/"
+},
+{
+"id": "overture-38873da2-0628-4f44-81d4-8ab8f656f8b1",
+"db": [],
+"site": [
+"12:20",
+"13:00",
+"13:45",
+"14:05",
+"12:45"
+],
+"err": false,
+"set": "CA-directory",
+"name": "Masjid Syyadina Omar Farookh",
+"url": "http://www.masjidomarfarooq.com"
+},
+{
+"id": "osm-way-1333115216",
+"db": [],
+"site": [],
+"err": false,
+"set": "CA-directory",
+"name": "Abu Bakr Al-Siddiq Masjid",
+"url": "https://iasmoosejaw.com/"
+},
+{
+"id": "osm-node-13699079532",
+"db": [],
+"site": [],
+"err": false,
+"set": "CA-directory",
+"name": "Cornwall Masjid",
+"url": "https://cornwallislamiccentre.ca/"
+},
+{
+"id": "osm-way-34550870",
+"db": [],
+"site": [
+"12:30"
+],
+"err": false,
+"set": "CA-directory",
+"name": "Anatolia Islamic Centre",
+"url": "http://www.anatoliacentre.ca/"
+},
+{
+"id": "osm-node-13411363128",
+"db": [
+"13:10",
+"13:15",
+"13:30"
+],
+"site": [
+"13:10",
+"13:30"
+],
+"err": false,
+"set": "CA-directory",
+"name": "Regina City Jamia Masjid",
+"url": "https://citymasjid.ca/"
+},
+{
+"id": "overture-980ba994-a7bc-4c38-b128-f1c80cc5695a",
+"db": [],
+"site": [
+"13:15",
+"14:00"
+],
+"err": false,
+"set": "CA-directory",
+"name": "Darul Khair Centre",
+"url": "http://www.darulkhair.ca/"
+},
+{
+"id": "overture-d922a74c-2d06-4b63-942e-1928fea1369c",
+"db": [],
+"site": [],
+"err": false,
+"set": "CA-directory",
+"name": "Mosquée de la Capitale",
+"url": "http://www.mosqueedelacapitale.com/"
+},
+{
+"id": "overture-cdb37e38-53d7-4893-8339-0fd9054aa5c3",
+"db": [
+"13:45"
+],
+"site": [
+"13:45"
+],
+"err": false,
+"set": "timed",
+"name": "Masjid Aisha",
+"url": "https://www.masjidaishamd.org/"
+},
+{
+"id": "overture-ebcec852-7ac8-4376-b853-be5902efa793",
+"db": [],
+"site": [],
+"err": false,
+"set": "CA-directory",
+"name": "Aisha Islamic Center",
+"url": "http://www.aishaic.org/"
+},
+{
+"id": "overture-2eb7bc2d-0986-4388-bdce-3ad525a262c2",
+"db": [],
+"site": [],
+"err": false,
+"set": "CA-directory",
+"name": "Centre Soufi Naqshbandi/Masjid Al-Iman",
+"url": "http://www.soufi.ca/"
+},
+{
+"id": "overture-53145b9e-2ce5-46a7-a423-9fb71d351420",
+"db": [],
+"site": [
+"14:15"
+],
+"err": false,
+"set": "CA-directory",
+"name": "Salam Masjid",
+"url": "http://www.salammasjid.ca/"
+},
+{
+"id": "overture-38a3f95e-3459-4ad4-86c3-af613235ac94",
+"db": [
+"13:10"
+],
+"site": [
+"13:10"
+],
+"err": false,
+"set": "timed",
+"name": "Icna Center & Mosque",
+"url": "https://icnachicago.org/"
+},
+{
+"id": "osm-way-1020326933",
+"db": [
+"13:00"
+],
+"site": [
+"13:00",
+"13:45"
+],
+"err": false,
+"set": "timed",
+"name": "Masjid Sadar & Community Center",
+"url": "https://masjidsadar.com/"
+},
+{
+"id": "overture-fbec9fca-fc45-4b0f-a1f9-1778201474d8",
+"db": [
+"13:15"
+],
+"site": [
+"13:15"
+],
+"err": false,
+"set": "timed",
+"name": "Muslim Community Of Folsom",
+"url": "https://mcfolsom.com/"
+},
+{
+"id": "overture-def594aa-e156-420e-bd82-7c34f5f6326d",
+"db": [],
+"site": [
+"13:35",
+"14:30"
+],
+"err": false,
+"set": "CA-directory",
+"name": "Jamia Riyadhul Jannah, Saskatoon",
+"url": "http://www.jrjsk.ca/"
+},
+{
+"id": "overture-990be192-a248-45f2-8164-a19e86676ab9",
+"db": [
+"13:15"
+],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Maps Seattle",
+"url": "https://mapsredmond.org/"
+},
+{
+"id": "overture-42287a52-d1a2-4964-9c27-38952ee2515e",
+"db": [
+"13:00"
+],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Almarkaz ul Islami",
+"url": "https://almarkazulislami.org.uk/"
+},
+{
+"id": "osm-node-14154055526",
+"db": [
+"13:00",
+"13:30"
+],
+"site": [
+"13:00",
+"13:30"
+],
+"err": false,
+"set": "timed",
+"name": "Islamic Society of Greater Nashua - ISGN",
+"url": "https://www.isgn.org/wp/"
+},
+{
+"id": "osm-way-187727191",
+"db": [],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "The Abu Bakr Jamia Masjid",
+"url": "http://abubakrmasjid.net/prayertimetable.aspx"
+},
+{
+"id": "overture-b37866d2-9e5f-4d72-a18e-f7de27483737",
+"db": [
+"12:15",
+"13:15"
+],
+"site": [
+"12:15",
+"13:15"
+],
+"err": false,
+"set": "timed",
+"name": "Islamic Society of Tracy",
+"url": "https://www.isotracy.org/"
+},
+{
+"id": "osm-way-45468735",
+"db": [
+"12:00",
+"12:35",
+"13:10"
+],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Belfast Islamic Centre",
+"url": "https://belfastislamiccentre.org.uk/"
+},
+{
+"id": "overture-6877ab0e-0266-4e4a-a9f6-c57edf9ad079",
+"db": [
+"12:10"
+],
+"site": [
+"12:10",
+"13:15"
+],
+"err": false,
+"set": "timed",
+"name": "Masjid Umar ibn Al-Khattab",
+"url": "https://ourcmcc.org/"
+},
+{
+"id": "osm-way-614913363",
+"db": [],
+"site": [
+"13:45"
+],
+"err": false,
+"set": "timed",
+"name": "Shawnee Mission Islamic Education Center",
+"url": "https://smiec.org/"
+},
+{
+"id": "osm-way-1033818137",
+"db": [],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Shrewsbury Muslim Centre",
+"url": "https://shrewsburymuslimcentre.org/prayer-times/"
+},
+{
+"id": "overture-ca357edc-fb1d-4595-a000-c73ced314176",
+"db": [
+"13:15"
+],
+"site": [
+"13:15"
+],
+"err": false,
+"set": "timed",
+"name": "Zakariyya Masjid Motherwell Wishaw",
+"url": "https://zmmasjidmotherwell.co.uk/prayer-times/mobile.php"
+},
+{
+"id": "overture-0c752f2e-4d15-4851-bd79-9e22db750539",
+"db": [
+"13:10"
+],
+"site": [
+"13:10"
+],
+"err": false,
+"set": "timed",
+"name": "Masjid Al Hedayah",
+"url": "http://masjidalhedayah.com/"
+},
+{
+"id": "osm-node-3898212002",
+"db": [
+"12:15",
+"13:15"
+],
+"site": [
+"12:15",
+"13:15"
+],
+"err": false,
+"set": "timed",
+"name": "Dar AlJalal Islamic Center",
+"url": "https://daraljalal.com/"
+},
+{
+"id": "osm-way-1051805335",
+"db": [
+"13:15",
+"14:20"
+],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Islamic Society of Greenville",
+"url": "http://www.greenvillemasjid.com/"
+},
+{
+"id": "overture-2a700aa6-4303-4aff-969e-e849afc21466",
+"db": [
+"11:30",
+"13:30"
+],
+"site": [
+"11:30",
+"13:30"
+],
+"err": false,
+"set": "timed",
+"name": "Masjid Al-Israa",
+"url": "https://www.masjidalisraa.org/"
+},
+{
+"id": "osm-way-1175149366",
+"db": [
+"12:30",
+"13:30"
+],
+"site": [
+"12:30",
+"13:30"
+],
+"err": false,
+"set": "timed",
+"name": "Islamic Center of Livermore",
+"url": "https://iclivermore.org/"
+},
+{
+"id": "osm-way-445857180",
+"db": [
+"12:30",
+"12:50",
+"15:10",
+"15:30"
+],
+"site": [
+"12:30",
+"15:10",
+"15:30",
+"15:12",
+"15:16"
+],
+"err": false,
+"set": "timed",
+"name": "Muslim Community Center (MCC) - East Bay",
+"url": "https://mcceastbay.org/prayer/"
+},
+{
+"id": "osm-way-273163284",
+"db": [
+"13:00",
+"14:00"
+],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Islamic Center of San Francisco",
+"url": "https://www.icofsf.org/"
+},
+{
+"id": "overture-0320fa66-b5ea-4e2d-a806-a462759349fe",
+"db": [
+"13:00"
+],
+"site": [
+"13:00"
+],
+"err": false,
+"set": "timed",
+"name": "Glasgow Mena Centre",
+"url": "https://www.menatrust.org.uk/salahtimes/"
+},
+{
+"id": "osm-way-376919786",
+"db": [
+"13:15",
+"14:15"
+],
+"site": [
+"13:15",
+"14:15"
+],
+"err": false,
+"set": "timed",
+"name": "Gungahlin Mosque",
+"url": "https://www.gungahlinmosque.org.au/"
+},
+{
+"id": "overture-7bde138f-8242-44c7-88a7-8860cf1c5e3a",
+"db": [
+"11:37",
+"12:15",
+"13:20"
+],
+"site": [
+"12:15",
+"12:40",
+"12:10",
+"12:30"
+],
+"err": false,
+"set": "timed",
+"name": "Masjid Ahlal Bait",
+"url": "https://madinah.se/en/prayer-times/2026-11/"
+},
+{
+"id": "osm-relation-2779502",
+"db": [
+"13:00"
+],
+"site": [
+"13:00",
+"12:00"
+],
+"err": false,
+"set": "timed",
+"name": "Bridgeport Islamic Community Center",
+"url": "https://www.mybicc.org/"
+},
+{
+"id": "osm-node-14316939526",
+"db": [
+"13:15",
+"14:15"
+],
+"site": [
+"13:15",
+"14:15"
+],
+"err": false,
+"set": "timed",
+"name": "Islamic Association of North Texas",
+"url": "https://iant.com/"
+},
+{
+"id": "overture-7e29d7b5-df74-49f1-8593-ef7ae05256a7",
+"db": [
+"13:30"
+],
+"site": [
+"13:30"
+],
+"err": false,
+"set": "timed",
+"name": "Dallas Islamic Foundation",
+"url": "https://dallasmasjid.org/"
+},
+{
+"id": "overture-d0fd5487-89d2-4dfa-82cc-7de4490b1e9e",
+"db": [
+"12:00",
+"12:30",
+"13:00"
+],
+"site": [
+"12:00",
+"13:00",
+"14:00",
+"13:35",
+"14:15"
+],
+"err": false,
+"set": "timed",
+"name": "Des Plaines Downtown Masjid",
+"url": "https://www.ddmasjid.org/"
+},
+{
+"id": "osm-node-616463688",
+"db": [
+"12:30",
+"13:30"
+],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Daar-Ul-Islam",
+"url": "https://islamstl.org/"
+},
+{
+"id": "osm-way-751440860",
+"db": [
+"12:15",
+"13:15"
+],
+"site": [
+"12:15",
+"13:15"
+],
+"err": false,
+"set": "timed",
+"name": "Muslim Community of New Jersey (MCNJ)",
+"url": "https://mcnjonline.com/"
+},
+{
+"id": "overture-be00914b-6be1-49ff-b8e4-65810990e46a",
+"db": [
+"12:20"
+],
+"site": [
+"12:20"
+],
+"err": false,
+"set": "timed",
+"name": "Masjid Al Abidin",
+"url": "https://www.masjid.alabidin.org/"
+},
+{
+"id": "overture-0549ad27-7a3f-41e4-85fa-9476b89afca6",
+"db": [
+"12:15",
+"13:15"
+],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Malden Islamic Center",
+"url": "https://www.maldenislamiccenter.org/assets/index-fOjnVLPP.js"
+},
+{
+"id": "osm-node-11843466146",
+"db": [
+"13:00"
+],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Razvia Masjid",
+"url": "https://www.razviamosque.co.uk/"
+},
+{
+"id": "overture-df24f0e7-6251-4406-86c6-3cb236e1c1d8",
+"db": [],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Hatfield Jame Mosque",
+"url": "https://hjm1.org/"
+},
+{
+"id": "osm-node-4793526384",
+"db": [
+"13:15",
+"13:20"
+],
+"site": [
+"13:15"
+],
+"err": false,
+"set": "timed",
+"name": "Chesterfield Muslim Association",
+"url": "https://www.muslimwelfarechesterfield.com/"
+},
+{
+"id": "overture-915e0ee8-d708-4230-982f-e95ac5d8393e",
+"db": [
+"13:30",
+"14:45"
+],
+"site": [
+"13:30",
+"14:45"
+],
+"err": false,
+"set": "timed",
+"name": "Masjid Yaseen",
+"url": "https://masjidyaseen.org/"
+},
+{
+"id": "overture-59f8ef32-e387-4f74-8566-c710a4a66248",
+"db": [],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Masjid Muhajireen Kansas City",
+"url": "https://www.bickc.org/"
+},
+{
+"id": "overture-db22230f-a8a4-4699-9573-9a656c177bfe",
+"db": [
+"13:45"
+],
+"site": [
+"13:45"
+],
+"err": false,
+"set": "timed",
+"name": "Islamic Center of Hays County- Masjid Bilal",
+"url": "https://masjidbilaltx.org/"
+},
+{
+"id": "overture-ddd10d0f-c0fd-436d-8d1b-7464b765b49b",
+"db": [],
+"site": [
+"13:30"
+],
+"err": false,
+"set": "timed",
+"name": "Masjid At-Tawhid",
+"url": "https://www.tawhidhouston.com/"
+},
+{
+"id": "overture-af7fdadc-cb83-4251-aead-f6103b542361",
+"db": [
+"12:35"
+],
+"site": [],
+"err": true,
+"set": "timed",
+"name": "Al-Ansar Islamic Education Centre",
+"url": "https://masjidansar.com/pray/"
+},
+{
+"id": "osm-way-453678377",
+"db": [
+"13:00"
+],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Whitley Bay Islamic Cultural Centre and Masjid",
+"url": "https://wbicc.org.uk/"
+},
+{
+"id": "osm-way-414599833",
+"db": [],
+"site": [
+"12:35",
+"13:30"
+],
+"err": false,
+"set": "timed",
+"name": "Jamia Masjid Noor",
+"url": "https://www.jamiamasjidnoor.co.uk/"
+},
+{
+"id": "osm-way-134666135",
+"db": [
+"13:15"
+],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Masjid Al Ikhlas & Cambridge Islamic Centre",
+"url": "https://cambridgeislamiccentre.org/"
+},
+{
+"id": "overture-d4bd79e0-8c99-44d1-84e6-6f9d47130f69",
+"db": [
+"12:30",
+"13:30",
+"14:30"
+],
+"site": [
+"12:30",
+"13:30"
+],
+"err": false,
+"set": "timed",
+"name": "Iqra Masjid and Learning Centre",
+"url": "https://www.iqracentre.org/"
+},
+{
+"id": "osm-way-65067144",
+"db": [
+"13:15"
+],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Muslim Association of Puget Sound",
+"url": "https://mapsredmond.org/"
+},
+{
+"id": "osm-way-1263231529",
+"db": [
+"12:45",
+"13:30"
+],
+"site": [
+"13:30",
+"12:45"
+],
+"err": false,
+"set": "timed",
+"name": "Madina Masjid",
+"url": "https://madinamasjidoxford.co.uk/"
+},
+{
+"id": "overture-6ed8e7c3-04ed-48e1-b38a-9dab4e56b446",
+"db": [],
+"site": [],
+"err": true,
+"set": "CA-directory",
+"name": "Masjed Ghadir",
+"url": "https://www.ghadir.ca/"
+},
+{
+"id": "overture-bfccd3a0-d3d6-459f-a0c3-c9072bd09b73",
+"db": [],
+"site": [],
+"err": true,
+"set": "CA-directory",
+"name": "Mosquee Al Athar",
+"url": "http://mosqueealathar.com/"
+},
+{
+"id": "overture-732e8d05-c605-478d-9c3d-8d74df2794fd",
+"db": [],
+"site": [],
+"err": false,
+"set": "CA-directory",
+"name": "Winnipeg Rahma Islamic Centre",
+"url": "https://rahmaislamiccentre.org/"
+},
+{
+"id": "overture-bcaeb652-a879-48cf-856d-a167670e09d5",
+"db": [],
+"site": [
+"12:30"
+],
+"err": false,
+"set": "CA-directory",
+"name": "The Islamic Society of Gloucester",
+"url": "http://isgmasjid.ca/"
+},
+{
+"id": "overture-5ce617ac-54ff-4623-971d-4cdf79bc32e3",
+"db": [],
+"site": [],
+"err": false,
+"set": "CA-directory",
+"name": "Barrie Mosque",
+"url": "https://barrie.themasjidapp.net/download"
+},
+{
+"id": "overture-a6b62482-f374-4ceb-bbbb-11bcd6fd2942",
+"db": [],
+"site": [
+"13:30",
+"14:00"
+],
+"err": false,
+"set": "CA-directory",
+"name": "Chatham Islamic Centre",
+"url": "http://www.thecic.ca/"
+},
+{
+"id": "overture-a570381e-49f5-4cb3-95bb-33ab1b099bd4",
+"db": [],
+"site": [],
+"err": false,
+"set": "CA-directory",
+"name": "Falcon Electrical and Control",
+"url": "http://falconelectrical.ca/"
+},
+{
+"id": "overture-0186064c-f6b5-45fa-9fb5-da75588fda22",
+"db": [],
+"site": [],
+"err": true,
+"set": "CA-directory",
+"name": "Alabrar Muslim Association (Masjid Alabrar)",
+"url": "http://www.alabrar.ca/"
+},
+{
+"id": "overture-89e7541d-913e-4a83-9726-59177c558809",
+"db": [],
+"site": [],
+"err": false,
+"set": "CA-directory",
+"name": "Centre Communautaire Musulman de Drummondville",
+"url": "https://ccmdrummond.com/"
+},
+{
+"id": "overture-945fb07f-6a41-4c38-ba6c-2246af5e7a87",
+"db": [],
+"site": [],
+"err": false,
+"set": "CA-directory",
+"name": "Jerrahi Order of Canada",
+"url": "https://jerrahi.ca"
+},
+{
+"id": "overture-74b3458b-1194-46e3-a2e8-d391258f87e0",
+"db": [],
+"site": [
+"13:30"
+],
+"err": false,
+"set": "CA-directory",
+"name": "Masjid Al-Ghafoor",
+"url": "https://al-ghafoor.com/"
+},
+{
+"id": "osm-way-129445111",
+"db": [],
+"site": [],
+"err": true,
+"set": "CA-directory",
+"name": "Islamic Centre of Southwest Ontario",
+"url": "https://islamiccentre.ca/"
+},
+{
+"id": "overture-0c38ed1c-9f36-4834-8e21-b571359205b7",
+"db": [],
+"site": [],
+"err": false,
+"set": "CA-directory",
+"name": "Ilm Institute of LaSalle - Masjid",
+"url": "http://www.ilminstitutelasalle.ca/"
+},
+{
+"id": "overture-8891eae9-6053-4441-a739-53f72ec8263d",
+"db": [],
+"site": [],
+"err": false,
+"set": "CA-directory",
+"name": "Calgary Islamic Centre",
+"url": "https://whatsapp.com/channel/0029Vb7FL7VKAwEukYoe4c2U"
+},
+{
+"id": "overture-e62bfeb2-e41c-48fa-8a8c-bc3c8ff5f2e2",
+"db": [],
+"site": [],
+"err": false,
+"set": "CA-directory",
+"name": "Talimul Islam Masjid",
+"url": "http://www.talimulislam.ca"
+},
+{
+"id": "overture-d9bc6ce4-ed05-49f1-b677-1ab8625dcca4",
+"db": [],
+"site": [
+"13:00",
+"14:15"
+],
+"err": false,
+"set": "CA-directory",
+"name": "Darul Khair Islamic Centre",
+"url": "http://www.darulkhairislamiccenter.com"
+},
+{
+"id": "overture-3bb37f49-8003-4e20-b851-7130d8a63689",
+"db": [],
+"site": [],
+"err": false,
+"set": "CA-directory",
+"name": "Islamic Society Of Ajax",
+"url": "http://www.pagesjaunes.ca/goframe/8157533?http%3A%2F%2Fajaxmasjid.ca"
+},
+{
+"id": "overture-9c7d405e-3f03-4e75-878c-a42552dc4f2f",
+"db": [],
+"site": [
+"13:30",
+"13:45",
+"14:00"
+],
+"err": false,
+"set": "CA-directory",
+"name": "Spruce Grove Mussallah",
+"url": "https://www.canva.com/design/DAEaXJ_NlNI/BBe_dLFk8ztAubZ42pQbYQ/view?website#4"
+},
+{
+"id": "osm-way-456253899",
+"db": [
+"13:00",
+"14:15"
+],
+"site": [
+"13:00",
+"14:15"
+],
+"err": false,
+"set": "CA-directory",
+"name": "Richmond Jamea Masjid",
+"url": "https://org.thebcma.com/richmond"
+},
+{
+"id": "overture-2751dfc6-9da7-4fd4-aa07-bf6516f9152f",
+"db": [],
+"site": [],
+"err": false,
+"set": "CA-directory",
+"name": "Chilliwack Islamic Center",
+"url": "http://www.thebcma.com/"
+},
+{
+"id": "overture-57f07540-1e3d-44fd-a7df-0fe685483285",
+"db": [],
+"site": [],
+"err": false,
+"set": "CA-directory",
+"name": "Mosque Of Chateauguay",
+"url": "http://mosqueechateauguay.ca/"
+},
+{
+"id": "overture-c00d9962-1a0f-428c-a7db-8b0cd54f1375",
+"db": [],
+"site": [],
+"err": false,
+"set": "CA-directory",
+"name": "Nigerian Canadian Muslim Association",
+"url": "http://www.nigeriancanadianmuslim.com"
+},
+{
+"id": "overture-0b9d17f0-646d-4f15-b7dc-5199b158b798",
+"db": [],
+"site": [
+"13:30"
+],
+"err": false,
+"set": "CA-directory",
+"name": "Guildford Islamic Cultural Center",
+"url": "https://giccmasjid.org/"
+},
+{
+"id": "osm-node-4944717503",
+"db": [
+"13:00"
+],
+"site": [
+"13:00"
+],
+"err": false,
+"set": "timed",
+"name": "Memphis Islamic Center",
+"url": "https://www.micmemphis.org/"
+},
+{
+"id": "overture-bae2c143-a7d7-48d1-85e6-826d4df78bbf",
+"db": [
+"13:05"
+],
+"site": [
+"13:05"
+],
+"err": false,
+"set": "timed",
+"name": "Horsell Islamic Centre",
+"url": "https://horsellislamiccentre.org.uk/"
+},
+{
+"id": "overture-be66fa6a-0056-4341-933c-63dc16854326",
+"db": [
+"13:30"
+],
+"site": [
+"13:30",
+"13:00"
+],
+"err": false,
+"set": "timed",
+"name": "Masjid Bilal Of Syracuse",
+"url": "https://masjidbilalsyr.org/"
+},
+{
+"id": "overture-821f1b80-f0e7-43bf-ab61-bfee29df03e5",
+"db": [],
+"site": [],
+"err": false,
+"set": "CA-directory",
+"name": "Centre Faizan-E-Madina",
+"url": "https://www.dawateislami.net"
+},
+{
+"id": "osm-node-14218340798",
+"db": [],
+"site": [],
+"err": false,
+"set": "CA-directory",
+"name": "Ummah Masjid and Community Center of Antigonish",
+"url": "https://antigonish.ummahmasjid.ca/"
+},
+{
+"id": "overture-28cd9b9b-3d9b-4981-8244-bfb9361b5821",
+"db": [
+"13:15"
+],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Muslim Cultural Institute Madni Masjid",
+"url": "http://madanimasjid.dk/"
+},
+{
+"id": "osm-way-369555538",
+"db": [
+"13:15"
+],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Portobello Masjid",
+"url": "https://portobello.go2masjid.website/"
+},
+{
+"id": "overture-726654f9-6e8e-4612-aa0b-969c9dc3b5e6",
+"db": [
+"13:00"
+],
+"site": [
+"13:45",
+"13:00"
+],
+"err": false,
+"set": "timed",
+"name": "Islamic Center of Baton Rouge",
+"url": "https://icbrsite.org/"
+},
+{
+"id": "wikidata-q6082624",
+"db": [
+"12:00",
+"13:00"
+],
+"site": [
+"12:00",
+"13:00"
+],
+"err": false,
+"set": "timed",
+"name": "Islamic Society of Greater Lowell",
+"url": "https://isgl.org/"
+},
+{
+"id": "overture-1a1b6489-49b0-40a4-999f-c1b9d8f173db",
+"db": [],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Nida-Ul Islam Center",
+"url": "https://nidaulislam.org/"
+},
+{
+"id": "osm-way-1082213154",
+"db": [
+"13:30"
+],
+"site": [
+"13:30"
+],
+"err": false,
+"set": "timed",
+"name": "Mecca Center",
+"url": "https://meccacenter.org/"
+},
+{
+"id": "osm-way-248919285",
+"db": [
+"13:10"
+],
+"site": [
+"13:10",
+"15:45"
+],
+"err": false,
+"set": "timed",
+"name": "MAS Youth Center",
+"url": "https://masyc.org/"
+},
+{
+"id": "osm-way-1328293431",
+"db": [
+"13:30"
+],
+"site": [
+"13:30",
+"13:00"
+],
+"err": false,
+"set": "timed",
+"name": "Islamic Center of Conejo Valley",
+"url": "https://iccv.org/"
+},
+{
+"id": "osm-way-59141030",
+"db": [],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Birmingham Central Mosque",
+"url": "https://centralmosque.org.uk/timetable"
+},
+{
+"id": "overture-c17f83ea-2343-49db-adf6-b968f3c5dfd5",
+"db": [
+"12:40",
+"13:40"
+],
+"site": [
+"12:40",
+"13:40"
+],
+"err": false,
+"set": "timed",
+"name": "Islamic Institute of Orange County",
+"url": "https://www.iioc.com/"
+},
+{
+"id": "osm-node-14142674191",
+"db": [
+"13:20"
+],
+"site": [
+"13:20"
+],
+"err": false,
+"set": "timed",
+"name": "Islamic Center of Pine Bluff",
+"url": "https://icpbmasjid.org/"
+},
+{
+"id": "osm-way-1022479016",
+"db": [
+"13:00"
+],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Peace Islamic Centre",
+"url": "https://nwia.org.uk/"
+},
+{
+"id": "osm-way-1484090739",
+"db": [],
+"site": [
+"12:30"
+],
+"err": false,
+"set": "timed",
+"name": "Milton Keynes Muslim Association",
+"url": "http://www.mkmuslims.org/"
+},
+{
+"id": "osm-way-564111404",
+"db": [
+"12:30"
+],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Masjid al Ameen",
+"url": "https://owma.org.uk/"
+},
+{
+"id": "osm-node-3247084973",
+"db": [
+"11:45",
+"12:45",
+"13:30"
+],
+"site": [
+"11:45",
+"13:30",
+"12:45"
+],
+"err": false,
+"set": "timed",
+"name": "Al-Nehar Mosque & Education Centre",
+"url": "https://alneharmosque.com/"
+},
+{
+"id": "overture-891b26f1-7512-4b20-a8ff-66d64d8faa97",
+"db": [
+"12:00",
+"12:45",
+"13:30"
+],
+"site": [
+"12:00",
+"12:45",
+"13:30",
+"13:10",
+"13:15"
+],
+"err": false,
+"set": "timed",
+"name": "Masjid Al-Huda",
+"url": "https://alhudamke.org/"
+},
+{
+"id": "osm-way-289380714",
+"db": [
+"12:00",
+"13:00"
+],
+"site": [
+"12:00",
+"13:00"
+],
+"err": false,
+"set": "timed",
+"name": "Samaha Islamic Center",
+"url": "https://www.samahaislamiccenter.org/"
+},
+{
+"id": "osm-node-13964130501",
+"db": [
+"13:00"
+],
+"site": [
+"13:00"
+],
+"err": false,
+"set": "timed",
+"name": "Islamic Center of Rome",
+"url": "https://www.romeislam.us/main/"
+},
+{
+"id": "osm-way-1302641979",
+"db": [
+"12:00",
+"12:30",
+"13:00",
+"13:30"
+],
+"site": [
+"12:30",
+"13:00",
+"12:00",
+"13:30",
+"13:50"
+],
+"err": false,
+"set": "timed",
+"name": "Islamic Center of Eastside",
+"url": "https://www.eastsidemosque.com/"
+},
+{
+"id": "osm-way-146660989",
+"db": [
+"12:30",
+"13:45"
+],
+"site": [
+"13:45",
+"15:00"
+],
+"err": false,
+"set": "timed",
+"name": "Mosque",
+"url": "https://taqwa.net/"
+},
+{
+"id": "overture-39b29f6a-5223-4b56-8568-0ff27e7c3099",
+"db": [
+"13:10"
+],
+"site": [
+"13:10"
+],
+"err": false,
+"set": "timed",
+"name": "ISCCH",
+"url": "https://iscch.org/"
+},
+{
+"id": "osm-way-1155251245",
+"db": [
+"12:30",
+"13:45"
+],
+"site": [
+"12:30",
+"13:45"
+],
+"err": false,
+"set": "timed",
+"name": "Islamic Foundation of Lincoln",
+"url": "https://ifol.org/"
+},
+{
+"id": "osm-way-723020654",
+"db": [],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Islamic Center of Maryland",
+"url": "https://icomd.org/"
+},
+{
+"id": "overture-5aa3b38d-6f39-4a2e-acff-cc1915f1403a",
+"db": [],
+"site": [
+"13:25",
+"14:00",
+"12:25"
+],
+"err": false,
+"set": "timed",
+"name": "Islamic Center of Seattle",
+"url": "https://islamiccenterofseattle.org/"
+},
+{
+"id": "osm-way-405292731",
+"db": [
+"13:00"
+],
+"site": [
+"13:00"
+],
+"err": false,
+"set": "timed",
+"name": "Masjid Umar",
+"url": "https://masjid-umar.org/"
+},
+{
+"id": "overture-53daf1d0-b4db-4442-a972-795219e751a4",
+"db": [],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Masjidul Bayaan",
+"url": "https://ummahx.org/prayer-spaces"
+},
+{
+"id": "osm-way-164626137",
+"db": [
+"12:50"
+],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "St Albans Islamic Centre",
+"url": "https://icsta.org.uk/"
+},
+{
+"id": "overture-a54573cd-34e3-4c77-8a45-38458acf1837",
+"db": [
+"12:15",
+"12:30",
+"13:00",
+"13:15"
+],
+"site": [
+"12:15",
+"12:30",
+"13:00",
+"13:15",
+"14:00"
+],
+"err": false,
+"set": "timed",
+"name": "Maidstone Mosque",
+"url": "https://maidstonemosque.com/"
+},
+{
+"id": "osm-way-461767650",
+"db": [],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Leicester Central Mosque",
+"url": "https://www.islamiccentre.org/"
+},
+{
+"id": "overture-53d03735-2cb6-4b8f-b85b-8128784dfa23",
+"db": [],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "1881 Mickleham Musalla",
+"url": "https://ouryouthcenter.com.au/"
+},
+{
+"id": "overture-17f92564-b6d4-4f07-832d-c0f42b9049e4",
+"db": [],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Smethwick Jamia Mosque",
+"url": "http://smethwickjamiamosque.co.uk/"
+},
+{
+"id": "overture-3a4c5b37-41af-4be2-b538-7f58e0beb009",
+"db": [
+"13:15"
+],
+"site": [
+"13:15"
+],
+"err": false,
+"set": "timed",
+"name": "agbrigg central mosque",
+"url": "https://masjidzakariya.co.uk/"
+},
+{
+"id": "osm-way-71020311",
+"db": [
+"12:20",
+"13:15"
+],
+"site": [
+"12:20",
+"13:15"
+],
+"err": false,
+"set": "timed",
+"name": "IQRA Academy",
+"url": "https://www.iqraacademy.org/"
+},
+{
+"id": "overture-09b6b6fe-ef4c-455b-8a2a-8b5ce6ef733b",
+"db": [
+"13:45",
+"14:15"
+],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Ink Foundation",
+"url": "https://inkfoundation.us/"
+},
+{
+"id": "overture-6cda1d5c-2056-418d-bd37-a1097cf06c5a",
+"db": [],
+"site": [
+"12:00",
+"13:00"
+],
+"err": false,
+"set": "timed",
+"name": "Salahadeen Center",
+"url": "https://www.scntn.org/"
+},
+{
+"id": "osm-way-235232726",
+"db": [
+"12:00",
+"13:00"
+],
+"site": [
+"12:00",
+"13:00"
+],
+"err": false,
+"set": "timed",
+"name": "Idris Mosque",
+"url": "https://www.idrismosque.com/"
+},
+{
+"id": "osm-way-1074587313",
+"db": [],
+"site": [
+"12:30",
+"13:30"
+],
+"err": false,
+"set": "timed",
+"name": "Islamic Center of Laveen",
+"url": "https://www.islamiccenteroflaveen.org/"
+},
+{
+"id": "overture-9d1a7acc-ef89-4778-bed4-2eab7399be0c",
+"db": [],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Baitul Mukarram Masjid - Islamic Center & Mosque In Danbury, Connecticut",
+"url": "https://www.bmmasjid.org/"
+},
+{
+"id": "osm-way-1124026408",
+"db": [
+"12:25",
+"13:00"
+],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Palmers Green Mosque",
+"url": "https://mcec.org.uk/"
+},
+{
+"id": "osm-node-12228560668",
+"db": [
+"13:30"
+],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Alkhair Islamic Society of RGV",
+"url": "https://us.mohid.co/tx/txrgn/alkhair"
+},
+{
+"id": "overture-790b3259-9938-46f1-992f-b73327f44f10",
+"db": [
+"12:30",
+"13:30"
+],
+"site": [],
+"err": false,
+"set": "timed",
+"name": "Islamic Society of Framingham",
+"url": "https://isframingham.org/"
+}
+]

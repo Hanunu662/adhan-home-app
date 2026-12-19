@@ -1,0 +1,41 @@
+name: Commons audio search (public runner)
+
+# Looks for freely licensed recordings of people on Wikimedia Commons (the 99 Names, the salawat phrase).
+# Results: results/commons/ on this branch. Nothing here is published in the app by itself.
+on:
+  workflow_dispatch:
+  push:
+    branches: [quran-recheck]
+    paths:
+      - .github/workflows/commons-audio.yml
+      - scripts/commons/**
+
+permissions:
+  contents: write
+
+concurrency:
+  group: commons-audio-${{ github.sha }}
+  cancel-in-progress: true
+
+jobs:
+  search:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: sudo apt-get update -q && sudo apt-get install -y -q ffmpeg >/dev/null
+      - run: python3 scripts/commons/search.py
+      - name: Durations and loudness
+        run: |
+          cd results/commons/files 2>/dev/null || exit 0
+          for f in *; do d=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$f"); echo "$f|$d"; done > ../durations.txt
+      - name: Save results
+        if: always()
+        run: |
+          git config user.name "adhan-home-bot"
+          git config user.email "adhan-home-bot@users.noreply.github.com"
+          git add results/commons && git commit -q -m "Commons audio search results" || exit 0
+          for i in 1 2 3 4 5 6 7 8; do git pull --rebase -q origin "${GITHUB_REF_NAME}" && git push -q origin "HEAD:${GITHUB_REF_NAME}" && break; sleep $((RANDOM % 10 + 5)); done

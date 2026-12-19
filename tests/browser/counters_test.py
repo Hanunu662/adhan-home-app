@@ -15,7 +15,7 @@ DAY = datetime.now(ZoneInfo('America/Toronto')).date().isoformat()
 
 
 async def saved(pg):
-    return await pg.evaluate("JSON.parse(localStorage.getItem('adhan-home/settings/v1'))")
+    return await pg.evaluate("JSON.parse(localStorage.getItem(location.pathname.includes('/staging/') ? 'adhan-home/settings/v1/staging' : 'adhan-home/settings/v1'))")
 
 
 async def main():

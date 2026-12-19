@@ -24,9 +24,10 @@ async def alq(route, req):
 
 ROUTES = QURAN_ROUTES + [('https://api.alquran.cloud/**', alq)]
 
-# Every 60 ms: how many sound files are playing at once (overlap), and a log of which.
+# Every 60 ms: how many sound files are playing at once (overlap), and a log of which. The muted moment of silence a
+# player plays on a tap to be allowed to play later (lib/webAudioReuse) isn't a sound, so it isn't counted.
 WATCH = """(() => { window.__most = 0; window.__overlaps = [];
-  setInterval(() => { const on = (window.__media || []).filter(a => !a.paused && !a.ended && a.currentTime > 0.02 && a.currentTime < (a.duration || 9) - 0.02);
+  setInterval(() => { const on = (window.__media || []).filter(a => !a.paused && !a.ended && !a.muted && !/^data:/.test(a.currentSrc || a.src) && a.currentTime > 0.02 && a.currentTime < (a.duration || 9) - 0.02);
     window.__most = Math.max(window.__most, on.length); if (on.length > 1) window.__overlaps.push(on.map(a => (a.currentSrc || a.src).split('/').slice(-2).join('/'))); }, 60); })()"""
 
 

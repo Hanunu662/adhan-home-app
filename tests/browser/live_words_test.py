@@ -35,6 +35,14 @@ async def main():
     async with browser() as b:
         # Verse 1 in the stand-in text is three words, كَلِمَةٌ كَلِمَةٌ كَلِمَةٌ.
         pg = await practise(b, 'كلمة كلمة كلمة')
+        if os.environ.get('BROWSER') == 'webkit':
+            # Safari's engine: live following isn't offered (its recogniser doesn't keep up); record-then-check is.
+            t = await text(pg)
+            add('WebKit: record-then-check instead of live', await pg.get_by_role('button', name='Recite it now').count() == 0 and 'Now you recite it' in t, t[-300:])
+            for k, v in res.items():
+                print(('PASS ' if v is True else 'FAIL ') + k + ('' if v is True else f'  -> {v}'))
+            print(f"live_words: {sum(v is True for v in res.values())}/{len(res)} passed")
+            return
         add('live: Recite it now button', await pg.get_by_role('button', name='Recite it now').count() == 1)
         await pg.get_by_role('button', name='Recite it now').click()
         await pg.wait_for_timeout(1500)

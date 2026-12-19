@@ -1,0 +1,285 @@
+[
+ {
+  "id": "tasbih-subhanallah",
+  "title": "SubhanAllah (tasbih voice)",
+  "source": "",
+  "arabic": "سُبْحَانَ اللَّهِ",
+  "candidates": [
+   "Hisn 2",
+   "Hisn 31",
+   "Hisn 69",
+   "Hisn 91",
+   "Hisn 94",
+   "Hisn 106",
+   "Hisn 254",
+   "Hisn 256",
+   "Hisn 257",
+   "Hisn 259",
+   "Hisn 261",
+   "Hisn 262",
+   "Hisn 265"
+  ],
+  "kept": {
+   "hisn": "91",
+   "url": "audio/opendua-trim/tasbih-subhanallah.mp3",
+   "secs": 1.6,
+   "from": 0.0,
+   "to": 1.59,
+   "original": "https://audio.opendua.org/hisn/v0.0.3/OD-091.mp3"
+  },
+  "tries": [
+   {
+    "hisn": "91",
+    "from": 0.0,
+    "to": 1.59,
+    "letters": 1.0,
+    "end": true,
+    "extra": 0.0,
+    "heard": "سبحان الله",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "id": "tasbih-alhamdulillah",
+  "title": "Alhamdulillah (tasbih voice)",
+  "source": "",
+  "arabic": "الْحَمْدُ لِلَّهِ",
+  "candidates": [
+   "Hisn 1",
+   "Hisn 2",
+   "Hisn 3",
+   "Hisn 5",
+   "Hisn 31",
+   "Hisn 69",
+   "Hisn 77",
+   "Hisn 106",
+   "Hisn 108",
+   "Hisn 180",
+   "Hisn 181",
+   "Hisn 194",
+   "Hisn 206",
+   "Hisn 218",
+   "Hisn 257",
+   "Hisn 261",
+   "Hisn 262",
+   "Hisn 265"
+  ],
+  "kept": {
+   "hisn": "106",
+   "url": "audio/opendua-trim/tasbih-alhamdulillah.mp3",
+   "secs": 5.1,
+   "from": 1.05,
+   "to": 6.19,
+   "original": "https://audio.opendua.org/hisn/v0.0.3/OD-106.mp3"
+  },
+  "tries": [
+   {
+    "hisn": "106",
+    "from": 1.05,
+    "to": 6.19,
+    "letters": 1.0,
+    "end": true,
+    "extra": 0.125,
+    "heard": "والحمد لله",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "id": "tasbih-allahuakbar",
+  "title": "Allahu Akbar (tasbih voice)",
+  "source": "",
+  "arabic": "اللَّهُ أَكْبَرُ",
+  "candidates": [
+   "Hisn 2",
+   "Hisn 31",
+   "Hisn 69",
+   "Hisn 106",
+   "Hisn 130",
+   "Hisn 152",
+   "Hisn 175",
+   "Hisn 206",
+   "Hisn 207",
+   "Hisn 236",
+   "Hisn 246",
+   "Hisn 257",
+   "Hisn 261",
+   "Hisn 262",
+   "Hisn 265"
+  ],
+  "kept": {
+   "hisn": "236",
+   "url": "audio/opendua-trim/tasbih-allahuakbar.mp3",
+   "secs": 3.3,
+   "from": 6.11,
+   "to": 9.41,
+   "original": "https://audio.opendua.org/hisn/v0.0.3/OD-236-2.mp3"
+  },
+  "tries": [
+   {
+    "hisn": "236",
+    "from": 6.11,
+    "to": 9.41,
+    "letters": 1.0,
+    "end": true,
+    "extra": 0.0,
+    "heard": "الله اكبر",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "id": "tasbih-lailaha",
+  "title": "La ilaha illallah (tasbih voice)",
+  "source": "",
+  "arabic": "لَا إِلَٰهَ إِلَّا اللَّهُ",
+  "candidates": [
+   "Hisn 2",
+   "Hisn 13",
+   "Hisn 23",
+   "Hisn 52",
+   "Hisn 67",
+   "Hisn 68",
+   "Hisn 69",
+   "Hisn 72",
+   "Hisn 77",
+   "Hisn 92",
+   "Hisn 93",
+   "Hisn 112",
+   "Hisn 122",
+   "Hisn 151",
+   "Hisn 152",
+   "Hisn 209",
+   "Hisn 217",
+   "Hisn 236",
+   "Hisn 236",
+   "Hisn 237",
+   "Hisn 255",
+   "Hisn 257",
+   "Hisn 261",
+   "Hisn 262",
+   "Hisn 265"
+  ],
+  "kept": {
+   "hisn": "236",
+   "url": "audio/opendua-trim/tasbih-lailaha.mp3",
+   "secs": 4.2,
+   "from": 0.0,
+   "to": 4.21,
+   "original": "https://audio.opendua.org/hisn/v0.0.3/OD-236-2.mp3"
+  },
+  "tries": [
+   {
+    "hisn": "236",
+    "from": 0.0,
+    "to": 4.21,
+    "letters": 1.0,
+    "end": true,
+    "extra": 0.0,
+    "heard": "لا اله الا الله",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "id": "tasbih-astaghfirullah",
+  "title": "Astaghfirullah (tasbih voice)",
+  "source": "",
+  "arabic": "أَسْتَغْفِرُ اللَّهَ",
+  "candidates": [
+   "Hisn 66",
+   "Hisn 96",
+   "Hisn 250"
+  ],
+  "kept": {
+   "hisn": "96",
+   "url": "audio/opendua-trim/tasbih-astaghfirullah.mp3",
+   "secs": 2.0,
+   "from": 0.0,
+   "to": 1.99,
+   "original": "https://audio.opendua.org/hisn/v0.0.3/OD-096.mp3"
+  },
+  "tries": [
+   {
+    "hisn": "96",
+    "from": 0.0,
+    "to": 1.99,
+    "letters": 1.0,
+    "end": true,
+    "extra": 0.0,
+    "heard": "استغفر الله",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "id": "tasbih-subhanallahwabihamdihi",
+  "title": "SubhanAllahi wa bihamdihi (tasbih voice)",
+  "source": "",
+  "arabic": "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ",
+  "candidates": [
+   "Hisn 94",
+   "Hisn 256"
+  ],
+  "kept": {
+   "hisn": "256",
+   "url": "audio/opendua-trim/tasbih-subhanallahwabihamdihi.mp3",
+   "secs": 3.2,
+   "from": 0.0,
+   "to": 3.23,
+   "original": "https://audio.opendua.org/hisn/v0.0.3/OD-256.mp3"
+  },
+  "tries": [
+   {
+    "hisn": "256",
+    "from": 0.0,
+    "to": 3.23,
+    "letters": 1.0,
+    "end": true,
+    "extra": 0.0,
+    "heard": "سبحان الله وبحمده",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "id": "tasbih-lahawla",
+  "title": "La hawla wa la quwwata illa billah (tasbih voice)",
+  "source": "",
+  "arabic": "لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ",
+  "candidates": [
+   "Hisn 2",
+   "Hisn 16",
+   "Hisn 68",
+   "Hisn 152",
+   "Hisn 262",
+   "Hisn 265"
+  ],
+  "kept": null,
+  "tries": [
+   {
+    "hisn": "16",
+    "error": "could not find where the words start and end"
+   },
+   {
+    "hisn": "265",
+    "error": "could not find where the words start and end"
+   },
+   {
+    "hisn": "262",
+    "from": 23.43,
+    "to": 28.93,
+    "letters": 1.0,
+    "end": true,
+    "extra": 0.316,
+    "heard": "لا حول ولا قوه الا بالله العظيم",
+    "ok": false
+   },
+   {
+    "hisn": "152",
+    "error": "could not find where the words start and end"
+   }
+  ]
+ }
+]

@@ -4,14 +4,14 @@
  "list: duas to count": true,
  "opens tasbih after salah": true,
  "after 34: SubhanAllah done, now Alhamdulillah 1/33": true,
- "saved for today": false,
+ "saved for today": true,
  "picture says how far": true,
- "stops at 100 (33 + 33 + 34)": false,
+ "stops at 100 (33 + 33 + 34)": true,
  "source shown": true,
- "start again": false,
+ "start again": true,
  "video: not offered where the browser can't record": true,
  "salawat: source and virtue": true,
- "salawat: goal changes": false,
+ "salawat: goal changes": true,
  "dua: Count it opens its counter": true,
  "dua: its words and source": true,
  "Home: the counter card": true,
@@ -22,5 +22,5 @@
  "Explore: one entry, not two": true,
  "no page errors": true
 }
-Counters with a picture: 18/22 passed; FAILED: ['saved for today', 'stops at 100 (33 + 33 + 34)', 'start again', 'salawat: goal changes']
-exit 1
+Counters with a picture: 22/22 passed
+exit 0

@@ -1,20 +1,44 @@
-Ar-الجبار.oga|1.152000
-Ar-الرحمن.oga|1.404000
-Ar-السلام.oga|1.296000
-Ar-القدوس.oga|1.188000
-Ar-المؤمن.oga|1.224000
-Ar-المتكبر.oga|1.296000
-Ar-الملك.oga|1.008000
-Ar-المهيمن.oga|1.368000
-LL-Q13955 (ara)-Fjmustak-رحمن.wav|1.002667
-LL-Q13955 (ara)-Fjmustak-صلى الله عليه وسلم.wav|2.058667
-LL-Q13955 (ara)-Nehaoua-السلام.wav|1.136000
-LL-Q13955 (ara)-Shahjina-سلام.wav|0.978667
-LL-Q13955 (ara)-Spotless Mind1988-م_ل_ك_.wav|2.162667
-LL-Q13955 (ara)-XANA000-الر__ح_يم_.wav|1.386667
-LL-Q13955 (ara)-XANA000-الر__حم_ـ_ن_.wav|1.381333
-LL-Q13955 (ara)-XANA000-م_ـ_ل_ك_.wav|1.242667
-LL-Q13955 (ara)-Zinou2go-السلام.wav|1.309333
-LL-Q13955 (ara)-Zinou2go-ق_د__و_س.wav|1.053333
-LL-Q13955 (ara)-Zinou2go-م_ل_ك.wav|0.626667
-LL-Q13955 (ara)-Zinou2go-م_ل_ك_.wav|0.968000
+Al-Rahman/01-ar-rahman.ogg|3.030204
+Al-Wahid/66-al-wahid.ogg|3.030204
+Arabic_pronunciation_of_names_of_God_in_Islam/01-ar-rahman.ogg|3.030204
+Arabic_pronunciation_of_names_of_God_in_Islam/02-ar-rahim.ogg|3.030204
+Arabic_pronunciation_of_names_of_God_in_Islam/03-al-malik.ogg|3.030204
+Arabic_pronunciation_of_names_of_God_in_Islam/04-al-quddus.ogg|3.030204
+Arabic_pronunciation_of_names_of_God_in_Islam/05-as-salam.ogg|3.030204
+Arabic_pronunciation_of_names_of_God_in_Islam/06-al-mumin.ogg|3.030204
+Arabic_pronunciation_of_names_of_God_in_Islam/07-al-muhaymin.ogg|3.030204
+Arabic_pronunciation_of_names_of_God_in_Islam/08-al-aziz.ogg|3.030204
+Arabic_pronunciation_of_names_of_God_in_Islam/09-al-jabbar.ogg|3.030204
+Arabic_pronunciation_of_names_of_God_in_Islam/10-al-mutakabbir.ogg|3.030204
+Arabic_pronunciation_of_names_of_God_in_Islam/11-al-khaliq.ogg|3.030204
+Arabic_pronunciation_of_names_of_God_in_Islam/12-al-bari.ogg|3.030204
+Arabic_pronunciation_of_names_of_God_in_Islam/13-al-musawwir.ogg|3.030204
+Arabic_pronunciation_of_names_of_God_in_Islam/14-al-ghaffar.ogg|3.030204
+Arabic_pronunciation_of_names_of_God_in_Islam/15-al-qahhar.ogg|3.030204
+Arabic_pronunciation_of_names_of_God_in_Islam/16-al-wahhab.ogg|3.030204
+Arabic_pronunciation_of_names_of_God_in_Islam/17-ar-razzaq.ogg|3.030204
+Arabic_pronunciation_of_names_of_God_in_Islam/18-al-fattah.ogg|3.030204
+Arabic_pronunciation_of_names_of_God_in_Islam/19-al-alim.ogg|3.030204
+Arabic_pronunciation_of_names_of_God_in_Islam/20-al-qabid.ogg|3.030204
+Arabic_pronunciation_of_names_of_God_in_Islam/21-al-basit.ogg|3.030204
+Arabic_pronunciation_of_names_of_God_in_Islam/23-ar-rafi.ogg|3.030204
+Arabic_pronunciation_of_names_of_God_in_Islam/26-as-sami.ogg|3.030204
+Arabic_pronunciation_of_names_of_God_in_Islam/29-al-adl.ogg|3.030204
+Arabic_pronunciation_of_names_of_God_in_Islam/32-al-halim.ogg|3.030204
+Arabic_pronunciation_of_names_of_God_in_Islam/37 al-kabir.ogg|3.018209
+Arabic_pronunciation_of_names_of_God_in_Islam/38-al-hafiz.ogg|3.018209
+Arabic_pronunciation_of_names_of_God_in_Islam/39-al-muqit.ogg|3.030204
+Arabic_pronunciation_of_names_of_God_in_Islam/40-al-hasib.ogg|3.030204
+Arabic_pronunciation_of_names_of_God_in_Islam/45-al-wasi.ogg|3.030204
+Arabic_pronunciation_of_names_of_God_in_Islam/46-al-hakim.ogg|3.030204
+Arabic_pronunciation_of_names_of_God_in_Islam/47-al-wadud.ogg|3.030204
+Arabic_pronunciation_of_names_of_God_in_Islam/49 al-baith.ogg|3.030204
+Arabic_pronunciation_of_names_of_God_in_Islam/58-al-mubdi.ogg|3.030204
+Arabic_pronunciation_of_names_of_God_in_Islam/59-al-muid.ogg|3.030204
+Arabic_pronunciation_of_names_of_God_in_Islam/61-al-mumit.ogg|3.030204
+Arabic_pronunciation_of_names_of_God_in_Islam/62-al-hayy.ogg|3.030204
+Arabic_pronunciation_of_names_of_God_in_Islam/64-al-wajid.ogg|3.030204
+Arabic_pronunciation_of_names_of_God_in_Islam/65-al-majid.ogg|3.030204
+Arabic_pronunciation_of_names_of_God_in_Islam/66-al-wahid.ogg|3.030204
+Arabic_pronunciation_of_names_of_God_in_Islam/73-al-awwal.ogg|3.030204
+Arabic_pronunciation_of_names_of_God_in_Islam/82-al-afuw.ogg|3.030204

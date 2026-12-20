@@ -1,6 +1,6 @@
 # Adhanest
 
-> A free Islamic companion app (web app, installable on a phone): prayer times and the adhan, the Quran with many reciters, word-by-word highlighting, tafsir and memorization, hadith collections, duas and dhikr, Arabic and 14 other languages, the Seerah, an Islamic library, mosques, halal food, events, Hajj and Umrah, and Ask Adhanest. Version 178.
+> A free Islamic companion app (web app, installable on a phone): prayer times and the adhan, the Quran with many reciters, word-by-word highlighting, tafsir and memorization, hadith collections, duas and dhikr, Arabic and 14 other languages, the Seerah, an Islamic library, mosques, halal food, events, Hajj and Umrah, and Ask Adhanest. Version 179.
 
 ## How to look at it
 

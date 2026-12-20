@@ -1,6 +1,6 @@
 # Adhanest
 
-> A free Islamic companion app (web app, installable on a phone): prayer times and the adhan, the Quran with many reciters, word-by-word highlighting, tafsir and memorization, hadith collections, duas and dhikr, Arabic and 14 other languages, the Seerah, an Islamic library, mosques, halal food, events, Hajj and Umrah, and Ask Adhanest. Version 178.
+> A free Islamic companion app (web app, installable on a phone): prayer times and the adhan, the Quran with many reciters, word-by-word highlighting, tafsir and memorization, hadith collections, duas and dhikr, Arabic and 14 other languages, the Seerah, an Islamic library, mosques, halal food, events, Hajj and Umrah, and Ask Adhanest. Version 179.
 
 ## How to look at it
 
@@ -243,7 +243,7 @@ Your progress, saved things, alerts and settings. Start: https://hanunu662.githu
 - Al-Adab al-Mufrad (الأدب المفرد), al-Bukhari: 1,322 hadith in 57 books; Arabic, each hadith links to its English on sunnah.com. https://hanunu662.github.io/adhan-home-app/classics/al-adab-al-mufrad
 - Ash-Shama’il al-Muhammadiyyah (الشمائل المحمدية), at-Tirmidhi: 402 hadith in 57 books; Arabic, each hadith links to its English on sunnah.com. https://hanunu662.github.io/adhan-home-app/classics/shamail-muhammadiyyah
 - Mishkat al-Masabih (مشكاة المصابيح), al-Khatib at-Tabrizi: 5,306 hadith in 29 books; Arabic, each hadith links to its English on sunnah.com. https://hanunu662.github.io/adhan-home-app/classics/mishkat-al-masabih
-- Musnad Ahmad (مسند أحمد), Ahmad ibn Hanbal: 25,904 hadith in 285 books; Arabic, each hadith links to its English on sunnah.com. https://hanunu662.github.io/adhan-home-app/classics/musnad-ahmad
+- Musnad Ahmad (مسند أحمد), Ahmad ibn Hanbal: 26,340 hadith in 285 books; Arabic, each hadith links to its English on sunnah.com. https://hanunu662.github.io/adhan-home-app/classics/musnad-ahmad
 - Sunan ad-Darimi (سنن الدارمي), ad-Darimi: 3,406 hadith in 24 books; Arabic, each hadith links to its English on sunnah.com. https://hanunu662.github.io/adhan-home-app/classics/sunan-ad-darimi
 - The Forty Hadith of an-Nawawi (الأربعون النووية), an-Nawawi: 42 hadith in 1 books; Arabic with English and Urdu. https://hanunu662.github.io/adhan-home-app/classics/forty-nawawi
 - Forty Hadith Qudsi (الأحاديث القدسية), Gathered from the hadith books: 40 hadith in 1 books; Arabic with English and Urdu. https://hanunu662.github.io/adhan-home-app/classics/forty-qudsi

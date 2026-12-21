@@ -21,6 +21,7 @@ Today: prayer times, your day, shortcuts. Start: https://hanunu662.github.io/adh
 - [Sleep mode](https://hanunu662.github.io/adhan-home-app/staging/sleep): Adhkar before sleeping, then Quran that fades out on a timer
 - [Wake for Fajr](https://hanunu662.github.io/adhan-home-app/staging/fajr-alarm): An alarm that moves with Fajr every day
 - [Ayah lock](https://hanunu662.github.io/adhan-home-app/staging/ayah-lock): Read an ayah before Instagram, TikTok or any app you choose
+- [Lock apps at prayer time](https://hanunu662.github.io/adhan-home-app/staging/app-lock): iPhone: open Instagram or TikTok after the adhan and see Time to pray first
 - [Dreams](https://hanunu662.github.io/adhan-home-app/staging/dreams): A private dream journal, the Sunnah after good and bad dreams, and al-Nabulsi’s meanings with the page
 - [Missed prayers](https://hanunu662.github.io/adhan-home-app/staging/qada): Keep count of prayers to make up (qada)
 - [Tasbih and counters](https://hanunu662.github.io/adhan-home-app/staging/counter): Count any dhikr with a target, or Salawat, after salah and duas with a picture

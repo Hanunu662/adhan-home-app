@@ -1,0 +1,53 @@
+name: Mosque website discovery
+
+# Finds mosque websites that the open map data doesn't list (data-pipeline/discover_websites.py): mosque-like domain
+# names from Common Crawl's public web graph, each home page opened once (robots.txt respected), and only the sites
+# that are plainly a mosque's own and talk about prayers kept, with their own map pin, postcode and phone. The
+# database matches them to mosques (Supabase function website-discover) and the timetable reader reads them.
+# Weekly, before the Sunday audit. Public repo, so the minutes are free.
+on:
+  workflow_dispatch:
+    inputs:
+      max_sites:
+        description: 'How many mosque-like domains to open at most'
+        default: '80000'
+  push:
+    branches: [main]
+    paths: ['data-pipeline/discover_websites.py', '.github/workflows/website-discovery.yml']
+  schedule:
+    - cron: '17 1 * * 6'   # Saturdays 01:17 UTC
+permissions:
+  contents: write
+concurrency:
+  group: website-discovery
+  cancel-in-progress: false
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Find and check mosque websites
+        run: python3 -u data-pipeline/discover_websites.py --out out/discovery --max-sites ${{ inputs.max_sites || '80000' }} --minutes 300
+      - name: Publish to the discovery-data branch
+        if: always()
+        run: |
+          test -f out/discovery/candidates.json || exit 0
+          cat > out/README.md <<'MD'
+          # Mosque websites found for Adhanest
+          discovery/candidates.json: mosque websites found through Common Crawl's public web graph that look like a
+          mosque's own site and mention prayer times, with the facts each site publishes about itself (its name, its map
+          pin, postcode and phone). Made by `.github/workflows/website-discovery.yml` on the main branch.
+          MD
+          cd out
+          git init -q -b discovery-data
+          git config user.name "adhan-home-data"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Mosque websites $(date -u +%Y-%m-%d)"
+          git push -q -f "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" discovery-data
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

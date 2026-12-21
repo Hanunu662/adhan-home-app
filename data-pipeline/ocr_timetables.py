@@ -21,6 +21,7 @@ import argparse, datetime, hashlib, io, json, pathlib, re, subprocess, sys, temp
 UA = 'AdhanestBot/1.0 (+https://hanunu662.github.io/adhan-home-app/; reads mosque timetables)'
 MAX_BYTES = 8 * 1024 * 1024
 PAGE_W = 612.0
+OCR_VERSION = 'reading v2: full-size copies, cleaned-up retries'
 robots = {}
 
 
@@ -49,31 +50,84 @@ def fetch(url):
     return data, kind
 
 
+def originals(url):
+    """The biggest copy of a picture the site itself offers, then the address as given. Pages often show a small
+    copy: WordPress's resized ones ("...-800x1067.png"), its image proxy's (i0.wp.com/...?resize=326,245) and
+    Squarespace's (?format=300w). Most of the pictures that gave almost no words were those small copies."""
+    u = urllib.parse.urlsplit(url)
+    path = re.sub(r'-\d{2,4}x\d{2,4}(?=\.(?:jpe?g|png|webp)$)', '', u.path, flags=re.I)
+    query = u.query
+    if re.fullmatch(r'i\d\.wp\.com', u.netloc):
+        query = ''
+    elif 'squarespace-cdn.com' in u.netloc:
+        query = 'format=2500w'
+    big = urllib.parse.urlunsplit((u.scheme, u.netloc, path, query, ''))
+    return [big, url] if big != url else [url]
+
+
 def images_of(data, kind, url, work):
-    """PNG files for each page: a PDF's first three pages at 200 dpi, or the picture itself (made larger if small)."""
+    """PNG files for each page: a PDF's first three pages at 300 dpi, or the picture itself (made larger if small)."""
     from PIL import Image
 
     if data[:4] == b'%PDF' or 'pdf' in kind or url.lower().split('?')[0].endswith('.pdf'):
         pdf = work / 'in.pdf'
         pdf.write_bytes(data)
-        subprocess.run(['pdftoppm', '-r', '200', '-f', '1', '-l', '3', '-png', str(pdf), str(work / 'p')], check=True, timeout=120)
+        subprocess.run(['pdftoppm', '-r', '300', '-f', '1', '-l', '3', '-png', str(pdf), str(work / 'p')], check=True, timeout=180)
         return sorted(work.glob('p*.png'))
     im = Image.open(io.BytesIO(data))
     im = im.convert('L')
-    if im.width < 1600:  # small text reads far better a little larger
-        f = 1600 / im.width
-        im = im.resize((1600, int(im.height * f)), Image.LANCZOS)
+    if im.width < 2400:  # small text reads far better larger (timetable digits are often only 10-12 px high)
+        f = min(2400 / im.width, 6000 / max(im.height, 1))
+        if f > 1:
+            im = im.resize((int(im.width * f), int(im.height * f)), Image.LANCZOS)
     out = work / 'p-1.png'
     im.save(out)
     return [out]
 
 
+PRAYER_WORD = re.compile(r'fajr|fajar|zuhr|zohr|dhuhr|duhr|asr|asar|maghrib|magrib|isha|esha', re.I)
+
+
+def cleaned(png, how):
+    """The same page made easier to read: stretched contrast and plain black on white (light text on a dark
+    background is turned round first)."""
+    from PIL import Image, ImageOps, ImageStat
+
+    im = ImageOps.autocontrast(Image.open(png).convert('L'), cutoff=1)
+    if ImageStat.Stat(im).mean[0] < 110:
+        im = ImageOps.invert(im)
+    if how == 'binary':
+        im = im.point(lambda p: 255 if p > 160 else 0)
+    out = png.with_name(png.stem + f'-{how}.png')
+    im.save(out)
+    return out
+
+
 def words_of(png):
+    """Tesseract's words with their boxes. When the first reading finds few words or no prayer names, the page is
+    read again cleaned up and as separate blocks, and the reading that finds the most prayer names (then words) is
+    kept. Words are only ever what Tesseract read; the timetable reader still checks every time."""
+    best = None
+    for how, psm in ((None, '6'), ('contrast', '6'), ('binary', '4'), ('contrast', '11')):
+        try:
+            img = png if how is None else cleaned(png, how)
+            words = tesseract_words(img, psm)
+        except Exception:
+            continue
+        score = (sum(1 for w in words if PRAYER_WORD.search(w['s'])), len(words))
+        if best is None or score > best[0]:
+            best = (score, words)
+        if score[0] >= 4 and score[1] >= 100:
+            break
+    return best[1] if best else []
+
+
+def tesseract_words(png, psm):
     """Tesseract's words with their boxes, scaled to a 612-wide page with y going up (as in a PDF)."""
     from PIL import Image
 
     W, H = Image.open(png).size
-    tsv = subprocess.run(['tesseract', str(png), 'stdout', '--psm', '6', '-l', 'eng', 'tsv'], capture_output=True, text=True, timeout=180).stdout
+    tsv = subprocess.run(['tesseract', str(png), 'stdout', '--psm', psm, '-l', 'eng', 'tsv'], capture_output=True, text=True, timeout=240).stdout
     k = PAGE_W / W
     out = []
     for row in tsv.splitlines()[1:]:
@@ -240,8 +294,11 @@ def main():
         render = item.get('kind') == 'render'
         if prev.exists():  # a picture read in the last 6 days is left (a changed one is read again next week); a page shown by a browser, daily
             try:
-                when = datetime.datetime.strptime(json.loads(prev.read_text())['read'], '%Y-%m-%dT%H:%M:%SZ').replace(tzinfo=datetime.timezone.utc)
-                if not (render and a.rerender) and datetime.datetime.now(datetime.timezone.utc) - when < (datetime.timedelta(hours=20) if render else datetime.timedelta(days=6)):
+                old = json.loads(prev.read_text())
+                when = datetime.datetime.strptime(old['read'], '%Y-%m-%dT%H:%M:%SZ').replace(tzinfo=datetime.timezone.utc)
+                # Pictures read before the better reading (full-size copies, cleaned-up retries) are read again once.
+                current = render or OCR_VERSION in str(old.get('engine', ''))
+                if current and not (render and a.rerender) and datetime.datetime.now(datetime.timezone.utc) - when < (datetime.timedelta(hours=20) if render else datetime.timedelta(days=6)):
                     continue
             except Exception:
                 pass
@@ -258,10 +315,19 @@ def main():
                 words, digest = render_words(browser, url)
                 pages, used = [{'words': words}], 'chromium (page as a browser shows it)'
             else:
-                data, kind = fetch(url)
+                data = kind = None
+                for cand in originals(url):
+                    if cand != url and not allowed(cand):
+                        continue
+                    try:
+                        data, kind = fetch(cand)
+                        break
+                    except Exception:
+                        if cand == url:
+                            raise
                 with tempfile.TemporaryDirectory() as t:
                     pages = [{'words': words_of(p)} for p in images_of(data, kind, url, pathlib.Path(t))]
-                digest, used = hashlib.sha256(data).hexdigest(), engine
+                digest, used = hashlib.sha256(data).hexdigest(), f'{engine} ({OCR_VERSION})'
             asked = None
             if item.get('refresh') and prev.exists():
                 try:

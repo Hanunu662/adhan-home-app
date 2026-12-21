@@ -1,0 +1,343 @@
+{
+ "provider": "overture",
+ "source": "Overture Maps Foundation, Places theme",
+ "release": "2026-12-16.0",
+ "category_field": "taxonomy.primary",
+ "licence": "Per dataset: CDLA Permissive 2.0 (Meta, Microsoft and others), Apache 2.0 (Foursquare), CC0 (AllThePlaces)",
+ "generated_at": "2026-12-21T17:17:07+00:00",
+ "min_confidence": 0.6,
+ "found": 97620,
+ "kept": 97620,
+ "countries": {
+  "ID": 37515,
+  "TR": 17116,
+  "MY": 11567,
+  "IN": 4839,
+  "US": 2917,
+  "SA": 2125,
+  "TH": 2046,
+  "EG": 1743,
+  "BD": 1620,
+  "PK": 1508,
+  "DE": 1505,
+  "GB": 1485,
+  "FR": 636,
+  "AE": 606,
+  "CA": 547,
+  "JO": 485,
+  "NG": 463,
+  "DZ": 444,
+  "NL": 380,
+  "AU": 354,
+  "MA": 310,
+  "PH": 299,
+  "BA": 289,
+  "ZA": 288,
+  "KW": 269,
+  "IQ": 265,
+  "TN": 235,
+  "LY": 234,
+  "LK": 209,
+  "MK": 194,
+  "BE": 192,
+  "OM": 186,
+  "AT": 183,
+  "LB": 178,
+  "IR": 173,
+  "JP": 154,
+  "CH": 141,
+  "QA": 138,
+  "CN": 128,
+  "BN": 126,
+  "KE": 125,
+  "RU": 125,
+  "BH": 121,
+  "ES": 113,
+  "XK": 113,
+  "AZ": 109,
+  "IT": 109,
+  "UZ": 101,
+  "SY": 93,
+  "SG": 92,
+  "SD": 91,
+  "AL": 87,
+  "CI": 87,
+  "BR": 85,
+  "DK": 83,
+  "PS": 82,
+  "SE": 81,
+  "BG": 74,
+  "IL": 73,
+  "NZ": 73,
+  "CY": 68,
+  "TZ": 65,
+  "KR": 62,
+  "KZ": 59,
+  "GR": 59,
+  "NO": 58,
+  "GH": 57,
+  "MV": 52,
+  "MU": 52,
+  "SO": 47,
+  "SN": 47,
+  "TT": 41,
+  "IE": 41,
+  "RS": 41,
+  "UA": 36,
+  "RO": 35,
+  "ME": 33,
+  "UG": 32,
+  "MX": 26,
+  "HK": 26,
+  "KH": 24,
+  "TW": 24,
+  "VN": 23,
+  "CM": 22,
+  "GN": 21,
+  "FI": 21,
+  "NP": 21,
+  "PT": 21,
+  "MZ": 18,
+  "YE": 18,
+  "MM": 18,
+  "SR": 17,
+  "ML": 16,
+  "FJ": 14,
+  "AF": 14,
+  "ET": 13,
+  "BJ": 13,
+  "PL": 13,
+  "KG": 12,
+  "HR": 12,
+  "SL": 11,
+  "GE": 11,
+  "RE": 11,
+  "AR": 11,
+  "ZM": 10,
+  "CO": 9,
+  "HU": 9,
+  "PR": 9,
+  "XG": 9,
+  "CZ": 9,
+  "CL": 9,
+  "GY": 8,
+  "NE": 8,
+  "VE": 6,
+  "KM": 6,
+  "BF": 6,
+  "TM": 6,
+  "AM": 6,
+  "LU": 6,
+  "MW": 6,
+  "BO": 5,
+  "MG": 5,
+  "SI": 4,
+  "LR": 4,
+  "GA": 4,
+  "GT": 4,
+  "PA": 4,
+  "PE": 4,
+  "BI": 4,
+  "SV": 4,
+  "LT": 4,
+  "TL": 3,
+  "JM": 3,
+  "CR": 3,
+  "GM": 3,
+  "MR": 3,
+  "TG": 3,
+  "BB": 3,
+  "ZW": 3,
+  "SK": 3,
+  "GI": 3,
+  "PY": 3,
+  "GF": 3,
+  "IS": 3,
+  "TJ": 3,
+  "YT": 3,
+  "NA": 3,
+  "GW": 2,
+  "EE": 2,
+  "BW": 2,
+  "PG": 2,
+  "DO": 2,
+  "HN": 2,
+  "BM": 2,
+  "VI": 2,
+  "MT": 2,
+  "BY": 2,
+  "EC": 2,
+  "BS": 2,
+  "SZ": 2,
+  "CW": 2,
+  "LI": 2,
+  "LV": 2,
+  "NC": 2,
+  "MO": 2,
+  "LA": 2,
+  "DJ": 2,
+  "FO": 1,
+  "CX": 1,
+  "MQ": 1,
+  "CD": 1,
+  "TD": 1,
+  "CF": 1,
+  "MD": 1,
+  "BQ": 1,
+  "CG": 1,
+  "AO": 1,
+  "BZ": 1,
+  "AQ": 1,
+  "CU": 1,
+  "SC": 1,
+  "NI": 1,
+  "LS": 1,
+  "SX": 1,
+  "RW": 1,
+  "GU": 1
+ },
+ "datasets": {
+  "Overture": 97620,
+  "meta": 93307,
+  "Foursquare": 3858,
+  "Overture-signals": 2423,
+  "BrightQuery": 420,
+  "Microsoft": 109,
+  "Uberall": 2,
+  "PinMeTo": 1
+ },
+ "files": [
+  {
+   "file": "overture_0001.json",
+   "rows": 3000
+  },
+  {
+   "file": "overture_0002.json",
+   "rows": 3000
+  },
+  {
+   "file": "overture_0003.json",
+   "rows": 3000
+  },
+  {
+   "file": "overture_0004.json",
+   "rows": 3000
+  },
+  {
+   "file": "overture_0005.json",
+   "rows": 3000
+  },
+  {
+   "file": "overture_0006.json",
+   "rows": 3000
+  },
+  {
+   "file": "overture_0007.json",
+   "rows": 3000
+  },
+  {
+   "file": "overture_0008.json",
+   "rows": 3000
+  },
+  {
+   "file": "overture_0009.json",
+   "rows": 3000
+  },
+  {
+   "file": "overture_0010.json",
+   "rows": 3000
+  },
+  {
+   "file": "overture_0011.json",
+   "rows": 3000
+  },
+  {
+   "file": "overture_0012.json",
+   "rows": 3000
+  },
+  {
+   "file": "overture_0013.json",
+   "rows": 3000
+  },
+  {
+   "file": "overture_0014.json",
+   "rows": 3000
+  },
+  {
+   "file": "overture_0015.json",
+   "rows": 3000
+  },
+  {
+   "file": "overture_0016.json",
+   "rows": 3000
+  },
+  {
+   "file": "overture_0017.json",
+   "rows": 3000
+  },
+  {
+   "file": "overture_0018.json",
+   "rows": 3000
+  },
+  {
+   "file": "overture_0019.json",
+   "rows": 3000
+  },
+  {
+   "file": "overture_0020.json",
+   "rows": 3000
+  },
+  {
+   "file": "overture_0021.json",
+   "rows": 3000
+  },
+  {
+   "file": "overture_0022.json",
+   "rows": 3000
+  },
+  {
+   "file": "overture_0023.json",
+   "rows": 3000
+  },
+  {
+   "file": "overture_0024.json",
+   "rows": 3000
+  },
+  {
+   "file": "overture_0025.json",
+   "rows": 3000
+  },
+  {
+   "file": "overture_0026.json",
+   "rows": 3000
+  },
+  {
+   "file": "overture_0027.json",
+   "rows": 3000
+  },
+  {
+   "file": "overture_0028.json",
+   "rows": 3000
+  },
+  {
+   "file": "overture_0029.json",
+   "rows": 3000
+  },
+  {
+   "file": "overture_0030.json",
+   "rows": 3000
+  },
+  {
+   "file": "overture_0031.json",
+   "rows": 3000
+  },
+  {
+   "file": "overture_0032.json",
+   "rows": 3000
+  },
+  {
+   "file": "overture_0033.json",
+   "rows": 1620
+  }
+ ]
+}

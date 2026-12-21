@@ -1,6 +1,6 @@
 # Adhanest
 
-> A free Islamic companion app (web app, installable on a phone): prayer times and the adhan, the Quran with many reciters, word-by-word highlighting, tafsir and memorization, hadith collections, duas and dhikr, Arabic and 14 other languages, the Seerah, an Islamic library, mosques, halal food, events, Hajj and Umrah, and Ask Adhanest. Version 179.
+> A free Islamic companion app (web app, installable on a phone): prayer times and the adhan, the Quran with many reciters, word-by-word highlighting, tafsir and memorization, hadith collections, duas and dhikr, Arabic and 14 other languages, the Seerah, an Islamic library, mosques, halal food, events, Hajj and Umrah, and Ask Adhanest. Version 180.
 
 ## How to look at it
 
@@ -21,6 +21,7 @@ Today: prayer times, your day, shortcuts. Start: https://hanunu662.github.io/adh
 - [Sleep mode](https://hanunu662.github.io/adhan-home-app/sleep): Adhkar before sleeping, then Quran that fades out on a timer
 - [Wake for Fajr](https://hanunu662.github.io/adhan-home-app/fajr-alarm): An alarm that moves with Fajr every day
 - [Ayah lock](https://hanunu662.github.io/adhan-home-app/ayah-lock): Read an ayah before Instagram, TikTok or any app you choose
+- [Lock apps at prayer time](https://hanunu662.github.io/adhan-home-app/app-lock): iPhone: open Instagram or TikTok after the adhan and see Time to pray first
 - [Dreams](https://hanunu662.github.io/adhan-home-app/dreams): A private dream journal, the Sunnah after good and bad dreams, and al-Nabulsi’s meanings with the page
 - [Missed prayers](https://hanunu662.github.io/adhan-home-app/qada): Keep count of prayers to make up (qada)
 - [Tasbih and counters](https://hanunu662.github.io/adhan-home-app/counter): Count any dhikr with a target, or Salawat, after salah and duas with a picture

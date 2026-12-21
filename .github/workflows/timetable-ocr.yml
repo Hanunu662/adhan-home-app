@@ -3,7 +3,7 @@ name: Timetable pictures (OCR)
 # Reads the words off mosque timetables posted as a picture or a scanned PDF (Tesseract, free), and off timetable
 # widgets that only show their times inside a browser (headless Chromium, daily), so the timetable reader can find
 # today's iqamah times in them. Only the words and their places on the page are published; the
-# reader does the checking. Daily (only new pictures, or ones read over 6 days ago), and when asked. Public repo, so the minutes are free.
+# reader does the checking. Twice a day (only new pictures, or ones read over 6 days ago; browser-shown pages daily), and when asked. Public repo, so the minutes are free.
 on:
   workflow_dispatch:
     inputs:
@@ -15,7 +15,8 @@ on:
     branches: [main]
     paths: ['data-pipeline/ocr_timetables.py', '.github/workflows/timetable-ocr.yml']
   schedule:
-    - cron: '31 10 * * *'   # daily, after the reader's morning runs (07:00 to 10:00 UTC) have asked for new pictures
+    - cron: '31 10 * * *'   # twice a day: new pictures and pages the reader asked for since the last run, and
+    - cron: '31 22 * * *'   # each browser-shown page again (it only counts the day it's read; the reader reads it right after)
 permissions:
   contents: write
 concurrency:

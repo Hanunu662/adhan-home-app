@@ -284,6 +284,15 @@ def main():
         browser.close()
         pw.stop()
     print(f'{done} read, {skipped} not allowed by robots.txt, {failed} failed')
+    # index.json beside the files: when this run finished, and when each file was read (by the SHA-1 of its address),
+    # so the reader can read again, the same day, the mosques whose pictures and pages were just read.
+    files = {}
+    for f in out.glob('*.json'):
+        try:
+            files[f.stem] = json.loads(f.read_text())['read']
+        except Exception:
+            pass
+    (out.parent / 'index.json').write_text(json.dumps({'published': datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'), 'files': files}))
 
 
 if __name__ == '__main__':

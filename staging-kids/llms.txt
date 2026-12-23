@@ -167,6 +167,13 @@ Calendar, mosques, events, Hajj and Umrah. Start: https://hanunu662.github.io/ad
 ### Hajj, Umrah and travel
 
 - [Umrah guide](https://hanunu662.github.io/adhan-home-app/staging-kids/umrah): Every step, with tawaf and sa’i counters
+- [Umrah, step by step](https://hanunu662.github.io/adhan-home-app/staging-kids/umrah/guide): Animated, from ihram to the last step, for every school
+- [Do it with me](https://hanunu662.github.io/adhan-home-app/staging-kids/umrah/with-me): Big round counter for tawaf and sa’i, works offline
+- [Masjid al-Haram in 3D](https://hanunu662.github.io/adhan-home-app/staging-kids/umrah/view-3d): Turn the mosque and follow the tawaf and sa’i
+- [Rules of ihram](https://hanunu662.github.io/adhan-home-app/staging-kids/umrah/rules): Allowed and not allowed, and what if a rule is broken
+- [Visiting Madinah](https://hanunu662.github.io/adhan-home-app/staging-kids/umrah/madinah): The Prophet’s Mosque, the Rawdah, Quba and Uhud
+- [Around Makkah and Madinah](https://hanunu662.github.io/adhan-home-app/staging-kids/umrah/around): Places, getting around, food, heat and safety
+- [Umrah checklists](https://hanunu662.github.io/adhan-home-app/staging-kids/umrah/checklists): Packing, documents and health, and a summary to print
 - [Hajj guide](https://hanunu662.github.io/adhan-home-app/staging-kids/hajj): Day by day, from Mina to the farewell tawaf
 - [Plan an Umrah trip](https://hanunu662.github.io/adhan-home-app/staging-kids/umrah/trip): Dates, flights, hotels and agencies on one screen
 - [Travel](https://hanunu662.github.io/adhan-home-app/staging-kids/travel): Search flights and explore destinations

@@ -1,0 +1,2412 @@
+[
+{
+"slug": "osm/node/10028790560",
+"name": "6ix Pizza",
+"website": "https://www.6ixpizzas.com/",
+"city": "Toronto",
+"region": "Ontario",
+"lat": 43.670819,
+"lng": -79.297085,
+"country": "CA"
+},
+{
+"slug": "osm/node/10032689396",
+"name": "Boucheire Al-Khaire Halal",
+"website": "http://al-khair.ca/",
+"city": "Lasalle",
+"region": "Quebec",
+"lat": 45.433077,
+"lng": -73.64782,
+"country": "CA"
+},
+{
+"slug": "osm/node/10202317192",
+"name": "Berlin Doner",
+"website": "https://www.berlindonerkebab.ca/",
+"city": "Vaughan",
+"region": "Ontario",
+"lat": 43.846901,
+"lng": -79.553429,
+"country": "CA"
+},
+{
+"slug": "osm/node/10203000018",
+"name": "Persia Food",
+"website": "http://www.persiafoods.ca/",
+"city": "Vancouver",
+"region": "British Columbia",
+"lat": 49.218746,
+"lng": -122.962929,
+"country": "CA"
+},
+{
+"slug": "osm/node/1023701151",
+"name": "Saff Gourmet Pizza",
+"website": "https://saffgourmetpizza.com/",
+"city": "Toronto",
+"region": "Ontario",
+"lat": 43.732215,
+"lng": -79.266859,
+"country": "CA"
+},
+{
+"slug": "osm/node/10253168490",
+"name": "Symposium Cafe Restaurant Oshawa",
+"website": "https://symposiumcafe.com/locations/oshawa-restaurants",
+"city": "Oshawa",
+"region": "Ontario",
+"lat": 43.963716,
+"lng": -78.903618,
+"country": "CA"
+},
+{
+"slug": "osm/node/10288645756",
+"name": "Golden Dragon Hot Pot",
+"website": "https://goldendragonhotpot.com/",
+"city": "Calgary",
+"region": "Alberta",
+"lat": 51.087324,
+"lng": -114.128816,
+"country": "CA"
+},
+{
+"slug": "osm/node/1030264912",
+"name": "Canadian Unlimited Pizza",
+"website": "http://www.canadianpizzaunlimited.com/",
+"city": "Calgary",
+"region": "Alberta",
+"lat": 51.042347,
+"lng": -114.073661,
+"country": "CA"
+},
+{
+"slug": "osm/node/10719476606",
+"name": "Misoya",
+"website": "https://ramenmisoya.ca",
+"city": "Montréal",
+"region": "Quebec",
+"lat": 45.497835,
+"lng": -73.57854,
+"country": "CA"
+},
+{
+"slug": "osm/node/1072582963",
+"name": "Mona's Pizza",
+"website": "https://monaspizzaanddonair.brygid.online/zgrid/themes/13205/portal/index.jsp",
+"city": "Edmonton",
+"region": "Alberta",
+"lat": 53.616112,
+"lng": -113.432309,
+"country": "CA"
+},
+{
+"slug": "osm/node/10879134291",
+"name": "Kebeh Kebab Restaurent Syrien",
+"website": "https://kebehkabab.ca/",
+"city": "Montréal",
+"region": "Quebec",
+"lat": 45.536662,
+"lng": -73.69715,
+"country": "CA"
+},
+{
+"slug": "osm/node/10914191127",
+"name": "Banff Shawarma",
+"website": "https://banffshawarma.ca",
+"city": "Banff",
+"region": null,
+"lat": 51.178934,
+"lng": -115.571591,
+"country": "CA"
+},
+{
+"slug": "osm/node/10948354947",
+"name": "Zyka Elevated Indian Restaurant",
+"website": "https://zykabanff.com",
+"city": "Banff",
+"region": null,
+"lat": 51.177274,
+"lng": -115.571393,
+"country": "CA"
+},
+{
+"slug": "osm/node/11018636725",
+"name": "Supermarché Masson",
+"website": "https://www.instagram.com/supermarchemasson/",
+"city": "Montréal",
+"region": "Quebec",
+"lat": 45.551319,
+"lng": -73.573099,
+"country": "CA"
+},
+{
+"slug": "osm/node/11054958415",
+"name": "Chowrasta Indian Cuisine",
+"website": "https://chowrastaorderonline.com/",
+"city": "Toronto",
+"region": "Ontario",
+"lat": 43.707899,
+"lng": -79.393378,
+"country": "CA"
+},
+{
+"slug": "osm/node/11072158621",
+"name": "Burgers n' Fries Forever",
+"website": "https://burgersnfriesforever.com/",
+"city": "Toronto",
+"region": "Ontario",
+"lat": 43.647243,
+"lng": -79.390476,
+"country": "CA"
+},
+{
+"slug": "osm/node/11079650744",
+"name": "Cedar Kabob",
+"website": "https://www.cedarkabob.ca/",
+"city": "Lloydminster",
+"region": null,
+"lat": 53.271786,
+"lng": -110.009681,
+"country": "CA"
+},
+{
+"slug": "osm/node/11079804575",
+"name": "Panini Stop",
+"website": "https://www.paninistop.ca/",
+"city": "Montréal",
+"region": "Quebec",
+"lat": 45.513533,
+"lng": -73.572987,
+"country": "CA"
+},
+{
+"slug": "osm/node/11110483075",
+"name": "Dosa Boyz / Hakka Boyz",
+"website": "https://dosaboyz.ca/",
+"city": "Scarborough",
+"region": "Ontario",
+"lat": 43.774153,
+"lng": -79.282564,
+"country": "CA"
+},
+{
+"slug": "osm/node/11122712486",
+"name": "Chicago's Pizza Twist",
+"website": "https://chicagospizzatwist.ca/",
+"city": "Kitchener-Waterloo",
+"region": "Ontario",
+"lat": 43.404765,
+"lng": -80.501051,
+"country": "CA"
+},
+{
+"slug": "osm/node/11146600708",
+"name": "Cheval Royal",
+"website": "https://chevalroyal.ca",
+"city": "Laval",
+"region": "Quebec",
+"lat": 45.55927,
+"lng": -73.689375,
+"country": "CA"
+},
+{
+"slug": "osm/node/1148350184",
+"name": "Tabule",
+"website": "https://tabuleyonge.com/",
+"city": "Toronto",
+"region": "Ontario",
+"lat": 43.70091,
+"lng": -79.396921,
+"country": "CA"
+},
+{
+"slug": "osm/node/11502896372",
+"name": "Ibn El Balad",
+"website": "https://ibnelbalad.ca/",
+"city": "Montréal",
+"region": "Quebec",
+"lat": 45.57933,
+"lng": -73.794956,
+"country": "CA"
+},
+{
+"slug": "osm/node/11503094960",
+"name": "Champion Pizza",
+"website": "https://www.championpizzabeaubien.com",
+"city": "Montréal",
+"region": "Quebec",
+"lat": 45.557884,
+"lng": -73.584021,
+"country": "CA"
+},
+{
+"slug": "osm/node/11529245212",
+"name": "BarBurrito",
+"website": "https://www.barburrito.ca/location/chatham-grand/",
+"city": "Chatham",
+"region": null,
+"lat": 42.400392,
+"lng": -82.207891,
+"country": "CA"
+},
+{
+"slug": "osm/node/11670928223",
+"name": "Sam's Grill",
+"website": "https://cochrane.samsgrill.ca/",
+"city": "Cochrane",
+"region": null,
+"lat": 49.059868,
+"lng": -81.033824,
+"country": "CA"
+},
+{
+"slug": "osm/node/11673937617",
+"name": "Oakham Cafe",
+"website": "http://oakhamcafe.com",
+"city": "Toronto",
+"region": "Ontario",
+"lat": 43.657878,
+"lng": -79.378319,
+"country": "CA"
+},
+{
+"slug": "osm/node/11685419331",
+"name": "Cosmic Pizza & Donair",
+"website": "https://cosmicpizza.ca/location/?l=28821402",
+"city": "Edmonton",
+"region": "Alberta",
+"lat": 53.543146,
+"lng": -113.499988,
+"country": "CA"
+},
+{
+"slug": "osm/node/11729181658",
+"name": "Boustan",
+"website": "https://boustan.ca",
+"city": "Montreal",
+"region": "Quebec",
+"lat": 45.490135,
+"lng": -73.585438,
+"country": "CA"
+},
+{
+"slug": "osm/node/11777065353",
+"name": "Garlic King",
+"website": "https://www.thegarlicking.ca/",
+"city": "Orleans",
+"region": "Ontario",
+"lat": 45.470764,
+"lng": -75.524667,
+"country": "CA"
+},
+{
+"slug": "osm/node/11826451414",
+"name": "Double Pizza",
+"website": "https://www.doublepizza.ca/",
+"city": "Montréal",
+"region": "Quebec",
+"lat": 45.566256,
+"lng": -73.591247,
+"country": "CA"
+},
+{
+"slug": "osm/node/11826525489",
+"name": "Hünkar Istanbul",
+"website": "https://restauranthunkaristanbul.ca/",
+"city": "Montréal",
+"region": "Quebec",
+"lat": 45.570781,
+"lng": -73.587404,
+"country": "CA"
+},
+{
+"slug": "osm/node/11869088776",
+"name": "Samir Supermarket",
+"website": "https://samirsupermarket.ca/",
+"city": "Burlington",
+"region": "Ontario",
+"lat": 43.344854,
+"lng": -79.793486,
+"country": "CA"
+},
+{
+"slug": "osm/node/11869968144",
+"name": "Samir Supermarket",
+"website": "https://www.samirsupermarkets.ca/",
+"city": "Hamilton",
+"region": "Ontario",
+"lat": 43.257763,
+"lng": -79.875843,
+"country": "CA"
+},
+{
+"slug": "osm/node/11905759453",
+"name": "Pizza Pizza",
+"website": "https://www.pizzapizza.ca/",
+"city": "Scarborough",
+"region": "Ontario",
+"lat": 43.734797,
+"lng": -79.259927,
+"country": "CA"
+},
+{
+"slug": "osm/node/11987615627",
+"name": "Duluth Cuisine Indienne",
+"website": "https://duluthcuisineindienne.ca/",
+"city": "Montréal",
+"region": "Quebec",
+"lat": 45.5196,
+"lng": -73.577051,
+"country": "CA"
+},
+{
+"slug": "osm/node/1205203024",
+"name": "Poulet Bronzé",
+"website": "https://poulet-bronze.com/",
+"city": "Montréal",
+"region": "Quebec",
+"lat": 45.495176,
+"lng": -73.57965,
+"country": "CA"
+},
+{
+"slug": "osm/node/12059393705",
+"name": "Salon Mogador",
+"website": "https://www.mogador.ca/",
+"city": "Montréal",
+"region": "Quebec",
+"lat": 45.532932,
+"lng": -73.605833,
+"country": "CA"
+},
+{
+"slug": "osm/node/12076314788",
+"name": "La Pita Halal",
+"website": "https://www.la-pita.ca/",
+"city": "Burlington",
+"region": "Ontario",
+"lat": 43.324709,
+"lng": -79.796113,
+"country": "CA"
+},
+{
+"slug": "osm/node/12084122189",
+"name": "Pizza Hotline",
+"website": "https://www.pizzahotline.ca",
+"city": "Winnipeg",
+"region": "Manitoba",
+"lat": 49.942581,
+"lng": -97.19629,
+"country": "CA"
+},
+{
+"slug": "osm/node/12090660754",
+"name": "Donair Togo",
+"website": "https://donairtogo.zomi.menu/",
+"city": "Langley",
+"region": null,
+"lat": 49.103897,
+"lng": -122.650493,
+"country": "CA"
+},
+{
+"slug": "osm/node/12111677592",
+"name": "Namasté Inde",
+"website": "https://www.namasteinde.ca/",
+"city": "Montréal",
+"region": "Quebec",
+"lat": 45.461511,
+"lng": -73.566985,
+"country": "CA"
+},
+{
+"slug": "osm/node/12209956940",
+"name": "The Landing",
+"website": "https://ucalgary.campusdish.com/en/locationsandmenus/thelanding/",
+"city": "Calgary",
+"region": "Alberta",
+"lat": 51.075963,
+"lng": -114.133561,
+"country": "CA"
+},
+{
+"slug": "osm/node/12305158182",
+"name": "Tahini's",
+"website": "https://tahinis.com",
+"city": "Toronto",
+"region": "Ontario",
+"lat": 43.646054,
+"lng": -79.391667,
+"country": "CA"
+},
+{
+"slug": "osm/node/12389569962",
+"name": "Kara Mia",
+"website": "https://www.karamia.ca/",
+"city": "Markham",
+"region": "Ontario",
+"lat": 43.853154,
+"lng": -79.255943,
+"country": "CA"
+},
+{
+"slug": "osm/node/12550921063",
+"name": "Uncle Sal's Shawarma",
+"website": "https://www.unclesalsshawarma.com/",
+"city": "Richmond",
+"region": "British Columbia",
+"lat": 49.155079,
+"lng": -123.124396,
+"country": "CA"
+},
+{
+"slug": "osm/node/12650980667",
+"name": "Turkish Kebab House",
+"website": "https://turkishkebab.ca/#",
+"city": "Calgary",
+"region": "Alberta",
+"lat": 51.038248,
+"lng": -113.962552,
+"country": "CA"
+},
+{
+"slug": "osm/node/12829304255",
+"name": "Famo Pizza & Wings",
+"website": "http://www.famopizza.com/m/",
+"city": "Hamilton",
+"region": "Ontario",
+"lat": 43.213993,
+"lng": -79.846159,
+"country": "CA"
+},
+{
+"slug": "osm/node/12854594884",
+"name": "Davie Dosa Company",
+"website": "https://daviedosacompany.com/",
+"city": "Richmond",
+"region": "British Columbia",
+"lat": 49.191669,
+"lng": -123.108489,
+"country": "CA"
+},
+{
+"slug": "osm/node/1290815393",
+"name": "Sid's Gourmet Pizza",
+"website": "https://www.maestrospizza.ca/",
+"city": "Toronto",
+"region": "Ontario",
+"lat": 43.669025,
+"lng": -79.311898,
+"country": "CA"
+},
+{
+"slug": "osm/node/12990348015",
+"name": "Bangla Bazar",
+"website": "https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwjH1eGhwrCOAxUAD0QIHeyzJBYQFnoECEQQAQ&url=https%3A%2F%2Fbanglabazarca.com%2F&usg=AOvVaw0ym8BF8yqbvkX7WOWzKpNz&opi=89978449",
+"city": "Vancouver",
+"region": "British Columbia",
+"lat": 49.224193,
+"lng": -123.101905,
+"country": "CA"
+},
+{
+"slug": "osm/node/13040383430",
+"name": "Habibz Corner",
+"website": "https://habibzcorner.com/",
+"city": "Toronto",
+"region": "Ontario",
+"lat": 43.655798,
+"lng": -79.364082,
+"country": "CA"
+},
+{
+"slug": "osm/node/13175505731",
+"name": "Ali Baba's",
+"website": "https://www.alibabas.ca/",
+"city": "Toronto",
+"region": "Ontario",
+"lat": 43.658779,
+"lng": -79.350845,
+"country": "CA"
+},
+{
+"slug": "osm/node/13175529920",
+"name": "Pizza 73",
+"website": "https://www.sait.ca/about-sait/campus/dining-on-campus",
+"city": "Calgary",
+"region": "Alberta",
+"lat": 51.06645,
+"lng": -114.088422,
+"country": "CA"
+},
+{
+"slug": "osm/node/13240204911",
+"name": "TACOcentric",
+"website": "https://www.tacocentric.ca/",
+"city": "Kentville",
+"region": null,
+"lat": 45.077481,
+"lng": -64.497564,
+"country": "CA"
+},
+{
+"slug": "osm/node/13243829201",
+"name": "Sultan Market & Grill",
+"website": "https://sultanmarketandgrill.ca/",
+"city": "Vancouver",
+"region": "British Columbia",
+"lat": 49.244101,
+"lng": -123.06332,
+"country": "CA"
+},
+{
+"slug": "osm/node/13285788308",
+"name": "Sungiven Foods",
+"website": "https://www.sungivenfoods.ca/",
+"city": "Richmond",
+"region": "British Columbia",
+"lat": 49.16487,
+"lng": -123.134973,
+"country": "CA"
+},
+{
+"slug": "osm/node/13360983613",
+"name": "Chungchun",
+"website": "https://chungchunricedog.ca/",
+"city": "Richmond",
+"region": "British Columbia",
+"lat": 49.166698,
+"lng": -123.135093,
+"country": "CA"
+},
+{
+"slug": "osm/node/13363707880",
+"name": "Ruby’s Mediterranean Cuisine",
+"website": "https://rubyscuisine.com/",
+"city": "Scarborough",
+"region": "Ontario",
+"lat": 43.747516,
+"lng": -79.287089,
+"country": "CA"
+},
+{
+"slug": "osm/node/13367426823",
+"name": "Freshii",
+"website": "https://freshiisundance.com/",
+"city": "Calgary",
+"region": "Alberta",
+"lat": 50.904559,
+"lng": -114.058916,
+"country": "CA"
+},
+{
+"slug": "osm/node/13421885429",
+"name": "Barcelos Flame Grilled Chicken",
+"website": "https://barceloscanada.ca",
+"city": "Calgary",
+"region": "Alberta",
+"lat": 51.096612,
+"lng": -114.031069,
+"country": "CA"
+},
+{
+"slug": "osm/node/13436279499",
+"name": "Zaatar w Zeit",
+"website": "https://zaatar-w-zeit.square.site/",
+"city": "Vancouver",
+"region": "British Columbia",
+"lat": 49.284407,
+"lng": -123.11556,
+"country": "CA"
+},
+{
+"slug": "osm/node/13462831763",
+"name": "Hyderabad House Calgary NW",
+"website": "https://hyderabadhousecanada.com/12-royalvistaway-nw",
+"city": "Calgary",
+"region": "Alberta",
+"lat": 51.1531,
+"lng": -114.206312,
+"country": "CA"
+},
+{
+"slug": "osm/node/13508394387",
+"name": "Tayybeh",
+"website": "https://tayybeh.com/",
+"city": "Vancouver",
+"region": "British Columbia",
+"lat": 49.263216,
+"lng": -123.108282,
+"country": "CA"
+},
+{
+"slug": "osm/node/13571828139",
+"name": "Momo & Wok",
+"website": "https://momowok.ca/",
+"city": "Edmonton",
+"region": "Alberta",
+"lat": 53.466932,
+"lng": -113.476142,
+"country": "CA"
+},
+{
+"slug": "osm/node/13707427441",
+"name": "World Wrap Place",
+"website": "https://worldwrapplace.ca/",
+"city": "Vancouver",
+"region": "British Columbia",
+"lat": 49.283678,
+"lng": -123.105877,
+"country": "CA"
+},
+{
+"slug": "osm/node/13737190583",
+"name": "Mosaic Resto Lounge",
+"website": "https://mosaic-lounge.com/",
+"city": "Saint-Laurent",
+"region": "Quebec",
+"lat": 45.501075,
+"lng": -73.68174,
+"country": "CA"
+},
+{
+"slug": "osm/node/13743543847",
+"name": "Memorial Drive Pizza & Donair",
+"website": "https://www.memorialdrivepizza.ca/",
+"city": "Calgary",
+"region": "Alberta",
+"lat": 51.052853,
+"lng": -113.956572,
+"country": "CA"
+},
+{
+"slug": "osm/node/13744351642",
+"name": "Emmanuel Meat Shop",
+"website": "https://emmanuelmeat.ca/",
+"city": "Calgary",
+"region": "Alberta",
+"lat": 51.061996,
+"lng": -113.981028,
+"country": "CA"
+},
+{
+"slug": "osm/node/13792147940",
+"name": "Mona's Pizza",
+"website": "https://monaspizzaanddonair.brygid.online/zgrid/themes/13205/portal/index.jsp",
+"city": "Edmonton",
+"region": "Alberta",
+"lat": 53.595255,
+"lng": -113.505528,
+"country": "CA"
+},
+{
+"slug": "osm/node/1382055347",
+"name": "Burnaby Heights Persian Market and Halal Meats",
+"website": "https://www.burnabymarket.ca/",
+"city": "Vancouver",
+"region": "British Columbia",
+"lat": 49.282062,
+"lng": -123.003323,
+"country": "CA"
+},
+{
+"slug": "osm/node/13855712174",
+"name": "Farooj Abo Alabed",
+"website": "https://www.faroojaboalabed.com/",
+"city": "Scarborough",
+"region": "Ontario",
+"lat": 43.74598,
+"lng": -79.29412,
+"country": "CA"
+},
+{
+"slug": "osm/node/13890098318",
+"name": "Magical Taste of China",
+"website": "https://magicaltasteofchina.com/dt476",
+"city": "Toronto",
+"region": "Ontario",
+"lat": 43.653297,
+"lng": -79.396924,
+"country": "CA"
+},
+{
+"slug": "osm/node/13963849780",
+"name": "Saba Foods",
+"website": "https://sabafoods.ca/",
+"city": "Vancouver",
+"region": "British Columbia",
+"lat": 49.260026,
+"lng": -123.138922,
+"country": "CA"
+},
+{
+"slug": "osm/node/1399171699",
+"name": "Zezafoun",
+"website": "https://www.zezafoun.ca/",
+"city": "Toronto",
+"region": "Ontario",
+"lat": 43.702666,
+"lng": -79.397083,
+"country": "CA"
+},
+{
+"slug": "osm/node/1407747273",
+"name": "Watan Kabob",
+"website": "https://watankabob.com/",
+"city": "Mississauga",
+"region": "Ontario",
+"lat": 43.619594,
+"lng": -79.668118,
+"country": "CA"
+},
+{
+"slug": "osm/node/14143354340",
+"name": "Burgers n' Fries Forever",
+"website": "https://burgersnfriesforever.com/",
+"city": "Toronto",
+"region": "Ontario",
+"lat": 43.670446,
+"lng": -79.382747,
+"country": "CA"
+},
+{
+"slug": "osm/node/14228896930",
+"name": "Socotra Market",
+"website": "https://socotramarket.ca/",
+"city": "Vancouver",
+"region": "British Columbia",
+"lat": 49.229458,
+"lng": -123.03994,
+"country": "CA"
+},
+{
+"slug": "osm/node/14368756001",
+"name": "Baladna Restaurant and Bakery",
+"website": "https://baladnarestaurantandbakery.ca/",
+"city": "Calgary",
+"region": "Alberta",
+"lat": 51.080826,
+"lng": -113.941551,
+"country": "CA"
+},
+{
+"slug": "osm/node/14368756701",
+"name": "Biryani Palace",
+"website": "https://biryanipalaceyyc.com/",
+"city": "Calgary",
+"region": "Alberta",
+"lat": 51.096733,
+"lng": -113.962904,
+"country": "CA"
+},
+{
+"slug": "osm/node/14369107001",
+"name": "Cafe Karak",
+"website": "https://cafekarakyyc.com/",
+"city": "Calgary",
+"region": "Alberta",
+"lat": 51.134837,
+"lng": -113.964585,
+"country": "CA"
+},
+{
+"slug": "osm/node/14369107101",
+"name": "Calgary Halal Meat & Grocery",
+"website": "http://calgaryproduce.ca/",
+"city": "Calgary",
+"region": "Alberta",
+"lat": 51.12961,
+"lng": -113.928686,
+"country": "CA"
+},
+{
+"slug": "osm/node/14369108502",
+"name": "Fatima Karahi Corner",
+"website": "https://www.fatimakarahiyeg.com/",
+"city": "Edmonton",
+"region": "Alberta",
+"lat": 53.425529,
+"lng": -113.503583,
+"country": "CA"
+},
+{
+"slug": "osm/node/14369109101",
+"name": "Great Canadian Pizza",
+"website": "http://riverbend.greatcanadianpizza.net/",
+"city": "Edmonton",
+"region": "Alberta",
+"lat": 53.494406,
+"lng": -113.576628,
+"country": "CA"
+},
+{
+"slug": "osm/node/14373144128",
+"name": "Champion Döner",
+"website": "https://champion-doner.ca",
+"city": "Montreal",
+"region": "Quebec",
+"lat": 45.49555,
+"lng": -73.579701,
+"country": "CA"
+},
+{
+"slug": "osm/node/14388261680",
+"name": "Fn'za",
+"website": "https://fnza.wtf",
+"city": "Edmonton",
+"region": "Alberta",
+"lat": 53.540793,
+"lng": -113.528167,
+"country": "CA"
+},
+{
+"slug": "osm/node/14424757772",
+"name": "Mary Brown's",
+"website": "https://marybrowns.com/",
+"city": "Nanaimo",
+"region": null,
+"lat": 49.232497,
+"lng": -124.045985,
+"country": "CA"
+},
+{
+"slug": "osm/node/1660078986",
+"name": "Great Canadian Pizza",
+"website": "https://greatcanadianpizza.net/",
+"city": "Calgary",
+"region": "Alberta",
+"lat": 51.047111,
+"lng": -114.058308,
+"country": "CA"
+},
+{
+"slug": "osm/node/1722601492",
+"name": "Boss Halal Meat",
+"website": "https://bosshalalmeat.ca/",
+"city": "Vancouver",
+"region": "British Columbia",
+"lat": 49.264063,
+"lng": -123.176445,
+"country": "CA"
+},
+{
+"slug": "osm/node/1887557375",
+"name": "Viva Sub",
+"website": "https://vivasub.ca/",
+"city": "Etobicoke",
+"region": "Ontario",
+"lat": 43.622316,
+"lng": -79.521867,
+"country": "CA"
+},
+{
+"slug": "osm/node/1907123291",
+"name": "London Fried Chicken",
+"website": "https://londonfriedchicken.ca/",
+"city": "Toronto",
+"region": "Ontario",
+"lat": 43.601047,
+"lng": -79.50466,
+"country": "CA"
+},
+{
+"slug": "osm/node/1907123296",
+"name": "Bani Halal Food",
+"website": "https://www.banihalalfood.ca/",
+"city": "Toronto",
+"region": "Ontario",
+"lat": 43.600432,
+"lng": -79.507505,
+"country": "CA"
+},
+{
+"slug": "osm/node/1949591816",
+"name": "Gino's Pizza",
+"website": "https://ginospizza.ca/locations/toronto/0058/",
+"city": "Toronto",
+"region": "Ontario",
+"lat": 43.709791,
+"lng": -79.398817,
+"country": "CA"
+},
+{
+"slug": "osm/node/1960821026",
+"name": "Symposium Cafe Restaurant Oakville",
+"website": "https://symposiumcafe.com/locations/oakville-restaurants",
+"city": "Oakville",
+"region": "Ontario",
+"lat": 43.436862,
+"lng": -79.741201,
+"country": "CA"
+},
+{
+"slug": "osm/node/2124700455",
+"name": "Bombay Bhel",
+"website": "https://bombaybhel.foodticket.ca/",
+"city": "Thornhill",
+"region": "Ontario",
+"lat": 43.843644,
+"lng": -79.37742,
+"country": "CA"
+},
+{
+"slug": "osm/node/2210637627",
+"name": "Quick Chik",
+"website": "https://quikchik.ca/",
+"city": "Milton",
+"region": "Ontario",
+"lat": 43.491854,
+"lng": -79.878841,
+"country": "CA"
+},
+{
+"slug": "osm/node/2223528704",
+"name": "Cedars Palace",
+"website": "http://jerusalem-restaurant.ca",
+"city": "Mississauga",
+"region": "Ontario",
+"lat": 43.639101,
+"lng": -79.634571,
+"country": "CA"
+},
+{
+"slug": "osm/node/2230279870",
+"name": "Symposium Cafe Restaurant Milton",
+"website": "https://symposiumcafe.com/locations/milton-restaurants",
+"city": "Milton",
+"region": "Ontario",
+"lat": 43.511195,
+"lng": -79.855165,
+"country": "CA"
+},
+{
+"slug": "osm/node/2462374835",
+"name": "Wild Fork",
+"website": "https://www.wildfork.ca",
+"city": "Oakville",
+"region": "Ontario",
+"lat": 43.516371,
+"lng": -79.687819,
+"country": "CA"
+},
+{
+"slug": "osm/node/2470577525",
+"name": "Ottoman Turkish Grill & Cuisine",
+"website": "https://ottomangrill.ca/",
+"city": "Mississauga",
+"region": "Ontario",
+"lat": 43.609385,
+"lng": -79.697404,
+"country": "CA"
+},
+{
+"slug": "osm/node/2488959614",
+"name": "Chicken World",
+"website": "https://www.chickenworldcanada.com/",
+"city": "Vancouver",
+"region": "British Columbia",
+"lat": 49.28781,
+"lng": -123.141219,
+"country": "CA"
+},
+{
+"slug": "osm/node/2498040648",
+"name": "Kebabville et Choco",
+"website": "http://kebabville.ca/",
+"city": "Montréal",
+"region": "Quebec",
+"lat": 45.526886,
+"lng": -73.580446,
+"country": "CA"
+},
+{
+"slug": "osm/node/2533006366",
+"name": "King of Sharawma",
+"website": "https://kingofshawarma.com/",
+"city": "Calgary",
+"region": "Alberta",
+"lat": 51.04246,
+"lng": -114.093596,
+"country": "CA"
+},
+{
+"slug": "osm/node/2554591558",
+"name": "Little Baba by Amal",
+"website": "https://littlebaba.com/",
+"city": "Toronto",
+"region": "Ontario",
+"lat": 43.643901,
+"lng": -79.39948,
+"country": "CA"
+},
+{
+"slug": "osm/node/2611775342",
+"name": "Symposium Cafe Restaurant Cambridge",
+"website": "https://symposiumcafe.com/locations/cambridge-restaurants",
+"city": "Cambridge",
+"region": "Ontario",
+"lat": 43.405654,
+"lng": -80.28578,
+"country": "CA"
+},
+{
+"slug": "osm/node/3114259285",
+"name": "Habibiz Café",
+"website": "https://habibizcafe.ca/",
+"city": "Winnipeg",
+"region": "Manitoba",
+"lat": 49.897212,
+"lng": -97.140117,
+"country": "CA"
+},
+{
+"slug": "osm/node/3395086293",
+"name": "Afghan Super Market",
+"website": "https://afghansupermarket.ca",
+"city": "Abbotsford",
+"region": "British Columbia",
+"lat": 49.044779,
+"lng": -122.33731,
+"country": "CA"
+},
+{
+"slug": "osm/node/3413813008",
+"name": "Co-op",
+"website": "https://www.tofinoco-op.crs/sites/tofino/",
+"city": "Tofino",
+"region": null,
+"lat": 49.153065,
+"lng": -125.908272,
+"country": "CA"
+},
+{
+"slug": "osm/node/3561110722",
+"name": "Symposium Cafe Restaurant Alliston",
+"website": "https://symposiumcafe.com/locations/alliston-restaurants",
+"city": "Alliston",
+"region": null,
+"lat": 44.147391,
+"lng": -79.88249,
+"country": "CA"
+},
+{
+"slug": "osm/node/3638078072",
+"name": "Country Grocer",
+"website": "https://www.countrygrocer.com/locations/salt-spring-island/",
+"city": "",
+"region": null,
+"lat": 48.860602,
+"lng": -123.51123,
+"country": "CA"
+},
+{
+"slug": "osm/node/3645112199",
+"name": "Thai Cuisine Experts",
+"website": "https://thaicuisineexperts.com/",
+"city": "Oakville",
+"region": "Ontario",
+"lat": 43.526138,
+"lng": -79.6514,
+"country": "CA"
+},
+{
+"slug": "osm/node/3657312920",
+"name": "Tandoori Palace",
+"website": "https://www.tandoori-palace.ca/",
+"city": "Vancouver",
+"region": "British Columbia",
+"lat": 49.271684,
+"lng": -123.069794,
+"country": "CA"
+},
+{
+"slug": "osm/node/3725348143",
+"name": "Crave Cheesesteaks",
+"website": "https://cravecheesesteaks.ca",
+"city": "Vancouver",
+"region": "British Columbia",
+"lat": 49.280103,
+"lng": -123.118121,
+"country": "CA"
+},
+{
+"slug": "osm/node/3747950138",
+"name": "Adel's Fatatre",
+"website": "https://www.adelsfatatre.com/",
+"city": "Mississauga",
+"region": "Ontario",
+"lat": 43.5999,
+"lng": -79.712561,
+"country": "CA"
+},
+{
+"slug": "osm/node/3748566523",
+"name": "Thai Cuisine Experts",
+"website": "https://thaicuisineexperts.com/",
+"city": "Mississauga",
+"region": "Ontario",
+"lat": 43.580624,
+"lng": -79.647778,
+"country": "CA"
+},
+{
+"slug": "osm/node/3781586583",
+"name": "Crepe Castle",
+"website": "https://www.crepecastle.ca/",
+"city": "Ajax",
+"region": "Ontario",
+"lat": 43.89822,
+"lng": -79.028274,
+"country": "CA"
+},
+{
+"slug": "osm/node/3900810213",
+"name": "Symposium Cafe Restaurant Woodbridge",
+"website": "https://symposiumcafe.com/locations/woodbridge-restaurants",
+"city": "Woodbridge",
+"region": "Ontario",
+"lat": 43.785111,
+"lng": -79.544562,
+"country": "CA"
+},
+{
+"slug": "osm/node/3908789399",
+"name": "Zamzam Grill",
+"website": "https://zamzamgrill.ca/",
+"city": "Vancouver",
+"region": "British Columbia",
+"lat": 49.244125,
+"lng": -123.063377,
+"country": "CA"
+},
+{
+"slug": "osm/node/3925813283",
+"name": "Subway",
+"website": "http://www.karachigrill.ca/",
+"city": "Mississauga",
+"region": "Ontario",
+"lat": 43.62433,
+"lng": -79.588572,
+"country": "CA"
+},
+{
+"slug": "osm/node/3930426861",
+"name": "Al-Meezan's Spicy Grill",
+"website": "http://www.almeezanspicygrill.ca/",
+"city": "Mississauga",
+"region": "Ontario",
+"lat": 43.720714,
+"lng": -79.6132,
+"country": "CA"
+},
+{
+"slug": "osm/node/3932261964",
+"name": "Hot & Sour Restaurant",
+"website": "https://www.hotandsour.net/",
+"city": "Mississauga",
+"region": "Ontario",
+"lat": 43.590788,
+"lng": -79.679838,
+"country": "CA"
+},
+{
+"slug": "osm/node/3932550880",
+"name": "Paramount Butcher Shop",
+"website": "https://paramountbutchershop.com/",
+"city": "Mississauga",
+"region": "Ontario",
+"lat": 43.598874,
+"lng": -79.661132,
+"country": "CA"
+},
+{
+"slug": "osm/node/3939878197",
+"name": "Pizzano Pizza & Wings",
+"website": "http://www.pizzanopizza.com/",
+"city": "Mississauga",
+"region": "Ontario",
+"lat": 43.604187,
+"lng": -79.590992,
+"country": "CA"
+},
+{
+"slug": "osm/node/3942706541",
+"name": "B.BAR-B.Q",
+"website": "http://www.tophatcleaners.com/",
+"city": "Mississauga",
+"region": "Ontario",
+"lat": 43.562991,
+"lng": -79.710158,
+"country": "CA"
+},
+{
+"slug": "osm/node/3944582764",
+"name": "Watan Karahi Kitchen",
+"website": "https://www.karachikitchen.com/",
+"city": "Mississauga",
+"region": "Ontario",
+"lat": 43.58007,
+"lng": -79.758186,
+"country": "CA"
+},
+{
+"slug": "osm/node/3957492951",
+"name": "Silver Spoon",
+"website": "https://www.silverspoononline.com/",
+"city": "Mississauga",
+"region": "Ontario",
+"lat": 43.608975,
+"lng": -79.696018,
+"country": "CA"
+},
+{
+"slug": "osm/node/3958576716",
+"name": "Al Kabab Grill Takeout & Catering",
+"website": "https://www.alkabab.ca/",
+"city": "Mississauga",
+"region": "Ontario",
+"lat": 43.610099,
+"lng": -79.697163,
+"country": "CA"
+},
+{
+"slug": "osm/node/3966426165",
+"name": "Physicians Diagnostic Imaging X-Ray & Ultrasound Services",
+"website": "https://physiciansdiagnostic.ca",
+"city": "Mississauga",
+"region": "Ontario",
+"lat": 43.592284,
+"lng": -79.666526,
+"country": "CA"
+},
+{
+"slug": "osm/node/3985385480",
+"name": "Empire Burger",
+"website": "https://www.empireburger.ca/",
+"city": "Hamilton",
+"region": "Ontario",
+"lat": 43.259331,
+"lng": -79.878136,
+"country": "CA"
+},
+{
+"slug": "osm/node/3986680435",
+"name": "Chilli Chicken House",
+"website": "https://www.chillichickenhouse.com/",
+"city": "Mississauga",
+"region": "Ontario",
+"lat": 43.568117,
+"lng": -79.66638,
+"country": "CA"
+},
+{
+"slug": "osm/node/4001010010",
+"name": "Buger Factory",
+"website": "http://www.myburgerfactory.com/",
+"city": "Mississauga",
+"region": "Ontario",
+"lat": 43.637079,
+"lng": -79.623716,
+"country": "CA"
+},
+{
+"slug": "osm/node/4001010013",
+"name": "Desi Eh!",
+"website": "http://www.desieh.ca/",
+"city": "Mississauga",
+"region": "Ontario",
+"lat": 43.636451,
+"lng": -79.623147,
+"country": "CA"
+},
+{
+"slug": "osm/node/4001010033",
+"name": "Shawarma Licious",
+"website": "http://www.shawarmalicious.ca/",
+"city": "Mississauga",
+"region": "Ontario",
+"lat": 43.637119,
+"lng": -79.62367,
+"country": "CA"
+},
+{
+"slug": "osm/node/4004435214",
+"name": "Zauq",
+"website": "https://www.zauq.ca/",
+"city": "Mississauga",
+"region": "Ontario",
+"lat": 43.635384,
+"lng": -79.622683,
+"country": "CA"
+},
+{
+"slug": "osm/node/4022298758",
+"name": "Vito's Pizza & wings",
+"website": "https://vitospizzawings.com",
+"city": "Mississauga",
+"region": "Ontario",
+"lat": 43.566552,
+"lng": -79.642445,
+"country": "CA"
+},
+{
+"slug": "osm/node/4280405259",
+"name": "Symposium Cafe Restaurant Georgetown",
+"website": "https://symposiumcafe.com/locations/georgetown-restaurants",
+"city": "Georgetown",
+"region": null,
+"lat": 43.650418,
+"lng": -79.896359,
+"country": "CA"
+},
+{
+"slug": "osm/node/4354781190",
+"name": "Waton Kabob",
+"website": "http://www.watankabob.com/watan-kabob-locations/watan-kabob-2661-dundas-street-west-mississauga-on-l4z-1x/",
+"city": "Oakville",
+"region": "Ontario",
+"lat": 43.523981,
+"lng": -79.681406,
+"country": "CA"
+},
+{
+"slug": "osm/node/4405218094",
+"name": "Pizza Pros",
+"website": "https://www.pizzapros.ca/",
+"city": "Mississauga",
+"region": "Ontario",
+"lat": 43.605121,
+"lng": -79.66322,
+"country": "CA"
+},
+{
+"slug": "osm/node/4410525474",
+"name": "Laith Meat Shop",
+"website": "https://laithmeatshop.ca",
+"city": "Mississauga",
+"region": "Ontario",
+"lat": 43.605155,
+"lng": -79.663158,
+"country": "CA"
+},
+{
+"slug": "osm/node/4469119429",
+"name": "Muqam Uyghur Cuisine",
+"website": "http://muqam.ca",
+"city": "Richmond",
+"region": "British Columbia",
+"lat": 49.177673,
+"lng": -123.121757,
+"country": "CA"
+},
+{
+"slug": "osm/node/4505168702",
+"name": "Anoush",
+"website": "https://www.anoushrestaurants.ca/",
+"city": "Toronto",
+"region": "Ontario",
+"lat": 43.796613,
+"lng": -79.532998,
+"country": "CA"
+},
+{
+"slug": "osm/node/4730140919",
+"name": "Chai Coffee n Chaska",
+"website": "https://chaicoffeenchaska.ca/",
+"city": "Vancouver",
+"region": "British Columbia",
+"lat": 49.22863,
+"lng": -122.999512,
+"country": "CA"
+},
+{
+"slug": "osm/node/4731534379",
+"name": "Tashkent",
+"website": "https://tashkent-restaurant.com/",
+"city": "Vancouver",
+"region": "British Columbia",
+"lat": 49.280093,
+"lng": -123.106432,
+"country": "CA"
+},
+{
+"slug": "osm/node/4731543599",
+"name": "Caveman Cafe",
+"website": "https://www.cavemancafe.ca/",
+"city": "Vancouver",
+"region": "British Columbia",
+"lat": 49.28081,
+"lng": -123.107015,
+"country": "CA"
+},
+{
+"slug": "osm/node/4733120031",
+"name": "Aaliya's Pizzeria & Shawarma Cafe",
+"website": "https://aaliyaspizzeria.squarespace.com/",
+"city": "Calgary",
+"region": "Alberta",
+"lat": 51.034644,
+"lng": -114.071733,
+"country": "CA"
+},
+{
+"slug": "osm/node/4842976322",
+"name": "Moltaqa",
+"website": "https://moltaqarestaurant.ca/",
+"city": "Vancouver",
+"region": "British Columbia",
+"lat": 49.276436,
+"lng": -123.119045,
+"country": "CA"
+},
+{
+"slug": "osm/node/4872920409",
+"name": "Sargent Farms",
+"website": "https://sargentfarms.ca/",
+"city": "Mississauga",
+"region": "Ontario",
+"lat": 43.567387,
+"lng": -79.651577,
+"country": "CA"
+},
+{
+"slug": "osm/node/4894630918",
+"name": "Farooj Abo Alabed",
+"website": "https://www.faroojaboalabed.com/",
+"city": "Cambridge",
+"region": "Ontario",
+"lat": 43.397468,
+"lng": -80.325357,
+"country": "CA"
+},
+{
+"slug": "osm/node/501613179",
+"name": "Symposium Cafe Restaurant Thornhill",
+"website": "https://symposiumcafe.com/locations/thornhill-restaurants",
+"city": "Thornhill",
+"region": "Ontario",
+"lat": 43.827225,
+"lng": -79.42634,
+"country": "CA"
+},
+{
+"slug": "osm/node/5028020394",
+"name": "Ngon Banh Mi & Tea",
+"website": "https://www.eatngon.com/",
+"city": "Vancouver",
+"region": "British Columbia",
+"lat": 49.242734,
+"lng": -123.060367,
+"country": "CA"
+},
+{
+"slug": "osm/node/5058834987",
+"name": "FLOCK rotisserie + greens",
+"website": "https://www.eatflock.com",
+"city": "Toronto",
+"region": "Ontario",
+"lat": 43.659204,
+"lng": -79.38968,
+"country": "CA"
+},
+{
+"slug": "osm/node/520000497",
+"name": "Moods Eatery & Cafe",
+"website": "https://moodscanada.com/",
+"city": "Oakville",
+"region": "Ontario",
+"lat": 43.465022,
+"lng": -79.684641,
+"country": "CA"
+},
+{
+"slug": "osm/node/520084037",
+"name": "Paramount Fine Foods",
+"website": "https://www.paramountfinefoods.com/",
+"city": "Mississauga",
+"region": "Ontario",
+"lat": 43.681557,
+"lng": -79.714949,
+"country": "CA"
+},
+{
+"slug": "osm/node/5240282885",
+"name": "Cluck Clucks Chicken",
+"website": "https://www.cluckcluckschicken.com",
+"city": "Toronto",
+"region": "Ontario",
+"lat": 43.649717,
+"lng": -79.366018,
+"country": "CA"
+},
+{
+"slug": "osm/node/5304465686",
+"name": "Jambo Grill",
+"website": "https://jambogrill.ca/",
+"city": "Vancouver",
+"region": "British Columbia",
+"lat": 49.234959,
+"lng": -123.037182,
+"country": "CA"
+},
+{
+"slug": "osm/node/5368656861",
+"name": "Blue Sky Supermarket",
+"website": "https://blueskysupermarket.com",
+"city": "Toronto",
+"region": "Ontario",
+"lat": 43.719588,
+"lng": -79.511504,
+"country": "CA"
+},
+{
+"slug": "osm/node/5379242125",
+"name": "Diwa Classic Indian Cuisine",
+"website": "http://www.diwaindiancuisine.com/",
+"city": "Guelph",
+"region": "Ontario",
+"lat": 43.542229,
+"lng": -80.289792,
+"country": "CA"
+},
+{
+"slug": "osm/node/5459509221",
+"name": "Jamil's Chaat House",
+"website": "https://jamils.ca",
+"city": "Toronto",
+"region": "Ontario",
+"lat": 43.643664,
+"lng": -79.422035,
+"country": "CA"
+},
+{
+"slug": "osm/node/5509086006",
+"name": "Symposium Cafe Restaurant Ajax",
+"website": "https://symposiumcafe.com/locations/ajax-restaurants",
+"city": "Ajax",
+"region": "Ontario",
+"lat": 43.884202,
+"lng": -79.018079,
+"country": "CA"
+},
+{
+"slug": "osm/node/5509115186",
+"name": "Symposium Cafe Restaurant Markham",
+"website": "https://symposiumcafe.com/locations/markham-restaurants",
+"city": "Markham",
+"region": "Ontario",
+"lat": 43.896768,
+"lng": -79.319154,
+"country": "CA"
+},
+{
+"slug": "osm/node/5509145767",
+"name": "Symposium Cafe Restaurant Aurora",
+"website": "https://symposiumcafe.com/locations/aurora-restaurants",
+"city": "Aurora",
+"region": null,
+"lat": 44.015426,
+"lng": -79.448379,
+"country": "CA"
+},
+{
+"slug": "osm/node/5509213752",
+"name": "Symposium Cafe Restaurant Barrie",
+"website": "https://symposiumcafe.com/locations/barrie-restaurants",
+"city": "Barrie",
+"region": "Ontario",
+"lat": 44.41438,
+"lng": -79.680512,
+"country": "CA"
+},
+{
+"slug": "osm/node/5509310981",
+"name": "Symposium Cafe Restaurant Guelph",
+"website": "https://symposiumcafe.com/locations/guelph-restaurants",
+"city": "Guelph",
+"region": "Ontario",
+"lat": 43.517748,
+"lng": -80.234593,
+"country": "CA"
+},
+{
+"slug": "osm/node/5509330019",
+"name": "Symposium Cafe Restaurant Brantford",
+"website": "https://symposiumcafe.com/locations/brantford-restaurants",
+"city": "Brantford",
+"region": "Ontario",
+"lat": 43.164149,
+"lng": -80.273852,
+"country": "CA"
+},
+{
+"slug": "osm/node/5509341573",
+"name": "Symposium Cafe Restaurant Stoney Creek",
+"website": "https://symposiumcafe.com/locations/stoney-creek-restaurants",
+"city": "Stoney Creek",
+"region": "Ontario",
+"lat": 43.174679,
+"lng": -79.779172,
+"country": "CA"
+},
+{
+"slug": "osm/node/5509370519",
+"name": "Symposium Cafe Restaurant Waterdown",
+"website": "https://symposiumcafe.com/locations/waterdown-restaurants",
+"city": "Waterdown",
+"region": "Ontario",
+"lat": 43.332741,
+"lng": -79.897259,
+"country": "CA"
+},
+{
+"slug": "osm/node/5509407933",
+"name": "Symposium Cafe Restaurant Lindsay",
+"website": "https://symposiumcafe.com/locations/lindsay-restaurants",
+"city": "Lindsay",
+"region": null,
+"lat": 44.348472,
+"lng": -78.764954,
+"country": "CA"
+},
+{
+"slug": "osm/node/5750797645",
+"name": "In and Out Donair",
+"website": "https://inandoutdonair.com/",
+"city": "Vancouver",
+"region": "British Columbia",
+"lat": 49.26286,
+"lng": -123.05636,
+"country": "CA"
+},
+{
+"slug": "osm/node/577454528",
+"name": "Shamshiri Restaurant",
+"website": "https://shamshiri.ca",
+"city": "Toronto",
+"region": "Ontario",
+"lat": 43.666729,
+"lng": -79.385493,
+"country": "CA"
+},
+{
+"slug": "osm/node/5891726681",
+"name": "Méga Vrac",
+"website": "https://megavrac.com/",
+"city": "Montréal",
+"region": "Quebec",
+"lat": 45.534219,
+"lng": -73.57351,
+"country": "CA"
+},
+{
+"slug": "osm/node/6136798870",
+"name": "Sabra Kosher Bakery & Restaurant",
+"website": "https://sabrakosher.com/",
+"city": "Vancouver",
+"region": "British Columbia",
+"lat": 49.251337,
+"lng": -123.127296,
+"country": "CA"
+},
+{
+"slug": "osm/node/6241032644",
+"name": "Mnimes Restaurant",
+"website": "https://mnimesrestaurantbar.ca/",
+"city": "Vancouver",
+"region": "British Columbia",
+"lat": 49.225749,
+"lng": -123.066213,
+"country": "CA"
+},
+{
+"slug": "osm/node/6425679976",
+"name": "Abattoir les Viandes du Pontiac",
+"website": "https://abattoirlesviandesdupontiac.com",
+"city": "Shawville",
+"region": null,
+"lat": 45.59736,
+"lng": -76.483841,
+"country": "CA"
+},
+{
+"slug": "osm/node/6606621408",
+"name": "La Rosh",
+"website": "https://rollsbylarosh.com/",
+"city": "Ajax",
+"region": "Ontario",
+"lat": 43.879015,
+"lng": -79.027451,
+"country": "CA"
+},
+{
+"slug": "osm/node/6704351984",
+"name": "Domino's",
+"website": "https://pizza.dominos.ca/Kitchener-Ontario-10477/",
+"city": "Kitchener-Waterloo",
+"region": "Ontario",
+"lat": 43.440863,
+"lng": -80.505733,
+"country": "CA"
+},
+{
+"slug": "osm/node/670911395",
+"name": "Monsieur Shich-Taouk",
+"website": "https://monsieur-shish-taouk.com/",
+"city": "Montréal",
+"region": "Quebec",
+"lat": 45.535747,
+"lng": -73.603555,
+"country": "CA"
+},
+{
+"slug": "osm/node/692160874",
+"name": "The Halal Guys",
+"website": "https://thehalalguys.com/locations/563-yonge-st-toronto-on/",
+"city": "Toronto",
+"region": "Ontario",
+"lat": 43.665206,
+"lng": -79.384523,
+"country": "CA"
+},
+{
+"slug": "osm/node/7104982884",
+"name": "Karabji Grill Lebanese Cuisine",
+"website": "https://facebook.com/100044517414762",
+"city": "White Rock",
+"region": null,
+"lat": 49.021835,
+"lng": -122.807089,
+"country": "CA"
+},
+{
+"slug": "osm/node/7152741189",
+"name": "Palms Shawarma and Mediterranean Cafe",
+"website": "http://palmsshawarma.com",
+"city": "Niagara Falls",
+"region": "Ontario",
+"lat": 43.088953,
+"lng": -79.107473,
+"country": "CA"
+},
+{
+"slug": "osm/node/7235391663",
+"name": "Diana Downtown",
+"website": "https://www.dianadowntown.com/",
+"city": "Guelph",
+"region": "Ontario",
+"lat": 43.547456,
+"lng": -80.250342,
+"country": "CA"
+},
+{
+"slug": "osm/node/7797898021",
+"name": "Symposium Cafe Restaurant & Lounge",
+"website": "https://symposiumcafe.com/locations/waterloo-restaurants",
+"city": "Waterloo",
+"region": "Ontario",
+"lat": 43.44602,
+"lng": -80.574665,
+"country": "CA"
+},
+{
+"slug": "osm/node/7903300655",
+"name": "Satay on the Road",
+"website": "https://satayontheroad.ca/",
+"city": "Toronto",
+"region": "Ontario",
+"lat": 43.705518,
+"lng": -79.37527,
+"country": "CA"
+},
+{
+"slug": "osm/node/7973949700",
+"name": "Pizza Bell",
+"website": "https://pizzabellhamilton.ca/",
+"city": "Hamilton",
+"region": "Ontario",
+"lat": 43.251611,
+"lng": -79.871641,
+"country": "CA"
+},
+{
+"slug": "osm/node/812681630",
+"name": "Marché Nuvo",
+"website": "https://marchenuvo.ca/",
+"city": "Montréal",
+"region": "Quebec",
+"lat": 45.544168,
+"lng": -73.610711,
+"country": "CA"
+},
+{
+"slug": "osm/node/8221541583",
+"name": "Popeyes",
+"website": "https://www.popeyeschicken.ca/store-locator/store/restaurant_240284",
+"city": "Richmond",
+"region": "British Columbia",
+"lat": 49.191689,
+"lng": -123.081131,
+"country": "CA"
+},
+{
+"slug": "osm/node/8495295747",
+"name": "Meltwich Food Co.",
+"website": "https://meltwich.com/location/calgary-17th-ave/",
+"city": "Calgary",
+"region": "Alberta",
+"lat": 51.038171,
+"lng": -114.086549,
+"country": "CA"
+},
+{
+"slug": "osm/node/8626917455",
+"name": "Karoon Restaurant",
+"website": "http://www.karoonrestaurant.ca/",
+"city": "London",
+"region": "Ontario",
+"lat": 42.984545,
+"lng": -81.289113,
+"country": "CA"
+},
+{
+"slug": "osm/node/8722176885",
+"name": "East India Company",
+"website": "https://www.eastindiaco.com/",
+"city": "Winnipeg",
+"region": "Manitoba",
+"lat": 49.888816,
+"lng": -97.143331,
+"country": "CA"
+},
+{
+"slug": "osm/node/8866265214",
+"name": "Anatolia's Gate",
+"website": "https://anatoliasgaterestaurant.com/",
+"city": "Vancouver",
+"region": "British Columbia",
+"lat": 49.218265,
+"lng": -122.95834,
+"country": "CA"
+},
+{
+"slug": "osm/node/9021676220",
+"name": "Khan Sahab Kitchen",
+"website": "https://kitchen.khanmarket.ca/",
+"city": "Vancouver",
+"region": "British Columbia",
+"lat": 49.239551,
+"lng": -123.030273,
+"country": "CA"
+},
+{
+"slug": "osm/node/9021676324",
+"name": "Khan Market",
+"website": "https://khanmarket.ca/",
+"city": "Vancouver",
+"region": "British Columbia",
+"lat": 49.239621,
+"lng": -123.030217,
+"country": "CA"
+},
+{
+"slug": "osm/node/9339116358",
+"name": "Shawarma Royale",
+"website": "https://www.shawarmaroyale.com/",
+"city": "Etobicoke",
+"region": "Ontario",
+"lat": 43.633847,
+"lng": -79.54179,
+"country": "CA"
+},
+{
+"slug": "osm/node/9432606712",
+"name": "Chaat Spot Indian Street Eats",
+"website": "https://www.chaatspot.com/",
+"city": "Stoney Creek",
+"region": "Ontario",
+"lat": 43.215475,
+"lng": -79.64006,
+"country": "CA"
+},
+{
+"slug": "osm/node/9509473462",
+"name": "fritou",
+"website": "https://fritoulaval.ca",
+"city": "Laval",
+"region": "Quebec",
+"lat": 45.558615,
+"lng": -73.766164,
+"country": "CA"
+},
+{
+"slug": "osm/node/9676180925",
+"name": "Damascus Fine Mediterranean Foods",
+"website": "https://www.damascusfinefoods.com/",
+"city": "Calgary",
+"region": "Alberta",
+"lat": 51.038228,
+"lng": -114.077868,
+"country": "CA"
+},
+{
+"slug": "osm/node/9723937178",
+"name": "The Backyard Smokehouse",
+"website": "https://thebackyardsmokehouse.ca/bbq-restaurant-edmonton",
+"city": "Edmonton",
+"region": "Alberta",
+"lat": 53.597452,
+"lng": -113.572318,
+"country": "CA"
+},
+{
+"slug": "osm/node/9807883312",
+"name": "Mazaj Shawarma & Juice Bar",
+"website": "https://calgarymazaj.ca/",
+"city": "Calgary",
+"region": "Alberta",
+"lat": 51.046756,
+"lng": -114.067167,
+"country": "CA"
+},
+{
+"slug": "osm/node/9826799690",
+"name": "Chicago Deep Dish Pizza",
+"website": "https://chicagodeepdish.com/",
+"city": "Calgary",
+"region": "Alberta",
+"lat": 51.037715,
+"lng": -114.070154,
+"country": "CA"
+},
+{
+"slug": "osm/node/9892224200",
+"name": "Champion Döner Kebab",
+"website": "https://championdoner.ca",
+"city": "Mississauga",
+"region": "Ontario",
+"lat": 43.608768,
+"lng": -79.582383,
+"country": "CA"
+},
+{
+"slug": "osm/way/103181449",
+"name": "Daanook",
+"website": "https://www.daanook.com/",
+"city": "Winnipeg",
+"region": "Manitoba",
+"lat": 49.896443,
+"lng": -97.140523,
+"country": "CA"
+},
+{
+"slug": "osm/way/1090785356",
+"name": "+86 Mon Poké",
+"website": "https://www.facebook.com/plus86monpoke",
+"city": "Québec",
+"region": null,
+"lat": 46.7498,
+"lng": -71.342108,
+"country": "CA"
+},
+{
+"slug": "osm/way/1147861983",
+"name": "The Big Slice",
+"website": "https://www.thebigslicecanada.ca",
+"city": "Cambridge",
+"region": "Ontario",
+"lat": 43.381817,
+"lng": -80.305602,
+"country": "CA"
+},
+{
+"slug": "osm/way/1151568629",
+"name": "Pizza Hotline",
+"website": "https://www.pizzahotline.ca",
+"city": "Winnipeg",
+"region": "Manitoba",
+"lat": 49.925625,
+"lng": -97.169004,
+"country": "CA"
+},
+{
+"slug": "osm/way/115940312",
+"name": "Real Canadian Superstore",
+"website": "https://www.realcanadiansuperstore.ca/store-locator/details/1540",
+"city": "Airdrie",
+"region": null,
+"lat": 51.302468,
+"lng": -114.009258,
+"country": "CA"
+},
+{
+"slug": "osm/way/1232987837",
+"name": "Saffron De Twa",
+"website": "https://www.saffrondetwah.com/",
+"city": "Hamtramck and Detroit",
+"region": "Ontario",
+"lat": 42.376266,
+"lng": -83.015899,
+"country": "CA"
+},
+{
+"slug": "osm/way/123739198",
+"name": "Walmart Supercentre",
+"website": "https://www.walmart.ca/en/stores-near-me/lethbridge-alberta-3048",
+"city": "Lethbridge",
+"region": "Alberta",
+"lat": 49.657752,
+"lng": -112.796458,
+"country": "CA"
+},
+{
+"slug": "osm/way/1443963443",
+"name": "BTRMLK",
+"website": "https://www.btrmlk.ca",
+"city": "London",
+"region": "Ontario",
+"lat": 42.992881,
+"lng": -81.264667,
+"country": "CA"
+},
+{
+"slug": "osm/way/1443975092",
+"name": "BROWNED",
+"website": "https://www.browned.ca",
+"city": "London",
+"region": "Ontario",
+"lat": 42.992496,
+"lng": -81.264484,
+"country": "CA"
+},
+{
+"slug": "osm/way/1443975093",
+"name": "London Hakka & Momo House",
+"website": "https://londonhakka.com/",
+"city": "London",
+"region": "Ontario",
+"lat": 42.992755,
+"lng": -81.264969,
+"country": "CA"
+},
+{
+"slug": "osm/way/1444024935",
+"name": "Burger Factory",
+"website": "https://burgerfactorylondon.ca",
+"city": "London",
+"region": "Ontario",
+"lat": 42.992884,
+"lng": -81.265837,
+"country": "CA"
+},
+{
+"slug": "osm/way/1444024936",
+"name": "Hakka & Indian Cuisine",
+"website": "https://hakkaindian.ca/",
+"city": "London",
+"region": "Ontario",
+"lat": 42.992983,
+"lng": -81.265891,
+"country": "CA"
+},
+{
+"slug": "osm/way/144562370",
+"name": "FreshCo",
+"website": "https://www.freshco.com/",
+"city": "Kitchener",
+"region": "Ontario",
+"lat": 43.418576,
+"lng": -80.500311,
+"country": "CA"
+},
+{
+"slug": "osm/way/1459444809",
+"name": "BROWNED",
+"website": "https://www.browned.ca",
+"city": "London",
+"region": "Ontario",
+"lat": 42.93184,
+"lng": -81.223323,
+"country": "CA"
+},
+{
+"slug": "osm/way/1466680592",
+"name": "Halal Urban Fresh Meats",
+"website": "http://www.halalmeat2u.com/",
+"city": "Victoria",
+"region": "British Columbia",
+"lat": 48.437975,
+"lng": -123.359035,
+"country": "CA"
+},
+{
+"slug": "osm/way/1527718449",
+"name": "Time Out Market Vancouver",
+"website": "https://www.timeout.com/time-out-market-vancouver",
+"city": "Vancouver",
+"region": "British Columbia",
+"lat": 49.232105,
+"lng": -123.117889,
+"country": "CA"
+},
+{
+"slug": "osm/way/19713278",
+"name": "Real Canadian Superstore",
+"website": "https://www.realcanadiansuperstore.ca/store-locator/details/1575",
+"city": "Calgary",
+"region": "Alberta",
+"lat": 51.136452,
+"lng": -114.161263,
+"country": "CA"
+},
+{
+"slug": "osm/way/224941530",
+"name": "Metro",
+"website": "https://www.metro.ca/trouver-une-epicerie/65",
+"city": "Montreal",
+"region": "Quebec",
+"lat": 45.547404,
+"lng": -73.543044,
+"country": "CA"
+},
+{
+"slug": "osm/way/243505843",
+"name": "Symposium Cafe Restaurant Bolton",
+"website": "https://symposiumcafe.com/locations/bolton-restaurants",
+"city": "Bolton",
+"region": "Ontario",
+"lat": 43.863332,
+"lng": -79.708952,
+"country": "CA"
+},
+{
+"slug": "osm/way/251112667",
+"name": "Walmart Supercentre",
+"website": "https://www.walmart.ca/en/stores-near-me/medicine-hat-ab-3150",
+"city": "Medicine Hat",
+"region": null,
+"lat": 49.993552,
+"lng": -110.643501,
+"country": "CA"
+},
+{
+"slug": "osm/way/293258333",
+"name": "Space Chicken",
+"website": "https://spacechicken.ca/",
+"city": "Vancouver",
+"region": "British Columbia",
+"lat": 49.247402,
+"lng": -123.069439,
+"country": "CA"
+},
+{
+"slug": "osm/way/294097254",
+"name": "Metro",
+"website": "https://metro.ca/",
+"city": "Montréal",
+"region": "Quebec",
+"lat": 45.524079,
+"lng": -73.551573,
+"country": "CA"
+},
+{
+"slug": "osm/way/322093816",
+"name": "Mary Brown's",
+"website": "https://marybrowns.com/",
+"city": "Edmonton",
+"region": "Alberta",
+"lat": 53.476329,
+"lng": -113.417579,
+"country": "CA"
+},
+{
+"slug": "osm/way/326642223",
+"name": "La Shish Airlie",
+"website": "https://www.lashishairlie.ca",
+"city": "Montréal",
+"region": "Quebec",
+"lat": 45.421377,
+"lng": -73.635639,
+"country": "CA"
+},
+{
+"slug": "osm/way/366043448",
+"name": "7-Eleven",
+"website": "https://stores.7-eleven.ca/store/33010",
+"city": "Calgary",
+"region": "Alberta",
+"lat": 51.120524,
+"lng": -114.179043,
+"country": "CA"
+},
+{
+"slug": "osm/way/39606010",
+"name": "Aunty's Kitchen",
+"website": "https://www.auntyskitchen.ca/",
+"city": "Kitchener-Waterloo",
+"region": "Ontario",
+"lat": 43.47221,
+"lng": -80.537271,
+"country": "CA"
+},
+{
+"slug": "osm/way/39606014",
+"name": "Kismet",
+"website": "https://kismetwaterloo.com/",
+"city": "Kitchener-Waterloo",
+"region": "Ontario",
+"lat": 43.472603,
+"lng": -80.537213,
+"country": "CA"
+},
+{
+"slug": "osm/way/39606058",
+"name": "Lazeez Shawarma",
+"website": "https://www.lazeezshawarma.com/#university-phillip",
+"city": "Kitchener-Waterloo",
+"region": "Ontario",
+"lat": 43.472422,
+"lng": -80.538738,
+"country": "CA"
+},
+{
+"slug": "osm/way/447587656",
+"name": "Yummy Touch Kitchen",
+"website": "https://www.yummytouch.ca/",
+"city": "Ottawa",
+"region": "Ontario",
+"lat": 45.394628,
+"lng": -75.605449,
+"country": "CA"
+},
+{
+"slug": "osm/way/470444125",
+"name": "Chili Craft Pizza",
+"website": "https://www.chilicraft.ca/",
+"city": "Ottawa",
+"region": "Ontario",
+"lat": 45.269944,
+"lng": -75.753982,
+"country": "CA"
+},
+{
+"slug": "osm/way/497782773",
+"name": "Tim Hortons",
+"website": "https://locations.timhortons.ca/en/on/fergus/133-st-andrews-st-e",
+"city": "Fergus",
+"region": null,
+"lat": 43.706559,
+"lng": -80.377594,
+"country": "CA"
+},
+{
+"slug": "osm/way/520926519",
+"name": "Shawerma Plus",
+"website": "https://shawermaplus.com/",
+"city": "Kitchener-Waterloo",
+"region": "Ontario",
+"lat": 43.47217,
+"lng": -80.537194,
+"country": "CA"
+},
+{
+"slug": "osm/way/543627025",
+"name": "Ammar Halal Meats",
+"website": "https://ammarhalalmeats.com/",
+"city": "Kitchener-Waterloo",
+"region": "Ontario",
+"lat": 43.469161,
+"lng": -80.48525,
+"country": "CA"
+},
+{
+"slug": "osm/way/551174466",
+"name": "Circle K",
+"website": "https://www.circlek.com/ca/ontario/store-locator/CA/fergus/101-st-andrew-street-e/0862051",
+"city": "Fergus",
+"region": null,
+"lat": 43.706203,
+"lng": -80.377981,
+"country": "CA"
+},
+{
+"slug": "osm/way/58942330",
+"name": "Blue Sky Supermarket",
+"website": "https://blueskysupermarket.com/",
+"city": "Pickering",
+"region": "Ontario",
+"lat": 43.842804,
+"lng": -79.064093,
+"country": "CA"
+},
+{
+"slug": "osm/way/59263651",
+"name": "A&W",
+"website": "https://web.aw.ca/en/locations/4236/st-catharines/4236-welland-avenue",
+"city": "St. Catharines",
+"region": "Ontario",
+"lat": 43.175883,
+"lng": -79.211092,
+"country": "CA"
+},
+{
+"slug": "osm/way/612407125",
+"name": "Crepe Castle",
+"website": "https://www.crepecastle.ca/",
+"city": "Oshawa",
+"region": "Ontario",
+"lat": 43.931283,
+"lng": -78.878655,
+"country": "CA"
+},
+{
+"slug": "osm/way/617191789",
+"name": "Yemen Gate",
+"website": "https://www.yemengate.ca/",
+"city": "Ottawa",
+"region": "Ontario",
+"lat": 45.379838,
+"lng": -75.667476,
+"country": "CA"
+},
+{
+"slug": "osm/way/661951666",
+"name": "Top Shawarma House",
+"website": "https://www.topshawarmahouse.com/",
+"city": "Brampton",
+"region": "Ontario",
+"lat": 43.74936,
+"lng": -79.697818,
+"country": "CA"
+},
+{
+"slug": "osm/way/696130309",
+"name": "Koja Sushi Restaurant",
+"website": "https://www.kojasushi.com/",
+"city": "Dearborn",
+"region": "Ontario",
+"lat": 42.320448,
+"lng": -83.181061,
+"country": "CA"
+},
+{
+"slug": "osm/way/709271126",
+"name": "Shawarma Station",
+"website": "https://ottawashawarmastation.ca",
+"city": "Ottawa",
+"region": "Ontario",
+"lat": 45.352335,
+"lng": -75.646056,
+"country": "CA"
+},
+{
+"slug": "osm/way/787833926",
+"name": "Rise N' Shine Diner",
+"website": "https://www.risenshinediner.ca",
+"city": "Windsor",
+"region": "Ontario",
+"lat": 42.314747,
+"lng": -83.050457,
+"country": "CA"
+}
+]

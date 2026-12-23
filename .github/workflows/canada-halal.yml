@@ -1,0 +1,76 @@
+name: Canada halal (certifier lists and businesses' own websites)
+
+# Reads halal certifiers' own public lists for Canada (HMA first; others once we know how their list loads) and the
+# websites of Canadian places that might serve halal, for a plain halal statement on the business's own site.
+# robots.txt respected, one page at a time per site. Results go to the canada-halal branch; nothing reaches the app
+# until a reviewed import step. Public repo, so free. See data-pipeline/canada_halal.py.
+on:
+  workflow_dispatch:
+    inputs:
+      steps:
+        description: 'Which steps (comma list: probe,hma,overture,evidence)'
+        required: true
+        default: 'probe,hma,overture,evidence'
+      probe_urls:
+        description: 'Pages to save as they are (space separated)'
+        required: false
+        default: 'https://isnahalal.com/certified-clients/ https://isnahalal.com/certified-companies/ https://isnahalal.com/business-category/restaurants/ https://isnahalal.com/wp-json/ https://www.chfcahalal.com/certified-businesses/ https://www.chfcahalal.com/wp-json/ https://hmacanada.org/hma-certified-stores/ https://hmacanada.org/certified-outlets-3/ https://isnahalal.com/terms-and-conditions/ https://www.chfcahalal.com/terms-and-conditions/'
+      limit:
+        description: 'Most websites to read'
+        required: false
+        default: '6000'
+permissions:
+  contents: write
+concurrency:
+  group: canada-halal
+  cancel-in-progress: false
+jobs:
+  lists:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -q duckdb
+      - name: Keep the last results (map points already found, earlier steps)
+        run: |
+          mkdir -p out
+          if git fetch -q origin canada-halal; then git archive FETCH_HEAD | tar -x -C out; fi
+          ls -R out | head -30
+      - name: Save a few pages as they are
+        if: contains(inputs.steps, 'probe')
+        run: python3 -u data-pipeline/canada_halal.py probe out ${{ inputs.probe_urls }}
+      - name: HMA's current lists and outlet pages
+        if: contains(inputs.steps, 'hma')
+        run: |
+          python3 -u data-pipeline/canada_halal.py hma out
+          python3 -u data-pipeline/canada_halal.py geocode out out/hma/outlets.json
+      - name: Overture places in Canada that might serve halal
+        if: contains(inputs.steps, 'overture')
+        run: python3 -u data-pipeline/canada_halal.py overture out
+      - name: Publish to the canada-halal branch
+        run: bash data-pipeline/publish_branch.sh out canada-halal "Canada halal lists $(date -u +%Y-%m-%d)"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+  websites:
+    needs: lists
+    if: contains(inputs.steps, 'evidence')
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: The lists from the first job
+        run: |
+          mkdir -p out
+          git fetch -q origin canada-halal && git archive FETCH_HEAD | tar -x -C out
+      - name: Read each place's own website
+        run: python3 -u data-pipeline/canada_halal.py evidence out out/overture/candidates.json data-pipeline/canada_existing.json --limit=${{ inputs.limit }}
+      - name: Publish to the canada-halal branch
+        run: bash data-pipeline/publish_branch.sh out canada-halal "Canada halal websites $(date -u +%Y-%m-%d)"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

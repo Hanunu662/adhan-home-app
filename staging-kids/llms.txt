@@ -118,6 +118,7 @@ Seerah, Arabic, languages, hadith and books. Start: https://hanunu662.github.io/
 - [Adhkar](https://hanunu662.github.io/adhan-home-app/staging-kids/adhkar): Daily remembrance: morning, evening and after salah
 - [Hadith](https://hanunu662.github.io/adhan-home-app/staging-kids/hadith): From al-Bukhari, Muslim and more
 - [Six Kalimas](https://hanunu662.github.io/adhan-home-app/staging-kids/kalimas): With meanings, to memorize
+- [How to make wudu](https://hanunu662.github.io/adhan-home-app/staging-kids/wudu-guide): The washing before prayer, step by step
 - [How to pray](https://hanunu662.github.io/adhan-home-app/staging-kids/prayer-guide): Step by step for every school, with what to say
 - [What works where](https://hanunu662.github.io/adhan-home-app/staging-kids/what-works): Reminders, the adhan, Fajr alarm, Ayah lock and more on a website, an installed web app and the phone apps
 - [Sunnah and wellbeing](https://hanunu662.github.io/adhan-home-app/staging-kids/wellbeing): Black seed, honey, dates, miswak, with sources

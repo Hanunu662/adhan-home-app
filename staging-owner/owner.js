@@ -82,7 +82,7 @@ function why(sec) {
   if (!sec) return 'Not available.';
   if (sec.waiting === 'preview') return 'Live numbers show on the real dashboard after you sign in. This preview only has the parts that come from the repo.';
   if (sec.waiting === 'migration') return 'Switches on once you approve the dashboard\'s database change on the live app.';
-  if (sec.waiting === 'facts') return 'Comes from the repo and shows here once the dashboard\'s database change is approved and the facts are sent.';
+  if (sec.waiting === 'facts') return 'Comes from the repo with the next facts upload (the owner-facts workflow on GitHub). The private preview has it meanwhile.';
   if (sec.missing) return 'This database doesn\'t have it.';
   return '';
 }
@@ -176,6 +176,11 @@ async function load() {
   let facts = {}; let factsState = 'ok';
   if (f.error) factsState = isMissing(f.error) ? 'missing' : 'error';
   else facts = f.data || {};
+  // Nothing sent from the repo yet (GitHub Actions can't run): load the facts bundled into the server function.
+  if (factsState === 'ok' && !Object.keys(facts).length && (await refreshFacts()) === 'ok') {
+    const again = await sb.rpc('owner_facts');
+    if (!again.error) facts = again.data || {};
+  }
   // Billing switch (Stripe test mode) and mosques on a paid plan, where the database has them.
   const [billing, msubs] = await Promise.all([
     fetch(`${cfg.url}/functions/v1/billing/status`).then((r) => r.json()).catch(() => null),
@@ -188,6 +193,13 @@ async function load() {
     dash.mosques.paying_test = live.filter((m) => m.test_mode).length;
   }
   return { dash, facts, mode, factsState };
+}
+async function refreshFacts() {
+  try {
+    const { data } = await sb.auth.getSession();
+    const r = await fetch(`${cfg.url}/functions/v1/owner-facts/refresh`, { method: 'POST', headers: { Authorization: `Bearer ${data.session?.access_token}`, apikey: cfg.key, 'Content-Type': 'application/json' }, body: '{}' });
+    return r.ok ? 'ok' : r.status === 404 ? 'none' : 'error';
+  } catch { return 'error'; }
 }
 const fact = (S, key) => (S.facts[key] && S.facts[key].data) || null;
 const factWait = (S) => ({ waiting: 'facts' });
@@ -380,6 +392,7 @@ function renderMarket(S) {
   };
   return html`${filters}
     ${MARKET.seg !== 'mosque' ? html`<div class="card"><h3>Main plans in the ${MARKET.cc} store</h3><p class="faint">Each app's main yearly and monthly plan, picked by the item's name on its App Store page (pages also list old and intro prices; every item is under the app below). CAD values use the ${mk.generated} exchange rates, for comparison only.</p>${mainTable}</div>` : html`<div class="card"><h3>Mosque products</h3><p class="faint">Prices from each vendor's own page (or a directory where the vendor hides them), with the date checked. "$" prices are recorded as USD.</p></div>`}
+    ${mk.compact ? html`<p class="faint" style="margin-top:10px">${MARKET.seg === 'mosque' ? 'Mosque product prices' : 'The full list of each app\'s store items'} come with the next full facts upload (GitHub Actions). The private preview has them meanwhile.</p>` : ''}
     <div style="margin-top:10px">${apps.map(appCard)}</div>
     <p class="faint">Collected ${mk.generated} from App Store and vendor pages. Google Play doesn't show prices on the web. Refresh: docs/market/README.md.</p>`;
 }
@@ -461,6 +474,7 @@ function renderAll() {
   const fu = Object.entries(S.facts || {}).map(([k, v]) => `${k} ${when(v.updated_at)}`).join(', ');
   const build = fact(S, 'build');
   $('footer').innerHTML = put(html`<p>${cfg.label}. Numbers worked out ${when(S.dash.generated_at)} (Toronto time).${fu ? ` Repo facts sent: ${fu}.` : ''}${build ? ` From commit ${build.commit}.` : ''}</p>
+    <p><button class="btn btn-ghost" type="button" id="facts-refresh">Load the latest repo facts</button></p>
     <p>Counts only: no names, emails or addresses are shown here. Fonts: Fraunces and Figtree (SIL Open Font License). Uses supabase-js (MIT).</p>`);
   $('hero-sub').textContent = `Updated ${when(S.dash.generated_at)}`;
   watchNav();
@@ -525,6 +539,13 @@ $('btn-google').addEventListener('click', async () => {
 });
 $('signout').addEventListener('click', async () => { await sb.auth.signOut(); STATE = null; $('content').innerHTML = ''; show('signin'); });
 $('refresh').addEventListener('click', refresh);
+document.addEventListener('click', async (e) => {
+  if (e.target.id !== 'facts-refresh') return;
+  e.target.disabled = true;
+  const done = await refreshFacts();
+  e.target.textContent = done === 'ok' ? 'Loaded' : done === 'none' ? 'Nothing new to load' : 'Couldn\'t load them';
+  if (done === 'ok') refresh();
+});
 document.addEventListener('click', async (e) => {
   if (e.target.id !== 'billing-setup') return;
   e.target.disabled = true;

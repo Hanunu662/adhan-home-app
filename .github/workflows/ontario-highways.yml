@@ -1,0 +1,23 @@
+name: Ontario highways (401, QEW, 400) for the road-trip helper
+
+# OpenStreetMap's route relations for Ontario's 401, QEW and 400, thinned to about a point a kilometre, plus the
+# towns along them. Adhanest uses them to list halal stops near the highway between two towns. Results go to the
+# ontario-highways branch. © OpenStreetMap contributors, ODbL 1.0. Public repo, so free.
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  read:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python3 -u data-pipeline/ontario_highways.py out
+      - name: Publish to the ontario-highways branch
+        run: bash data-pipeline/publish_branch.sh out ontario-highways "Ontario highways $(date -u +%Y-%m-%d)"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

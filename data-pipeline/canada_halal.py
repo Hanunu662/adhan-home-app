@@ -155,10 +155,17 @@ def hma(out):
         title = re.search(r'(?is)<title>(.*?)</title>', t)
         name = html.unescape((crumb.group(1) if crumb else (title.group(1) if title else '')).replace('\\u0026', '&').replace('\\/', '/'))
         name = re.split(r'\s+[|–-]\s+', name)[0].strip() or l['label']
-        # The outlet card: from "Certified Restaurant"/"Certified Store" to the "All ..." link after it.
-        start = next((txt.find(k) for k in ('Certified Restaurant ', 'Certified Store ', 'Certified Outlet ') if txt.find(k) >= 0), -1)
-        end = txt.find('All ', start + 20) if start >= 0 else -1
-        card = txt[start:end if end > start else start + 700] if start >= 0 else ''
+        # The outlet card: from "Certified Restaurant"/"Certified Store" to the "All ..." link after it. Store pages put
+        # the name, phone and address before "Certified Products" / "Certified Outlet Overview" instead.
+        start = next((txt.find(k) for k in ('Certified Restaurant ', 'Certified Store ') if txt.find(k) >= 0), -1)
+        if start >= 0:
+            end = txt.find('All ', start + 20)
+            card = txt[start:end if end > start else start + 700]
+        else:
+            stop = min([i for i in (txt.find('Certified Products'), txt.find('Certified Outlet Overview')) if i >= 0] or [-1])
+            at0 = txt.rfind(name, 0, stop) if stop > 0 else -1
+            card = txt[max(0, at0 - 40):stop] if at0 >= 0 else (txt[max(0, stop - 700):stop] if stop > 0 else '')
+        head = txt[:min(len(txt), 2500)]
         at = card.find(name)
         addr = hma_address(card[at + len(name):] if at >= 0 else card[card.find(' ') + 1:]) if card else None
         scope = re.search(r'Certified Products (.{3,300}?) Certified Outlet Overview', txt)
@@ -167,7 +174,7 @@ def hma(out):
         valid = re.search(r'(?i)(?:valid|expir\w*|until)\s*(?:date)?\s*:?\s*([A-Z][a-z]+ \d{1,2},? \d{4}|\d{4}-\d{2}-\d{2}|\d{1,2}/\d{1,2}/\d{4})', txt)
         rows.append({**l, 'page': fu, 'name': name, 'address': addr, 'phone': phone.group(0) if phone else None, 'website': web.group(0) if web else None,
                      'scope': flat(scope.group(1)) if scope else None, 'valid_until_text': valid.group(1) if valid else None,
-                     'card': card[:900], 'read_on': TODAY})
+                     'card': card[:900], 'head': head, 'read_on': TODAY})
         if i % 20 == 0:
             print(i, 'outlet pages read', flush=True)
     (d / 'outlets.json').write_text(json.dumps({'read_on': TODAY, 'lists': lists, 'outlets': rows}, ensure_ascii=False, indent=1))

@@ -19,10 +19,14 @@ on:
         description: 'Most websites to read'
         required: false
         default: '6000'
+      branch:
+        description: 'Branch for the results'
+        required: false
+        default: 'canada-halal'
 permissions:
   contents: write
 concurrency:
-  group: canada-halal
+  group: canada-halal-${{ inputs.branch }}
   cancel-in-progress: false
 jobs:
   lists:
@@ -37,7 +41,7 @@ jobs:
       - name: Keep the last results (map points already found, earlier steps)
         run: |
           mkdir -p out
-          if git fetch -q origin canada-halal; then git archive FETCH_HEAD | tar -x -C out; fi
+          if git fetch -q origin ${{ inputs.branch }}; then git archive FETCH_HEAD | tar -x -C out; elif git fetch -q origin canada-halal; then git archive FETCH_HEAD | tar -x -C out; fi
           ls -R out | head -30
       - name: Save a few pages as they are
         if: contains(inputs.steps, 'probe')
@@ -51,7 +55,7 @@ jobs:
         if: contains(inputs.steps, 'overture')
         run: python3 -u data-pipeline/canada_halal.py overture out
       - name: Publish to the canada-halal branch
-        run: bash data-pipeline/publish_branch.sh out canada-halal "Canada halal lists $(date -u +%Y-%m-%d)"
+        run: bash data-pipeline/publish_branch.sh out ${{ inputs.branch }} "Canada halal lists $(date -u +%Y-%m-%d)"
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
   websites:
@@ -67,10 +71,10 @@ jobs:
       - name: The lists from the first job
         run: |
           mkdir -p out
-          git fetch -q origin canada-halal && git archive FETCH_HEAD | tar -x -C out
+          git fetch -q origin ${{ inputs.branch }} && git archive FETCH_HEAD | tar -x -C out
       - name: Read each place's own website
         run: python3 -u data-pipeline/canada_halal.py evidence out out/overture/candidates.json data-pipeline/canada_existing.json --limit=${{ inputs.limit }}
       - name: Publish to the canada-halal branch
-        run: bash data-pipeline/publish_branch.sh out canada-halal "Canada halal websites $(date -u +%Y-%m-%d)"
+        run: bash data-pipeline/publish_branch.sh out ${{ inputs.branch }} "Canada halal websites $(date -u +%Y-%m-%d)"
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

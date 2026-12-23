@@ -1,0 +1,277 @@
+# Adhanest
+
+> A free Islamic companion app (web app, installable on a phone): prayer times and the adhan, the Quran with many reciters, word-by-word highlighting, tafsir and memorization, hadith collections, duas and dhikr, Arabic and 14 other languages, the Seerah, an Islamic library, mosques, halal food, events, Hajj and Umrah, and Ask Adhanest. Version 185.
+
+## How to look at it
+
+- Live app: https://hanunu662.github.io/adhan-home-app/staging-umrah/
+- The screens are drawn with JavaScript. An AI agent with a real browser can open any address below and use the app; a plain fetch of a page returns a short description of that screen.
+- No account is needed: choose "Continue as a guest". Everything is free during the beta. Please don't create accounts or submit forms; testing as a guest changes nothing on the server.
+- When you report a problem, give the address, the steps, what you expected and what you saw, and say which browser and device (or emulation) you used.
+
+## Home
+
+Today: prayer times, your day, shortcuts. Start: https://hanunu662.github.io/adhan-home-app/staging-umrah/
+
+### Today
+
+- [Prayer times](https://hanunu662.github.io/adhan-home-app/staging-umrah/): Today’s times, the next prayer and the adhan
+- [Day schedule](https://hanunu662.github.io/adhan-home-app/staging-umrah/schedule): Your day around the prayers: sunnah fasts, tahajjud, adhkar and your own plans and calendar
+- [My day](https://hanunu662.github.io/adhan-home-app/staging-umrah/today): Tick off each prayer, today’s goals and your week
+- [Sleep mode](https://hanunu662.github.io/adhan-home-app/staging-umrah/sleep): Adhkar before sleeping, then Quran that fades out on a timer
+- [Wake for Fajr](https://hanunu662.github.io/adhan-home-app/staging-umrah/fajr-alarm): An alarm that moves with Fajr every day
+- [Ayah lock](https://hanunu662.github.io/adhan-home-app/staging-umrah/ayah-lock): Read an ayah before Instagram, TikTok or any app you choose
+- [Lock apps at prayer time](https://hanunu662.github.io/adhan-home-app/staging-umrah/app-lock): iPhone: open Instagram or TikTok after the adhan and see Time to pray first
+- [Dreams](https://hanunu662.github.io/adhan-home-app/staging-umrah/dreams): A private dream journal, the Sunnah after good and bad dreams, and al-Nabulsi’s meanings with the page
+- [Missed prayers](https://hanunu662.github.io/adhan-home-app/staging-umrah/qada): Keep count of prayers to make up (qada)
+- [Tasbih and counters](https://hanunu662.github.io/adhan-home-app/staging-umrah/counter): Count any dhikr with a target, or Salawat, after salah and duas with a picture
+- [Qibla](https://hanunu662.github.io/adhan-home-app/staging-umrah/qibla): A live compass that points to the Kaaba
+- [Makkah and Madinah live](https://hanunu662.github.io/adhan-home-app/staging-umrah/live): Watch the Haramain, with the prayer times there
+
+## Quran
+
+Read, listen, understand and memorize. Start: https://hanunu662.github.io/adhan-home-app/staging-umrah/quran
+
+### Read
+
+- [Read the Quran](https://hanunu662.github.io/adhan-home-app/staging-umrah/quran): Every surah with translations, word by word and audio
+- [Mushaf](https://hanunu662.github.io/adhan-home-app/staging-umrah/mushaf/1): Page by page, all 604 pages of the Madinah mushaf
+- [Search the Quran](https://hanunu662.github.io/adhan-home-app/staging-umrah/quran-search): Find any verse by its words, in Arabic or English
+- [Quran reading history](https://hanunu662.github.io/adhan-home-app/staging-umrah/quran-history): The surahs you’ve been in and verses read each day
+- [Offline Quran](https://hanunu662.github.io/adhan-home-app/staging-umrah/quran-downloads): Download the whole Quran, recitations and translations
+- [Verse collections](https://hanunu662.github.io/adhan-home-app/staging-umrah/collections): Favourite Ayahs, Quranic Duas and your own lists
+- [Quran reminders](https://hanunu662.github.io/adhan-home-app/staging-umrah/quran-reminders): Daily reading, Hifz and a planned session
+- [Quran player](https://hanunu662.github.io/adhan-home-app/staging-umrah/player): What’s playing, with repeat, speed and sleep timer
+
+### Listen
+
+- [Quran audio library](https://hanunu662.github.io/adhan-home-app/staging-umrah/reciters): 200+ reciters, riwayat, save surahs to listen offline
+- [Choose a sheikh](https://hanunu662.github.io/adhan-home-app/staging-umrah/read/sheikhs): The voice that recites while you read
+
+### Understand
+
+- [Tafsir](https://hanunu662.github.io/adhan-home-app/staging-umrah/tafsir/1%3A1): Scholars’ tafsir and translations side by side, in 40+ languages
+
+### Memorize and practise
+
+- [Hifz](https://hanunu662.github.io/adhan-home-app/staging-umrah/hifz): Memorize the Quran with repetition and review
+- [Check my recitation](https://hanunu662.github.io/adhan-home-app/staging-umrah/recite): Read aloud and see the words to work on
+- [Tajweed check](https://hanunu662.github.io/adhan-home-app/staging-umrah/tajweed/1): Recite one ayah: each word’s vowels, madd, ghunnah and qalqalah
+- [Learn a short surah](https://hanunu662.github.io/adhan-home-app/staging-umrah/practice/1): Line by line, repeat after the sheikh
+
+## Learn
+
+Seerah, Arabic, languages, hadith and books. Start: https://hanunu662.github.io/adhan-home-app/staging-umrah/learn
+
+### Seerah and stories
+
+- [Seerah](https://hanunu662.github.io/adhan-home-app/staging-umrah/sira): The life of the Prophet ﷺ, the stories and every-day duas
+- [The life of the Prophet ﷺ](https://hanunu662.github.io/adhan-home-app/staging-umrah/books/seerah): The whole life in 28 chapters, from the classical books
+- [Seerah timeline](https://hanunu662.github.io/adhan-home-app/staging-umrah/seerah): The key moments, quickly
+- [Prophets](https://hanunu662.github.io/adhan-home-app/staging-umrah/prophets): Adam to Muhammad ﷺ, as a path
+- [Sahaba](https://hanunu662.github.io/adhan-home-app/staging-umrah/books/companions): The Companions and their lives
+- [The imams](https://hanunu662.github.io/adhan-home-app/staging-umrah/collection/imams): Abu Hanifah to al-Bukhari
+
+### Arabic
+
+- [Arabic path](https://hanunu662.github.io/adhan-home-app/staging-umrah/course): Speaking, Quran Arabic and basics, a few minutes a day
+- [Quran Arabic](https://hanunu662.github.io/adhan-home-app/staging-umrah/course): The words you say in salah
+- [Arabic letters](https://hanunu662.github.io/adhan-home-app/staging-umrah/qaida): All 29 letters, with sounds and a quiz
+- [Noorani Qaida](https://hanunu662.github.io/adhan-home-app/staging-umrah/noorani): Read the Quran letters, lesson by lesson
+
+### Other languages
+
+- [Urdu](https://hanunu662.github.io/adhan-home-app/staging-umrah/languages/urdu): Phrases for Pakistan and India
+- [Hindi](https://hanunu662.github.io/adhan-home-app/staging-umrah/languages/hindi): Phrases for India
+- [Punjabi](https://hanunu662.github.io/adhan-home-app/staging-umrah/languages/punjabi): Phrases for Pakistan and India
+- [Turkish](https://hanunu662.github.io/adhan-home-app/staging-umrah/languages/turkish): Phrases for Türkiye and Cyprus
+- [Bengali](https://hanunu662.github.io/adhan-home-app/staging-umrah/languages/bengali): Phrases for Bangladesh and India
+- [Persian](https://hanunu662.github.io/adhan-home-app/staging-umrah/languages/persian): Phrases for Iran, Afghanistan (Dari) and Tajikistan
+- [Indonesian and Malay](https://hanunu662.github.io/adhan-home-app/staging-umrah/languages/indonesian): Phrases for Indonesia, Malaysia and Brunei
+- [French](https://hanunu662.github.io/adhan-home-app/staging-umrah/languages/french): Phrases for France, Canada, West and North Africa
+- [Spanish](https://hanunu662.github.io/adhan-home-app/staging-umrah/languages/spanish): Phrases for Spain and Latin America
+- [German](https://hanunu662.github.io/adhan-home-app/staging-umrah/languages/german): Phrases for Germany, Austria and Switzerland
+- [Pashto](https://hanunu662.github.io/adhan-home-app/staging-umrah/languages/pashto): Phrases for Afghanistan and Pakistan
+- [Japanese](https://hanunu662.github.io/adhan-home-app/staging-umrah/languages/japanese): Phrases for Japan
+- [Mandarin Chinese](https://hanunu662.github.io/adhan-home-app/staging-umrah/languages/mandarin): Phrases for China, Taiwan and Singapore
+- [Korean](https://hanunu662.github.io/adhan-home-app/staging-umrah/languages/korean): Phrases for South Korea
+
+### Urdu and language games
+
+- [Urdu](https://hanunu662.github.io/adhan-home-app/staging-umrah/urdu): Urdu as Pakistan speaks it: poetry, idioms, conversations and stories
+- [Poetry Canvas](https://hanunu662.github.io/adhan-home-app/staging-umrah/urdu/poetry): Ghalib, Mir, Iqbal and more, written in ink before your eyes
+- [Conversation Worlds](https://hanunu662.github.io/adhan-home-app/staging-umrah/urdu/talk): Chai at the dhaba, a rickshaw, a mehndi: pick what to say
+- [Urdu idioms](https://hanunu662.github.io/adhan-home-app/staging-umrah/urdu/idioms): Muhavare and sayings, with what they really mean
+- [Urdu stories](https://hanunu662.github.io/adhan-home-app/staging-umrah/urdu/stories): Short stories from easy to rich, to read and hear
+- [Spell and build](https://hanunu662.github.io/adhan-home-app/staging-umrah/urdu/spell): Spell Urdu words and build sentences
+- [Word Garden](https://hanunu662.github.io/adhan-home-app/staging-umrah/garden): Every word you learn grows a flower
+- [Word Constellations](https://hanunu662.github.io/adhan-home-app/staging-umrah/constellations): Link the words that share one Arabic root
+- [Word Detective](https://hanunu662.github.io/adhan-home-app/staging-umrah/detective): Crack where a word came from
+- [Ink and Paper](https://hanunu662.github.io/adhan-home-app/staging-umrah/ink): Write Urdu and Arabic letters with a qalam
+- [Language Journey](https://hanunu662.github.io/adhan-home-app/staging-umrah/journey): A market, a home, an airport and a city to explore
+- [Learning style](https://hanunu662.github.io/adhan-home-app/staging-umrah/learn-style): Your level, what to focus on and optional paths
+
+### Hadith, duas and adhkar
+
+- [99 Names of Allah](https://hanunu662.github.io/adhan-home-app/staging-umrah/names): One card for each Name: the Arabic, its meaning and where it’s found
+- [Duas](https://hanunu662.github.io/adhan-home-app/staging-umrah/duas): For every part of the day, with audio
+- [Adhkar](https://hanunu662.github.io/adhan-home-app/staging-umrah/adhkar): Daily remembrance: morning, evening and after salah
+- [Hadith](https://hanunu662.github.io/adhan-home-app/staging-umrah/hadith): From al-Bukhari, Muslim and more
+- [Six Kalimas](https://hanunu662.github.io/adhan-home-app/staging-umrah/kalimas): With meanings, to memorize
+- [How to make wudu](https://hanunu662.github.io/adhan-home-app/staging-umrah/wudu-guide): The washing before prayer, step by step
+- [How to pray](https://hanunu662.github.io/adhan-home-app/staging-umrah/prayer-guide): Step by step for every school, with what to say
+- [What works where](https://hanunu662.github.io/adhan-home-app/staging-umrah/what-works): Reminders, the adhan, Fajr alarm, Ayah lock and more on a website, an installed web app and the phone apps
+- [Sunnah and wellbeing](https://hanunu662.github.io/adhan-home-app/staging-umrah/wellbeing): Black seed, honey, dates, miswak, with sources
+- [Khutbahs](https://hanunu662.github.io/adhan-home-app/staging-umrah/books/khutbahs): Short Friday reminders
+
+### Your learning
+
+- [My learning plan](https://hanunu662.github.io/adhan-home-app/staging-umrah/plan): A weekly plan for Quran, Arabic and study, with reminders
+
+### Books and library
+
+- [Adhanest books](https://hanunu662.github.io/adhan-home-app/staging-umrah/books): Short books in plain English, to read or listen to
+- [Listen: Islamic audiobooks](https://hanunu662.github.io/adhan-home-app/staging-umrah/listen): Books by topic, continue listening, saved books and history
+- [Classical texts](https://hanunu662.github.io/adhan-home-app/staging-umrah/classics): Complete books by the great scholars, in Arabic
+- [Islamic Library](https://hanunu662.github.io/adhan-home-app/staging-umrah/library): Read and listen: thousands of books in 100+ languages, read in the app
+
+### Kids corner
+
+- [Arabic for kids](https://hanunu662.github.io/adhan-home-app/staging-umrah/course): The very first steps
+- [Duas for kids](https://hanunu662.github.io/adhan-home-app/staging-umrah/duas): Eating, sleeping, leaving home
+- [Prophet stories for kids](https://hanunu662.github.io/adhan-home-app/staging-umrah/books/kids-prophets): Adam to Muhammad ﷺ, for young readers
+- [Heroes of Islam](https://hanunu662.github.io/adhan-home-app/staging-umrah/books/kids-companions): The Companions, told for kids
+- [Stories for kids](https://hanunu662.github.io/adhan-home-app/staging-umrah/books/kids): Kindness, honesty and sharing
+
+## Explore
+
+Calendar, mosques, events, Hajj and Umrah. Start: https://hanunu662.github.io/adhan-home-app/staging-umrah/explore
+
+### Calendar and seasons
+
+- [Ramadan](https://hanunu662.github.io/adhan-home-app/staging-umrah/ramadan): Countdown, suhoor and iftar times, a Quran plan and events
+- [Islamic calendar](https://hanunu662.github.io/adhan-home-app/staging-umrah/calendar): Hijri months, Ramadan, Eid and the days to look out for
+
+### Mosques and community
+
+- [Mosques near me](https://hanunu662.github.io/adhan-home-app/staging-umrah/mosques): Iqamah and Jumu’ah times, directions and contact
+- [My masjid](https://hanunu662.github.io/adhan-home-app/staging-umrah/masjid): Your mosque’s times on Home
+- [Islamic events](https://hanunu662.github.io/adhan-home-app/staging-umrah/events): Near you, in your city, worldwide and online
+- [Organiser portal](https://hanunu662.github.io/adhan-home-app/staging-umrah/organizer): Mosques and organisations: get verified and post events
+- [Run a mosque?](https://hanunu662.github.io/adhan-home-app/staging-umrah/mosque/claim): Publish your own iqamah, Jumu’ah and Eid times
+
+### Halal food
+
+- [Halal food](https://hanunu662.github.io/adhan-home-app/staging-umrah/food): Restaurants, groceries and butchers near you or anywhere
+
+### Hajj, Umrah and travel
+
+- [Umrah guide](https://hanunu662.github.io/adhan-home-app/staging-umrah/umrah): Every step, with tawaf and sa’i counters
+- [Umrah, step by step](https://hanunu662.github.io/adhan-home-app/staging-umrah/umrah/guide): Animated, from ihram to the last step, for every school
+- [Do it with me](https://hanunu662.github.io/adhan-home-app/staging-umrah/umrah/with-me): Big round counter for tawaf and sa’i, works offline
+- [Masjid al-Haram in 3D](https://hanunu662.github.io/adhan-home-app/staging-umrah/umrah/view-3d): Turn the mosque and follow the tawaf and sa’i
+- [Rules of ihram](https://hanunu662.github.io/adhan-home-app/staging-umrah/umrah/rules): Allowed and not allowed, and what if a rule is broken
+- [Visiting Madinah](https://hanunu662.github.io/adhan-home-app/staging-umrah/umrah/madinah): The Prophet’s Mosque, the Rawdah, Quba and Uhud
+- [Around Makkah and Madinah](https://hanunu662.github.io/adhan-home-app/staging-umrah/umrah/around): Places, getting around, food, heat and safety
+- [Umrah checklists](https://hanunu662.github.io/adhan-home-app/staging-umrah/umrah/checklists): Packing, documents and health, and a summary to print
+- [Hajj guide](https://hanunu662.github.io/adhan-home-app/staging-umrah/hajj): Day by day, from Mina to the farewell tawaf
+- [Plan an Umrah trip](https://hanunu662.github.io/adhan-home-app/staging-umrah/umrah/trip): Dates, flights, hotels and agencies on one screen
+- [Travel](https://hanunu662.github.io/adhan-home-app/staging-umrah/travel): Search flights and explore destinations
+- [Plan a trip](https://hanunu662.github.io/adhan-home-app/staging-umrah/trip-planner): Prayer times, Qibla, mosques and a day-by-day plan anywhere
+- [My Umrah plan](https://hanunu662.github.io/adhan-home-app/staging-umrah/umrah/plan): Your booked trip, step by step
+- [Umrah visa](https://hanunu662.github.io/adhan-home-app/staging-umrah/umrah/visa): What you need for your passport
+- [Umrah checklist](https://hanunu662.github.io/adhan-home-app/staging-umrah/umrah/packing): What to pack, ticked off as you go
+- [Day by day](https://hanunu662.github.io/adhan-home-app/staging-umrah/umrah/itinerary): A plan for each day of the trip
+- [Makkah and Madinah](https://hanunu662.github.io/adhan-home-app/staging-umrah/umrah/places): The places to visit
+- [Food in Makkah](https://hanunu662.github.io/adhan-home-app/staging-umrah/food): Halal food near the Haramain, in the Halal food guide
+- [Umrah costs](https://hanunu662.github.io/adhan-home-app/staging-umrah/umrah/costs): Compare packages and what’s included
+- [Best dates](https://hanunu662.github.io/adhan-home-app/staging-umrah/umrah/dates): Which weeks are usually cheaper
+- [Book your Umrah](https://hanunu662.github.io/adhan-home-app/staging-umrah/umrah/book): Agencies and mosque groups
+
+### Tools
+
+- [Zakat calculator](https://hanunu662.github.io/adhan-home-app/staging-umrah/zakat): Work out yours, with nisab in gold or silver
+- [Backgrounds and wallpapers](https://hanunu662.github.io/adhan-home-app/staging-umrah/wallpapers): For Home and for your phone
+
+## Me
+
+Your progress, saved things, alerts and settings. Start: https://hanunu662.github.io/adhan-home-app/staging-umrah/me
+
+### Saved and progress
+
+- [Your plans](https://hanunu662.github.io/adhan-home-app/staging-umrah/plans): Trips, Umrah, Ramadan, Quran and learning, where you left them
+- [My bookmarks](https://hanunu662.github.io/adhan-home-app/staging-umrah/saved): Saved verses, notes, mosques and books
+- [Inbox](https://hanunu662.github.io/adhan-home-app/staging-umrah/inbox): Messages and what’s new
+
+### Alerts and sound
+
+- [Notifications](https://hanunu662.github.io/adhan-home-app/staging-umrah/notifications): Adhan alerts, reminders and a test
+- [Tutorials](https://hanunu662.github.io/adhan-home-app/staging-umrah/tutorials): How to use each part of Adhanest, step by step
+- [Focus at prayer time](https://hanunu662.github.io/adhan-home-app/staging-umrah/notifications): A calm screen at each prayer; reminders wait until you’ve prayed
+- [Adhan voice](https://hanunu662.github.io/adhan-home-app/staging-umrah/voice): Choose who calls the adhan
+- [Record your adhan](https://hanunu662.github.io/adhan-home-app/staging-umrah/record): Use your own voice or a family member’s
+- [Speakers in your home](https://hanunu662.github.io/adhan-home-app/staging-umrah/speakers): Alexa, Google Nest, Sonos, HomePod and Bluetooth
+- [ElevenLabs voices](https://hanunu662.github.io/adhan-home-app/staging-umrah/eleven): Your own voices for stories and books
+
+### Settings
+
+- [Islamic preferences](https://hanunu662.github.io/adhan-home-app/staging-umrah/preferences): Tradition, school and perspective: optional and private
+- [App language](https://hanunu662.github.io/adhan-home-app/staging-umrah/preferences): English, العربية, اردو and more
+- [Settings](https://hanunu662.github.io/adhan-home-app/staging-umrah/settings): Prayer times, language, look and more
+- [Location](https://hanunu662.github.io/adhan-home-app/staging-umrah/location): Where your prayer times are for
+- [Prayer time method](https://hanunu662.github.io/adhan-home-app/staging-umrah/method): Calculation method, Asr and high latitudes
+- [Accessibility](https://hanunu662.github.io/adhan-home-app/staging-umrah/accessibility): Text size, contrast, motion, speech and more
+
+### Account
+
+- [Account and family](https://hanunu662.github.io/adhan-home-app/staging-umrah/account): Sync across devices and family profiles
+- [Free and Plus](https://hanunu662.github.io/adhan-home-app/staging-umrah/premium): Everything is free right now, and what may be Plus later
+- [Install Adhanest](https://hanunu662.github.io/adhan-home-app/staging-umrah/install): On your phone, tablet or computer
+
+### Help
+
+- [Take the tour](https://hanunu662.github.io/adhan-home-app/staging-umrah/tour): A quick look round the app
+- [Talk to Adhanest](https://hanunu662.github.io/adhan-home-app/staging-umrah/ask): Ask out loud and hear the answer
+- [Ask Adhanest AI](https://hanunu662.github.io/adhan-home-app/staging-umrah/ask): Cited answers from the Quran, tafsir, hadith and the app; 15 modes
+- [Send feedback](https://hanunu662.github.io/adhan-home-app/staging-umrah/feedback): Report a problem or suggest something
+- [Sources and licences](https://hanunu662.github.io/adhan-home-app/staging-umrah/sources): Where every text, translation and recitation comes from
+- [Test my mic](https://hanunu662.github.io/adhan-home-app/staging-umrah/mictest): Check the app can hear you
+- [Privacy policy](https://hanunu662.github.io/adhan-home-app/staging-umrah/privacy): What stays on your device and what doesn’t
+- [Terms of use](https://hanunu662.github.io/adhan-home-app/staging-umrah/terms): The rules for using Adhanest
+
+## Hadith collections
+
+- Sahih al-Bukhari (صحيح البخاري), al-Bukhari: 7,580 hadith in 97 books; Arabic with English and Urdu. https://hanunu662.github.io/adhan-home-app/staging-umrah/classics/sahih-al-bukhari
+- Sahih Muslim (صحيح مسلم), Muslim ibn al-Hajjaj: 7,360 hadith in 57 books; Arabic with English and Urdu. https://hanunu662.github.io/adhan-home-app/staging-umrah/classics/sahih-muslim
+- Sunan Abi Dawud (سنن أبي داود), Abu Dawud as-Sijistani: 5,272 hadith in 43 books; Arabic with English and Urdu. https://hanunu662.github.io/adhan-home-app/staging-umrah/classics/sunan-abi-dawud
+- Jami' at-Tirmidhi (جامع الترمذي), at-Tirmidhi: 3,924 hadith in 49 books; Arabic with English and Urdu. https://hanunu662.github.io/adhan-home-app/staging-umrah/classics/jami-at-tirmidhi
+- Sunan an-Nasa'i (سنن النسائي), an-Nasa'i: 5,679 hadith in 51 books; Arabic with English and Urdu. https://hanunu662.github.io/adhan-home-app/staging-umrah/classics/sunan-an-nasai
+- Sunan Ibn Majah (سنن ابن ماجه), Ibn Majah: 4,338 hadith in 38 books; Arabic with English and Urdu. https://hanunu662.github.io/adhan-home-app/staging-umrah/classics/sunan-ibn-majah
+- Riyad as-Salihin (رياض الصالحين), an-Nawawi: 1,896 hadith in 20 books; Arabic, each hadith links to its English on sunnah.com. https://hanunu662.github.io/adhan-home-app/staging-umrah/classics/riyad-as-salihin
+- Al-Muwatta (موطأ مالك), Malik ibn Anas: 1,829 hadith in 61 books; Arabic with English and Urdu. https://hanunu662.github.io/adhan-home-app/staging-umrah/classics/muwatta-malik
+- Bulugh al-Maram (بلوغ المرام من أدلة الأحكام), Ibn Hajar al-Asqalani: 1,557 hadith in 16 books; Arabic, each hadith links to its English on sunnah.com. https://hanunu662.github.io/adhan-home-app/staging-umrah/classics/bulugh-al-maram
+- Al-Adab al-Mufrad (الأدب المفرد), al-Bukhari: 1,322 hadith in 57 books; Arabic, each hadith links to its English on sunnah.com. https://hanunu662.github.io/adhan-home-app/staging-umrah/classics/al-adab-al-mufrad
+- Ash-Shama’il al-Muhammadiyyah (الشمائل المحمدية), at-Tirmidhi: 402 hadith in 57 books; Arabic, each hadith links to its English on sunnah.com. https://hanunu662.github.io/adhan-home-app/staging-umrah/classics/shamail-muhammadiyyah
+- Mishkat al-Masabih (مشكاة المصابيح), al-Khatib at-Tabrizi: 5,306 hadith in 29 books; Arabic, each hadith links to its English on sunnah.com. https://hanunu662.github.io/adhan-home-app/staging-umrah/classics/mishkat-al-masabih
+- Musnad Ahmad (مسند أحمد), Ahmad ibn Hanbal: 26,340 hadith in 285 books; Arabic, each hadith links to its English on sunnah.com. https://hanunu662.github.io/adhan-home-app/staging-umrah/classics/musnad-ahmad
+- Sunan ad-Darimi (سنن الدارمي), ad-Darimi: 3,406 hadith in 24 books; Arabic, each hadith links to its English on sunnah.com. https://hanunu662.github.io/adhan-home-app/staging-umrah/classics/sunan-ad-darimi
+- The Forty Hadith of an-Nawawi (الأربعون النووية), an-Nawawi: 42 hadith in 1 books; Arabic with English and Urdu. https://hanunu662.github.io/adhan-home-app/staging-umrah/classics/forty-nawawi
+- Forty Hadith Qudsi (الأحاديث القدسية), Gathered from the hadith books: 40 hadith in 1 books; Arabic with English and Urdu. https://hanunu662.github.io/adhan-home-app/staging-umrah/classics/forty-qudsi
+- The Forty Hadith of Shah Waliullah (الأربعين لشاه ولي الله الدهلوي), Shah Waliullah ad-Dehlawi: 40 hadith in 1 books; Arabic with English and Urdu. https://hanunu662.github.io/adhan-home-app/staging-umrah/classics/forty-dehlawi
+- Hadith Explained (موسوعة الأحاديث النبوية المترجمة), HadeethEnc.com: 2,328 hadith in 1 books; Arabic with English and Urdu. https://hanunu662.github.io/adhan-home-app/staging-umrah/classics/hadeethenc
+
+## Languages you can learn
+
+Arabic (العربية), Urdu (اردو), Hindi (हिन्दी), Punjabi (پنجابی), Turkish (Türkçe), Bengali (বাংলা), Persian (فارسی), Indonesian and Malay (Bahasa), French (Français), Spanish (Español), German (Deutsch), Pashto (پښتو), Japanese (日本語), Mandarin Chinese (中文), Korean (한국어). Lessons other than Arabic are written by Adhanest and marked Beta until a native teacher has checked them.
+
+## Data you can read without JavaScript
+
+- Language courses (JSON): https://hanunu662.github.io/adhan-home-app/staging-umrah/api/v1/languages/index.json, then https://hanunu662.github.io/adhan-home-app/staging-umrah/api/v1/languages/<id>.json
+- Hadith collections, Arabic text (JSON, from open-hadith-data v1.1.0, public domain): https://hanunu662.github.io/adhan-home-app/staging-umrah/data/hadith/ohd-v1.1.0/<collection>/b<book>.json
+- This guide: https://hanunu662.github.io/adhan-home-app/staging-umrah/llms.txt
+
+## Where the content comes from
+
+- Quran text, recitations and word timings are read live from Quran.com (Quran Foundation), mp3quran and EveryAyah, under their terms; they are not copied into the app. Recitation is always a human reciter, never a computer voice.
+- Hadith: hadith-api (public domain) for the six books and others; open-hadith-data (CC0) for Riyad as-Salihin, Bulugh al-Maram, Mishkat and more; explanations from HadeethEnc.com, credited. Grades are shown only as the source gives them.
+- Prayer times are calculated on the device from the chosen method and location; mosque timetables are read from the mosques' own pages.

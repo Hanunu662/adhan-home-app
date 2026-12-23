@@ -1,0 +1,40 @@
+[
+ {
+  "url": "https://www.chfcahalal.com/robots.txt",
+  "final": "https://www.chfcahalal.com/robots.txt",
+  "ok": true,
+  "bytes": 2762,
+  "file": "www-chfcahalal-com-robots-txt.txt",
+  "scripts": [],
+  "endpoints": []
+ },
+ {
+  "url": "https://www.chfcahalal.com/_next/static/chunks/app/%28website%29/certified-businesses/page-f712374f42c90288.js",
+  "final": "https://www.chfcahalal.com/_next/static/chunks/app/%28website%29/certified-businesses/page-f712374f42c90288.js",
+  "ok": true,
+  "bytes": 17189,
+  "file": "www-chfcahalal-com-next-static-chunks-app-28website-29-certified-businesses-page-f712374f4.txt",
+  "scripts": [],
+  "endpoints": []
+ },
+ {
+  "url": "https://isnahalal.com/robots.txt",
+  "final": "https://isnahalal.com/robots.txt",
+  "ok": false,
+  "bytes": 0,
+  "file": null,
+  "scripts": [],
+  "endpoints": []
+ },
+ {
+  "url": "https://hmacanada.org/robots.txt",
+  "final": "https://hmacanada.org/robots.txt",
+  "ok": true,
+  "bytes": 441,
+  "file": "hmacanada-org-robots-txt.txt",
+  "scripts": [],
+  "endpoints": [
+   "admin-ajax.php"
+  ]
+ }
+]

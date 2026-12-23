@@ -143,6 +143,8 @@ def hma(out):
         links = [l for l in links if len(l['label']) >= 3 and l['label'].lower() not in ('home', 'read more', 'view', 'learn more')]
         print(kind, len(links), 'outlets linked from', url, flush=True)
         listed += links
+    if not listed:
+        sys.exit('HMA lists unreachable this time: nothing written, the last results stay')
     (d / 'index_text.json').write_text(json.dumps(index_text, ensure_ascii=False, indent=0))
     rows = []
     for i, l in enumerate(listed):

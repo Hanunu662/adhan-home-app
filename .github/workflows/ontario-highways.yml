@@ -1,22 +1,37 @@
 name: Ontario highways (401, QEW, 400) for the road-trip helper
 
-# OpenStreetMap's route relations for Ontario's 401, QEW and 400, thinned to about a point a kilometre, plus the
-# towns along them. Adhanest uses them to list halal stops near the highway between two towns. Results go to the
-# ontario-highways branch. © OpenStreetMap contributors, ODbL 1.0. Public repo, so free.
+# OpenStreetMap's Ontario 401, QEW and 400, thinned to about a point a kilometre, plus the towns along them. Adhanest
+# uses them to list halal stops near the highway between two towns. Read from Geofabrik's Ontario extract (the public
+# Overpass servers kept timing out on 23 Dec), or from Overpass when asked. Results go to the ontario-highways branch.
+# © OpenStreetMap contributors, ODbL 1.0. Public repo, so free.
 on:
   workflow_dispatch:
+    inputs:
+      source:
+        description: 'geofabrik or overpass'
+        required: true
+        default: 'geofabrik'
 permissions:
   contents: write
 jobs:
   read:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: python3 -u data-pipeline/ontario_highways.py out
+      - name: Geofabrik's Ontario extract
+        if: inputs.source == 'geofabrik'
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq osmium-tool > /dev/null
+          curl -4 -fsSL --retry 5 --retry-delay 45 --retry-connrefused --connect-timeout 30 -A 'AdhanHomeBot/1.0 (+https://hanunu662.github.io/adhan-home-app/)' -o /tmp/ontario.osm.pbf https://download.geofabrik.de/north-america/canada/ontario-latest.osm.pbf
+          ls -la /tmp/ontario.osm.pbf
+          python3 -u data-pipeline/ontario_highways.py out /tmp/ontario.osm.pbf
+      - name: From Overpass
+        if: inputs.source == 'overpass'
+        run: python3 -u data-pipeline/ontario_highways.py out
       - name: Publish to the ontario-highways branch
         run: bash data-pipeline/publish_branch.sh out ontario-highways "Ontario highways $(date -u +%Y-%m-%d)"
         env:

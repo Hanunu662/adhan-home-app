@@ -45,10 +45,36 @@ def thin(line, step=1.0):
     return out
 
 
+def from_pbf(pbf):
+    """The same, from Geofabrik's Ontario extract (osmium), when the Overpass servers are too busy."""
+    import subprocess
+    small = pbf + '.hw.geojsonseq'
+    subprocess.run(['osmium', 'tags-filter', pbf, 'w/ref=401,400,QEW', 'n/place=city,town', '-o', pbf + '.hw.pbf', '--overwrite'], check=True)
+    subprocess.run(['osmium', 'export', pbf + '.hw.pbf', '-f', 'geojsonseq', '-o', small, '--overwrite'], check=True)
+    ways, towns = {'401': [], 'QEW': [], '400': []}, []
+    for line in open(small):
+        f = json.loads(line.strip().lstrip('\x1e'))
+        tags, g = f.get('properties', {}), f.get('geometry', {})
+        if g.get('type') == 'LineString' and tags.get('ref') in ways and tags.get('highway') in ('motorway', 'trunk', 'motorway_link') and tags.get('highway') != 'motorway_link':
+            ways[tags['ref']].append([(round(c[1], 5), round(c[0], 5)) for c in g['coordinates']])
+        elif g.get('type') == 'Point' and tags.get('place') in ('city', 'town') and tags.get('name'):
+            lon, lat = g['coordinates']
+            if 41.6 <= lat <= 46.6 and -83.3 <= lon <= -74.3:
+                towns.append({'tags': tags, 'lat': lat, 'lon': lon})
+    return ways, towns
+
+
 def main():
     out = pathlib.Path(sys.argv[1]) / 'highways'
     out.mkdir(parents=True, exist_ok=True)
     result = {}
+    if len(sys.argv) > 2:
+        ways_by, towns_all = from_pbf(sys.argv[2])
+        print(len(towns_all), 'cities and towns;', {k: len(v) for k, v in ways_by.items()}, 'ways', flush=True)
+        for ref, ways in ways_by.items():
+            result[ref] = build(ref, ways, towns_all)
+        (out / 'ontario.json').write_text(json.dumps({'credit': '© OpenStreetMap contributors (ODbL 1.0)', 'read_on': datetime.date.today().isoformat(), 'highways': result}, ensure_ascii=False, separators=(',', ':')))
+        return
     # Cities and towns in southern Ontario once (a plain box query is cheap), then the roads one at a time.
     towns_all = [e for e in ask('[out:json][timeout:120];node["place"~"^(city|town)$"](41.6,-83.3,46.6,-74.3);out;')['elements'] if e.get('tags', {}).get('name')]
     print(len(towns_all), 'cities and towns in the box', flush=True)
@@ -59,6 +85,12 @@ def main():
             print(ref, 'not read this time (servers busy); the others are kept', flush=True)
             continue
         ways = [[(round(g['lat'], 5), round(g['lon'], 5)) for g in e.get('geometry', [])] for e in j['elements'] if e['type'] == 'way' and e.get('geometry')]
+        result[ref] = build(ref, ways, towns_all)
+    (out / 'ontario.json').write_text(json.dumps({'credit': '© OpenStreetMap contributors (ODbL 1.0)', 'read_on': datetime.date.today().isoformat(), 'highways': result}, ensure_ascii=False, separators=(',', ':')))
+
+
+def build(ref, ways, towns_all):
+    if True:
         # One point a kilometre per way, and a way already covered (the other carriageway, within 300 m) is skipped.
         kept = []
         for w in sorted(ways, key=len, reverse=True):
@@ -72,9 +104,8 @@ def main():
             here = (e['lat'], e['lon'])
             if pts and min(km(here, p) for p in pts) <= 6:
                 towns.append({'name': e['tags']['name'], 'kind': e['tags'].get('place'), 'lat': round(e['lat'], 4), 'lng': round(e['lon'], 4)})
-        result[ref] = {'name': NAMES[ref], 'lines': [[list(p) for p in line] for line in kept], 'towns': sorted(towns, key=lambda t: t['name'])}
         print(ref, len(ways), 'ways ->', len(kept), 'lines,', len(pts), 'points,', len(towns), 'towns', flush=True)
-    (out / 'ontario.json').write_text(json.dumps({'credit': '© OpenStreetMap contributors (ODbL 1.0)', 'read_on': datetime.date.today().isoformat(), 'highways': result}, ensure_ascii=False, separators=(',', ':')))
+        return {'name': NAMES[ref], 'lines': [[list(p) for p in line] for line in kept], 'towns': sorted(towns, key=lambda t: t['name'])}
 
 
 if __name__ == '__main__':

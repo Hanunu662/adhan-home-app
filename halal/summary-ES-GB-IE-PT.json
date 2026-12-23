@@ -1,0 +1,262 @@
+{
+ "files": [
+  "/mnt/work/europe_great-britain.halal.osm.pbf",
+  "/mnt/work/europe_ireland-and-northern-ireland.halal.osm.pbf",
+  "/mnt/work/europe_spain.halal.osm.pbf",
+  "/mnt/work/europe_portugal.halal.osm.pbf"
+ ],
+ "tagged": 1364,
+ "without_point": 2,
+ "areas": [
+  {
+   "key": "alicante",
+   "country": "ES",
+   "places": 0
+  },
+  {
+   "key": "barcelona",
+   "country": "ES",
+   "places": 20
+  },
+  {
+   "key": "granada",
+   "country": "ES",
+   "places": 22
+  },
+  {
+   "key": "madrid",
+   "country": "ES",
+   "places": 10
+  },
+  {
+   "key": "malaga",
+   "country": "ES",
+   "places": 7
+  },
+  {
+   "key": "palma",
+   "country": "ES",
+   "places": 1
+  },
+  {
+   "key": "seville",
+   "country": "ES",
+   "places": 4
+  },
+  {
+   "key": "valencia",
+   "country": "ES",
+   "places": 3
+  },
+  {
+   "key": "aberdeen",
+   "country": "GB",
+   "places": 6
+  },
+  {
+   "key": "belfast",
+   "country": "GB",
+   "places": 5
+  },
+  {
+   "key": "birmingham",
+   "country": "GB",
+   "places": 68
+  },
+  {
+   "key": "blackburn",
+   "country": "GB",
+   "places": 10
+  },
+  {
+   "key": "bolton",
+   "country": "GB",
+   "places": 3
+  },
+  {
+   "key": "bradford",
+   "country": "GB",
+   "places": 9
+  },
+  {
+   "key": "brighton",
+   "country": "GB",
+   "places": 2
+  },
+  {
+   "key": "bristol",
+   "country": "GB",
+   "places": 4
+  },
+  {
+   "key": "burnley",
+   "country": "GB",
+   "places": 0
+  },
+  {
+   "key": "cambridge-uk",
+   "country": "GB",
+   "places": 14
+  },
+  {
+   "key": "cardiff",
+   "country": "GB",
+   "places": 1
+  },
+  {
+   "key": "coventry",
+   "country": "GB",
+   "places": 3
+  },
+  {
+   "key": "derby",
+   "country": "GB",
+   "places": 15
+  },
+  {
+   "key": "edinburgh",
+   "country": "GB",
+   "places": 17
+  },
+  {
+   "key": "glasgow",
+   "country": "GB",
+   "places": 24
+  },
+  {
+   "key": "kirklees",
+   "country": "GB",
+   "places": 1
+  },
+  {
+   "key": "leeds",
+   "country": "GB",
+   "places": 35
+  },
+  {
+   "key": "leicester",
+   "country": "GB",
+   "places": 25
+  },
+  {
+   "key": "liverpool",
+   "country": "GB",
+   "places": 5
+  },
+  {
+   "key": "london-uk",
+   "country": "GB",
+   "places": 434
+  },
+  {
+   "key": "luton",
+   "country": "GB",
+   "places": 7
+  },
+  {
+   "key": "manchester",
+   "country": "GB",
+   "places": 38
+  },
+  {
+   "key": "milton-keynes",
+   "country": "GB",
+   "places": 1
+  },
+  {
+   "key": "newcastle",
+   "country": "GB",
+   "places": 21
+  },
+  {
+   "key": "nottingham",
+   "country": "GB",
+   "places": 20
+  },
+  {
+   "key": "oxford",
+   "country": "GB",
+   "places": 20
+  },
+  {
+   "key": "peterborough-uk",
+   "country": "GB",
+   "places": 14
+  },
+  {
+   "key": "preston",
+   "country": "GB",
+   "places": 4
+  },
+  {
+   "key": "reading",
+   "country": "GB",
+   "places": 7
+  },
+  {
+   "key": "rochdale",
+   "country": "GB",
+   "places": 2
+  },
+  {
+   "key": "sheffield",
+   "country": "GB",
+   "places": 17
+  },
+  {
+   "key": "slough",
+   "country": "GB",
+   "places": 1
+  },
+  {
+   "key": "southampton",
+   "country": "GB",
+   "places": 1
+  },
+  {
+   "key": "stoke",
+   "country": "GB",
+   "places": 3
+  },
+  {
+   "key": "swansea",
+   "country": "GB",
+   "places": 0
+  },
+  {
+   "key": "wolverhampton",
+   "country": "GB",
+   "places": 3
+  },
+  {
+   "key": "cork",
+   "country": "IE",
+   "places": 1
+  },
+  {
+   "key": "dublin",
+   "country": "IE",
+   "places": 16
+  },
+  {
+   "key": "lisbon",
+   "country": "PT",
+   "places": 17
+  },
+  {
+   "key": "porto",
+   "country": "PT",
+   "places": 8
+  },
+  {
+   "key": "es-all",
+   "country": "ES",
+   "places": 170
+  },
+  {
+   "key": "pt-all",
+   "country": "PT",
+   "places": 9
+  }
+ ]
+}

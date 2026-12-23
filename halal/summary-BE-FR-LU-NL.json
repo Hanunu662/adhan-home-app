@@ -1,0 +1,132 @@
+{
+ "files": [
+  "/mnt/work/europe_france.halal.osm.pbf",
+  "/mnt/work/europe_belgium.halal.osm.pbf",
+  "/mnt/work/europe_netherlands.halal.osm.pbf",
+  "/mnt/work/europe_luxembourg.halal.osm.pbf"
+ ],
+ "tagged": 3441,
+ "without_point": 1,
+ "areas": [
+  {
+   "key": "antwerp",
+   "country": "BE",
+   "places": 28
+  },
+  {
+   "key": "brussels",
+   "country": "BE",
+   "places": 96
+  },
+  {
+   "key": "ghent",
+   "country": "BE",
+   "places": 27
+  },
+  {
+   "key": "liege",
+   "country": "BE",
+   "places": 24
+  },
+  {
+   "key": "bordeaux",
+   "country": "FR",
+   "places": 73
+  },
+  {
+   "key": "lille",
+   "country": "FR",
+   "places": 75
+  },
+  {
+   "key": "lyon",
+   "country": "FR",
+   "places": 186
+  },
+  {
+   "key": "marseille",
+   "country": "FR",
+   "places": 59
+  },
+  {
+   "key": "montpellier",
+   "country": "FR",
+   "places": 40
+  },
+  {
+   "key": "nantes",
+   "country": "FR",
+   "places": 87
+  },
+  {
+   "key": "nice",
+   "country": "FR",
+   "places": 14
+  },
+  {
+   "key": "paris",
+   "country": "FR",
+   "places": 719
+  },
+  {
+   "key": "strasbourg",
+   "country": "FR",
+   "places": 38
+  },
+  {
+   "key": "toulouse",
+   "country": "FR",
+   "places": 71
+  },
+  {
+   "key": "luxembourg",
+   "country": "LU",
+   "places": 2
+  },
+  {
+   "key": "amsterdam",
+   "country": "NL",
+   "places": 66
+  },
+  {
+   "key": "eindhoven",
+   "country": "NL",
+   "places": 6
+  },
+  {
+   "key": "rotterdam",
+   "country": "NL",
+   "places": 24
+  },
+  {
+   "key": "the-hague",
+   "country": "NL",
+   "places": 19
+  },
+  {
+   "key": "utrecht",
+   "country": "NL",
+   "places": 10
+  },
+  {
+   "key": "be-all",
+   "country": "BE",
+   "places": 76
+  },
+  {
+   "key": "fr-all",
+   "country": "FR",
+   "places": 1555
+  },
+  {
+   "key": "lu-all",
+   "country": "LU",
+   "places": 2
+  },
+  {
+   "key": "nl-all",
+   "country": "NL",
+   "places": 144
+  }
+ ]
+}

@@ -1,0 +1,273 @@
+{
+ "files": [
+  "/mnt/work/south-america_brazil.halal.osm.pbf",
+  "/mnt/work/south-america_argentina.halal.osm.pbf",
+  "/mnt/work/south-america_chile.halal.osm.pbf",
+  "/mnt/work/south-america_colombia.halal.osm.pbf",
+  "/mnt/work/south-america_peru.halal.osm.pbf",
+  "/mnt/work/south-america_suriname.halal.osm.pbf",
+  "/mnt/work/south-america_guyana.halal.osm.pbf",
+  "/mnt/work/north-america_mexico.halal.osm.pbf",
+  "/mnt/work/central-america_panama.halal.osm.pbf",
+  "/mnt/work/africa_south-africa.halal.osm.pbf",
+  "/mnt/work/africa_kenya.halal.osm.pbf",
+  "/mnt/work/africa_tanzania.halal.osm.pbf",
+  "/mnt/work/africa_uganda.halal.osm.pbf",
+  "/mnt/work/africa_nigeria.halal.osm.pbf",
+  "/mnt/work/africa_ghana.halal.osm.pbf",
+  "/mnt/work/africa_ethiopia.halal.osm.pbf",
+  "/mnt/work/africa_ivory-coast.halal.osm.pbf",
+  "/mnt/work/africa_mozambique.halal.osm.pbf",
+  "/mnt/work/africa_rwanda.halal.osm.pbf",
+  "/mnt/work/africa_mauritius.halal.osm.pbf"
+ ],
+ "tagged": 167,
+ "without_point": 0,
+ "areas": [
+  {
+   "key": "buenos-aires",
+   "country": "AR",
+   "places": 0
+  },
+  {
+   "key": "foz-do-iguacu",
+   "country": "BR",
+   "places": 0
+  },
+  {
+   "key": "rio",
+   "country": "BR",
+   "places": 0
+  },
+  {
+   "key": "sao-paulo",
+   "country": "BR",
+   "places": 5
+  },
+  {
+   "key": "abidjan",
+   "country": "CI",
+   "places": 5
+  },
+  {
+   "key": "santiago",
+   "country": "CL",
+   "places": 1
+  },
+  {
+   "key": "bogota",
+   "country": "CO",
+   "places": 1
+  },
+  {
+   "key": "addis-ababa",
+   "country": "ET",
+   "places": 0
+  },
+  {
+   "key": "accra",
+   "country": "GH",
+   "places": 4
+  },
+  {
+   "key": "georgetown",
+   "country": "GY",
+   "places": 1
+  },
+  {
+   "key": "mombasa",
+   "country": "KE",
+   "places": 1
+  },
+  {
+   "key": "nairobi",
+   "country": "KE",
+   "places": 6
+  },
+  {
+   "key": "port-louis",
+   "country": "MU",
+   "places": 2
+  },
+  {
+   "key": "cancun",
+   "country": "MX",
+   "places": 0
+  },
+  {
+   "key": "mexico-city",
+   "country": "MX",
+   "places": 1
+  },
+  {
+   "key": "maputo",
+   "country": "MZ",
+   "places": 5
+  },
+  {
+   "key": "abuja",
+   "country": "NG",
+   "places": 1
+  },
+  {
+   "key": "lagos",
+   "country": "NG",
+   "places": 0
+  },
+  {
+   "key": "panama-city",
+   "country": "PA",
+   "places": 0
+  },
+  {
+   "key": "lima",
+   "country": "PE",
+   "places": 0
+  },
+  {
+   "key": "kigali",
+   "country": "RW",
+   "places": 0
+  },
+  {
+   "key": "paramaribo",
+   "country": "SR",
+   "places": 1
+  },
+  {
+   "key": "dar-es-salaam",
+   "country": "TZ",
+   "places": 8
+  },
+  {
+   "key": "kampala",
+   "country": "UG",
+   "places": 6
+  },
+  {
+   "key": "cape-town",
+   "country": "ZA",
+   "places": 7
+  },
+  {
+   "key": "durban",
+   "country": "ZA",
+   "places": 1
+  },
+  {
+   "key": "gqeberha",
+   "country": "ZA",
+   "places": 0
+  },
+  {
+   "key": "johannesburg",
+   "country": "ZA",
+   "places": 6
+  },
+  {
+   "key": "pretoria",
+   "country": "ZA",
+   "places": 1
+  },
+  {
+   "key": "ar-all",
+   "country": "AR",
+   "places": 5
+  },
+  {
+   "key": "br-all",
+   "country": "BR",
+   "places": 7
+  },
+  {
+   "key": "ci-all",
+   "country": "CI",
+   "places": 0
+  },
+  {
+   "key": "cl-all",
+   "country": "CL",
+   "places": 0
+  },
+  {
+   "key": "co-all",
+   "country": "CO",
+   "places": 1
+  },
+  {
+   "key": "et-all",
+   "country": "ET",
+   "places": 1
+  },
+  {
+   "key": "gh-all",
+   "country": "GH",
+   "places": 10
+  },
+  {
+   "key": "gy-all",
+   "country": "GY",
+   "places": 2
+  },
+  {
+   "key": "ke-all",
+   "country": "KE",
+   "places": 4
+  },
+  {
+   "key": "mu-all",
+   "country": "MU",
+   "places": 2
+  },
+  {
+   "key": "mx-all",
+   "country": "MX",
+   "places": 3
+  },
+  {
+   "key": "mz-all",
+   "country": "MZ",
+   "places": 1
+  },
+  {
+   "key": "ng-all",
+   "country": "NG",
+   "places": 3
+  },
+  {
+   "key": "pa-all",
+   "country": "PA",
+   "places": 1
+  },
+  {
+   "key": "pe-all",
+   "country": "PE",
+   "places": 15
+  },
+  {
+   "key": "rw-all",
+   "country": "RW",
+   "places": 0
+  },
+  {
+   "key": "sr-all",
+   "country": "SR",
+   "places": 0
+  },
+  {
+   "key": "tz-all",
+   "country": "TZ",
+   "places": 15
+  },
+  {
+   "key": "ug-all",
+   "country": "UG",
+   "places": 1
+  },
+  {
+   "key": "za-all",
+   "country": "ZA",
+   "places": 33
+  }
+ ]
+}

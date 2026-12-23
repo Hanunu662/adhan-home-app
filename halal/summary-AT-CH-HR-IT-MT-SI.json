@@ -1,0 +1,144 @@
+{
+ "files": [
+  "/mnt/work/europe_italy.halal.osm.pbf",
+  "/mnt/work/europe_switzerland.halal.osm.pbf",
+  "/mnt/work/europe_austria.halal.osm.pbf",
+  "/mnt/work/europe_malta.halal.osm.pbf",
+  "/mnt/work/europe_slovenia.halal.osm.pbf",
+  "/mnt/work/europe_croatia.halal.osm.pbf"
+ ],
+ "tagged": 481,
+ "without_point": 0,
+ "areas": [
+  {
+   "key": "graz",
+   "country": "AT",
+   "places": 6
+  },
+  {
+   "key": "linz",
+   "country": "AT",
+   "places": 5
+  },
+  {
+   "key": "vienna",
+   "country": "AT",
+   "places": 110
+  },
+  {
+   "key": "basel",
+   "country": "CH",
+   "places": 0
+  },
+  {
+   "key": "bern",
+   "country": "CH",
+   "places": 6
+  },
+  {
+   "key": "geneva",
+   "country": "CH",
+   "places": 5
+  },
+  {
+   "key": "interlaken",
+   "country": "CH",
+   "places": 2
+  },
+  {
+   "key": "lausanne",
+   "country": "CH",
+   "places": 10
+  },
+  {
+   "key": "lucerne",
+   "country": "CH",
+   "places": 1
+  },
+  {
+   "key": "zurich",
+   "country": "CH",
+   "places": 8
+  },
+  {
+   "key": "zagreb",
+   "country": "HR",
+   "places": 2
+  },
+  {
+   "key": "bologna",
+   "country": "IT",
+   "places": 7
+  },
+  {
+   "key": "florence",
+   "country": "IT",
+   "places": 11
+  },
+  {
+   "key": "milan",
+   "country": "IT",
+   "places": 12
+  },
+  {
+   "key": "naples",
+   "country": "IT",
+   "places": 1
+  },
+  {
+   "key": "rome",
+   "country": "IT",
+   "places": 16
+  },
+  {
+   "key": "turin",
+   "country": "IT",
+   "places": 3
+  },
+  {
+   "key": "venice",
+   "country": "IT",
+   "places": 5
+  },
+  {
+   "key": "valletta",
+   "country": "MT",
+   "places": 6
+  },
+  {
+   "key": "ljubljana",
+   "country": "SI",
+   "places": 5
+  },
+  {
+   "key": "at-all",
+   "country": "AT",
+   "places": 39
+  },
+  {
+   "key": "ch-all",
+   "country": "CH",
+   "places": 27
+  },
+  {
+   "key": "hr-all",
+   "country": "HR",
+   "places": 8
+  },
+  {
+   "key": "it-all",
+   "country": "IT",
+   "places": 182
+  },
+  {
+   "key": "mt-all",
+   "country": "MT",
+   "places": 0
+  },
+  {
+   "key": "si-all",
+   "country": "SI",
+   "places": 4
+  }
+ ]
+}

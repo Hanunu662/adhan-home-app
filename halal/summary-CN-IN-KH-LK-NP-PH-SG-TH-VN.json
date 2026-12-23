@@ -1,0 +1,242 @@
+{
+ "files": [
+  "/mnt/work/asia_india.halal.osm.pbf",
+  "/mnt/work/asia_sri-lanka.halal.osm.pbf",
+  "/mnt/work/asia_nepal.halal.osm.pbf",
+  "/mnt/work/asia_thailand.halal.osm.pbf",
+  "/mnt/work/asia_vietnam.halal.osm.pbf",
+  "/mnt/work/asia_cambodia.halal.osm.pbf",
+  "/mnt/work/asia_philippines.halal.osm.pbf",
+  "/mnt/work/asia_china.halal.osm.pbf",
+  "/mnt/work/asia_malaysia-singapore-brunei.halal.osm.pbf"
+ ],
+ "tagged": 3436,
+ "without_point": 3,
+ "areas": [
+  {
+   "key": "beijing",
+   "country": "CN",
+   "places": 67
+  },
+  {
+   "key": "chengdu",
+   "country": "CN",
+   "places": 7
+  },
+  {
+   "key": "guangzhou",
+   "country": "CN",
+   "places": 16
+  },
+  {
+   "key": "hangzhou",
+   "country": "CN",
+   "places": 5
+  },
+  {
+   "key": "lanzhou",
+   "country": "CN",
+   "places": 18
+  },
+  {
+   "key": "shanghai",
+   "country": "CN",
+   "places": 13
+  },
+  {
+   "key": "shenzhen",
+   "country": "CN",
+   "places": 11
+  },
+  {
+   "key": "xian",
+   "country": "CN",
+   "places": 2
+  },
+  {
+   "key": "xining",
+   "country": "CN",
+   "places": 0
+  },
+  {
+   "key": "ahmedabad",
+   "country": "IN",
+   "places": 0
+  },
+  {
+   "key": "bangalore",
+   "country": "IN",
+   "places": 39
+  },
+  {
+   "key": "chennai",
+   "country": "IN",
+   "places": 4
+  },
+  {
+   "key": "delhi",
+   "country": "IN",
+   "places": 21
+  },
+  {
+   "key": "goa",
+   "country": "IN",
+   "places": 0
+  },
+  {
+   "key": "hyderabad-in",
+   "country": "IN",
+   "places": 5
+  },
+  {
+   "key": "jaipur",
+   "country": "IN",
+   "places": 0
+  },
+  {
+   "key": "kochi",
+   "country": "IN",
+   "places": 163
+  },
+  {
+   "key": "kolkata",
+   "country": "IN",
+   "places": 6
+  },
+  {
+   "key": "lucknow",
+   "country": "IN",
+   "places": 3
+  },
+  {
+   "key": "mumbai",
+   "country": "IN",
+   "places": 16
+  },
+  {
+   "key": "pune",
+   "country": "IN",
+   "places": 7
+  },
+  {
+   "key": "phnom-penh",
+   "country": "KH",
+   "places": 5
+  },
+  {
+   "key": "siem-reap",
+   "country": "KH",
+   "places": 3
+  },
+  {
+   "key": "colombo",
+   "country": "LK",
+   "places": 13
+  },
+  {
+   "key": "kathmandu",
+   "country": "NP",
+   "places": 0
+  },
+  {
+   "key": "cebu",
+   "country": "PH",
+   "places": 0
+  },
+  {
+   "key": "manila",
+   "country": "PH",
+   "places": 22
+  },
+  {
+   "key": "singapore",
+   "country": "SG",
+   "places": 311
+  },
+  {
+   "key": "bangkok",
+   "country": "TH",
+   "places": 21
+  },
+  {
+   "key": "chiang-mai",
+   "country": "TH",
+   "places": 6
+  },
+  {
+   "key": "hat-yai",
+   "country": "TH",
+   "places": 4
+  },
+  {
+   "key": "pattaya",
+   "country": "TH",
+   "places": 3
+  },
+  {
+   "key": "phuket",
+   "country": "TH",
+   "places": 12
+  },
+  {
+   "key": "da-nang",
+   "country": "VN",
+   "places": 3
+  },
+  {
+   "key": "hanoi",
+   "country": "VN",
+   "places": 8
+  },
+  {
+   "key": "ho-chi-minh",
+   "country": "VN",
+   "places": 146
+  },
+  {
+   "key": "cn-all",
+   "country": "CN",
+   "places": 344
+  },
+  {
+   "key": "in-all",
+   "country": "IN",
+   "places": 308
+  },
+  {
+   "key": "kh-all",
+   "country": "KH",
+   "places": 2
+  },
+  {
+   "key": "lk-all",
+   "country": "LK",
+   "places": 9
+  },
+  {
+   "key": "np-all",
+   "country": "NP",
+   "places": 0
+  },
+  {
+   "key": "ph-all",
+   "country": "PH",
+   "places": 72
+  },
+  {
+   "key": "sg-all",
+   "country": "SG",
+   "places": 1586
+  },
+  {
+   "key": "th-all",
+   "country": "TH",
+   "places": 110
+  },
+  {
+   "key": "vn-all",
+   "country": "VN",
+   "places": 46
+  }
+ ]
+}

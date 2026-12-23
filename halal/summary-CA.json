@@ -1,0 +1,258 @@
+{
+ "files": [
+  "/mnt/work/north-america_canada_ontario.halal.osm.pbf",
+  "/mnt/work/north-america_canada_quebec.halal.osm.pbf",
+  "/mnt/work/north-america_canada_british-columbia.halal.osm.pbf",
+  "/mnt/work/north-america_canada_alberta.halal.osm.pbf",
+  "/mnt/work/north-america_canada_saskatchewan.halal.osm.pbf",
+  "/mnt/work/north-america_canada_manitoba.halal.osm.pbf",
+  "/mnt/work/north-america_canada_nova-scotia.halal.osm.pbf",
+  "/mnt/work/north-america_canada_new-brunswick.halal.osm.pbf",
+  "/mnt/work/north-america_canada_newfoundland-and-labrador.halal.osm.pbf",
+  "/mnt/work/north-america_canada_prince-edward-island.halal.osm.pbf"
+ ],
+ "tagged": 399,
+ "without_point": 0,
+ "areas": [
+  {
+   "key": "abbotsford",
+   "country": "CA",
+   "places": 1
+  },
+  {
+   "key": "barrie",
+   "country": "CA",
+   "places": 1
+  },
+  {
+   "key": "brampton",
+   "country": "CA",
+   "places": 6
+  },
+  {
+   "key": "brantford",
+   "country": "CA",
+   "places": 1
+  },
+  {
+   "key": "burlington",
+   "country": "CA",
+   "places": 5
+  },
+  {
+   "key": "calgary",
+   "country": "CA",
+   "places": 36
+  },
+  {
+   "key": "cambridge-on",
+   "country": "CA",
+   "places": 3
+  },
+  {
+   "key": "charlottetown",
+   "country": "CA",
+   "places": 0
+  },
+  {
+   "key": "durham",
+   "country": "CA",
+   "places": 9
+  },
+  {
+   "key": "edmonton",
+   "country": "CA",
+   "places": 11
+  },
+  {
+   "key": "fort-mcmurray",
+   "country": "CA",
+   "places": 0
+  },
+  {
+   "key": "fredericton",
+   "country": "CA",
+   "places": 0
+  },
+  {
+   "key": "guelph",
+   "country": "CA",
+   "places": 5
+  },
+  {
+   "key": "halifax",
+   "country": "CA",
+   "places": 5
+  },
+  {
+   "key": "hamilton",
+   "country": "CA",
+   "places": 10
+  },
+  {
+   "key": "kelowna",
+   "country": "CA",
+   "places": 0
+  },
+  {
+   "key": "kingston",
+   "country": "CA",
+   "places": 0
+  },
+  {
+   "key": "kitchener",
+   "country": "CA",
+   "places": 10
+  },
+  {
+   "key": "laval",
+   "country": "CA",
+   "places": 8
+  },
+  {
+   "key": "lethbridge",
+   "country": "CA",
+   "places": 2
+  },
+  {
+   "key": "london-on",
+   "country": "CA",
+   "places": 7
+  },
+  {
+   "key": "markham",
+   "country": "CA",
+   "places": 8
+  },
+  {
+   "key": "milton",
+   "country": "CA",
+   "places": 3
+  },
+  {
+   "key": "mississauga",
+   "country": "CA",
+   "places": 63
+  },
+  {
+   "key": "moncton",
+   "country": "CA",
+   "places": 0
+  },
+  {
+   "key": "montreal",
+   "country": "CA",
+   "places": 68
+  },
+  {
+   "key": "niagara",
+   "country": "CA",
+   "places": 4
+  },
+  {
+   "key": "oakville",
+   "country": "CA",
+   "places": 8
+  },
+  {
+   "key": "ottawa",
+   "country": "CA",
+   "places": 10
+  },
+  {
+   "key": "peterborough",
+   "country": "CA",
+   "places": 0
+  },
+  {
+   "key": "quebec-city",
+   "country": "CA",
+   "places": 0
+  },
+  {
+   "key": "red-deer",
+   "country": "CA",
+   "places": 0
+  },
+  {
+   "key": "regina",
+   "country": "CA",
+   "places": 3
+  },
+  {
+   "key": "sarnia",
+   "country": "CA",
+   "places": 0
+  },
+  {
+   "key": "saskatoon",
+   "country": "CA",
+   "places": 0
+  },
+  {
+   "key": "scarborough",
+   "country": "CA",
+   "places": 10
+  },
+  {
+   "key": "sherbrooke",
+   "country": "CA",
+   "places": 0
+  },
+  {
+   "key": "st-johns",
+   "country": "CA",
+   "places": 0
+  },
+  {
+   "key": "sudbury",
+   "country": "CA",
+   "places": 0
+  },
+  {
+   "key": "surrey-bc",
+   "country": "CA",
+   "places": 11
+  },
+  {
+   "key": "thunder-bay",
+   "country": "CA",
+   "places": 0
+  },
+  {
+   "key": "toronto",
+   "country": "CA",
+   "places": 67
+  },
+  {
+   "key": "vancouver",
+   "country": "CA",
+   "places": 46
+  },
+  {
+   "key": "vaughan",
+   "country": "CA",
+   "places": 6
+  },
+  {
+   "key": "victoria-bc",
+   "country": "CA",
+   "places": 1
+  },
+  {
+   "key": "windsor-on",
+   "country": "CA",
+   "places": 3
+  },
+  {
+   "key": "winnipeg",
+   "country": "CA",
+   "places": 5
+  },
+  {
+   "key": "ca-all",
+   "country": "CA",
+   "places": 36
+  }
+ ]
+}

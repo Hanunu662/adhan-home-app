@@ -1,0 +1,2807 @@
+{
+ "built": "2026-12-23T13:02:03Z",
+ "areas": [
+  "aarhus",
+  "abbotsford",
+  "aberdeen",
+  "abidjan",
+  "abuja",
+  "accra",
+  "addis-ababa",
+  "adelaide",
+  "ahmedabad",
+  "albuquerque",
+  "alicante",
+  "amsterdam",
+  "anaheim",
+  "ann-arbor",
+  "antwerp",
+  "ar-all",
+  "at-all",
+  "athens",
+  "atlanta",
+  "au-all",
+  "auburn-lakemba",
+  "auckland",
+  "austin",
+  "baltimore",
+  "bangalore",
+  "bangkok",
+  "barcelona",
+  "barrie",
+  "basel",
+  "bay-area",
+  "be-all",
+  "beijing",
+  "belfast",
+  "belgrade",
+  "berlin",
+  "bern",
+  "bg-all",
+  "birmingham",
+  "blackburn",
+  "bogota",
+  "bologna",
+  "bolton",
+  "bordeaux",
+  "boston",
+  "br-all",
+  "bradford",
+  "brampton",
+  "brantford",
+  "bremen",
+  "bridgeview",
+  "brighton",
+  "brisbane",
+  "bristol",
+  "broadmeadows",
+  "bronx",
+  "brussels",
+  "bucharest",
+  "budapest",
+  "buenos-aires",
+  "buffalo",
+  "burlington",
+  "burnley",
+  "busan",
+  "ca-all",
+  "calgary",
+  "cambridge-on",
+  "cambridge-uk",
+  "canberra",
+  "cancun",
+  "cape-town",
+  "cardiff",
+  "cebu",
+  "ch-all",
+  "charlotte",
+  "charlottetown",
+  "chengdu",
+  "chennai",
+  "chiang-mai",
+  "chicago",
+  "christchurch",
+  "ci-all",
+  "cincinnati",
+  "cl-all",
+  "cleveland",
+  "cn-all",
+  "co-all",
+  "cologne",
+  "colombo",
+  "columbus-oh",
+  "copenhagen",
+  "cork",
+  "coventry",
+  "cy-all",
+  "cz-all",
+  "da-nang",
+  "dallas",
+  "dar-es-salaam",
+  "darwin",
+  "de-all",
+  "dearborn",
+  "delhi",
+  "denver",
+  "derby",
+  "dk-all",
+  "dortmund",
+  "dublin",
+  "durban",
+  "durham",
+  "dusseldorf",
+  "edinburgh",
+  "edmonton",
+  "eindhoven",
+  "es-all",
+  "essen",
+  "et-all",
+  "fairfax",
+  "fi-all",
+  "fj-all",
+  "florence",
+  "fort-mcmurray",
+  "foz-do-iguacu",
+  "fr-all",
+  "frankfurt",
+  "fredericton",
+  "fukuoka",
+  "ge-all",
+  "geneva",
+  "georgetown",
+  "gh-all",
+  "ghent",
+  "glasgow",
+  "goa",
+  "gold-coast",
+  "gothenburg",
+  "gqeberha",
+  "gr-all",
+  "granada",
+  "graz",
+  "guangzhou",
+  "guelph",
+  "gy-all",
+  "halifax",
+  "hamburg",
+  "hamilton",
+  "hamilton-nz",
+  "hamtramck",
+  "hangzhou",
+  "hanoi",
+  "hanover",
+  "hartford",
+  "hat-yai",
+  "helsinki",
+  "hiroshima",
+  "ho-chi-minh",
+  "hobart",
+  "honolulu",
+  "houston",
+  "hr-all",
+  "hu-all",
+  "hyderabad-in",
+  "in-all",
+  "incheon",
+  "indianapolis",
+  "interlaken",
+  "irvine",
+  "is-all",
+  "it-all",
+  "jacksonville",
+  "jaipur",
+  "jeju",
+  "johannesburg",
+  "jp-all",
+  "kampala",
+  "kansas-city",
+  "kathmandu",
+  "katy",
+  "ke-all",
+  "kelowna",
+  "kh-all",
+  "kigali",
+  "kingston",
+  "kirklees",
+  "kitchener",
+  "kobe",
+  "kochi",
+  "kolkata",
+  "kr-all",
+  "krakow",
+  "kyoto",
+  "lagos",
+  "lanzhou",
+  "las-vegas",
+  "lausanne",
+  "laval",
+  "leeds",
+  "leicester",
+  "leipzig",
+  "lethbridge",
+  "liege",
+  "lille",
+  "lima",
+  "limassol",
+  "linz",
+  "lisbon",
+  "liverpool",
+  "ljubljana",
+  "lk-all",
+  "london-on",
+  "london-uk",
+  "los-angeles",
+  "louisville",
+  "lu-all",
+  "lucerne",
+  "lucknow",
+  "luton",
+  "luxembourg",
+  "lyon",
+  "madrid",
+  "malaga",
+  "malmo",
+  "manchester",
+  "manifest",
+  "manila",
+  "mannheim",
+  "maputo",
+  "markham",
+  "marseille",
+  "melbourne",
+  "memphis",
+  "mexico-city",
+  "miami",
+  "milan",
+  "milton",
+  "milton-keynes",
+  "milwaukee",
+  "minneapolis",
+  "mississauga",
+  "mombasa",
+  "moncton",
+  "montpellier",
+  "montreal",
+  "moscow",
+  "mt-all",
+  "mu-all",
+  "mumbai",
+  "munich",
+  "mx-all",
+  "mz-all",
+  "nagoya",
+  "naha",
+  "nairobi",
+  "nantes",
+  "naples",
+  "nashville",
+  "new-orleans",
+  "new-york",
+  "newcastle",
+  "ng-all",
+  "niagara",
+  "nice",
+  "nl-all",
+  "no-all",
+  "nottingham",
+  "np-all",
+  "nuremberg",
+  "nz-all",
+  "oakville",
+  "omaha",
+  "orlando",
+  "osaka",
+  "oslo",
+  "ottawa",
+  "oxford",
+  "pa-all",
+  "palma",
+  "panama-city",
+  "paramaribo",
+  "paris",
+  "paterson",
+  "pattaya",
+  "pe-all",
+  "perth",
+  "peterborough",
+  "peterborough-uk",
+  "ph-all",
+  "philadelphia",
+  "phnom-penh",
+  "phoenix",
+  "phuket",
+  "pittsburgh",
+  "pl-all",
+  "port-louis",
+  "portland-or",
+  "porto",
+  "prague",
+  "preston",
+  "pretoria",
+  "pt-all",
+  "pune",
+  "quebec-city",
+  "queens",
+  "raleigh",
+  "reading",
+  "red-deer",
+  "regina",
+  "reykjavik",
+  "richmond-va",
+  "rio",
+  "ro-all",
+  "rochdale",
+  "rome",
+  "rotterdam",
+  "rs-all",
+  "ru-all",
+  "rw-all",
+  "sacramento",
+  "salt-lake-city",
+  "san-antonio",
+  "san-diego",
+  "san-francisco",
+  "san-jose",
+  "santiago",
+  "sao-paulo",
+  "sapporo",
+  "sarnia",
+  "saskatoon",
+  "scarborough",
+  "schaumburg",
+  "se-all",
+  "seattle",
+  "seoul",
+  "seville",
+  "sg-all",
+  "shanghai",
+  "sheffield",
+  "shenzhen",
+  "sherbrooke",
+  "si-all",
+  "siem-reap",
+  "singapore",
+  "slough",
+  "sofia",
+  "southampton",
+  "sr-all",
+  "st-johns",
+  "st-louis",
+  "st-petersburg",
+  "stockholm",
+  "stoke",
+  "strasbourg",
+  "stuttgart",
+  "sudbury",
+  "sugar-land",
+  "surrey-bc",
+  "suva",
+  "swansea",
+  "sydney",
+  "taipei",
+  "tampa",
+  "tbilisi",
+  "th-all",
+  "the-hague",
+  "thessaloniki",
+  "thunder-bay",
+  "tokyo",
+  "toledo",
+  "toronto",
+  "toulouse",
+  "turin",
+  "tw-all",
+  "tz-all",
+  "ug-all",
+  "us-all",
+  "utrecht",
+  "valencia",
+  "valletta",
+  "vancouver",
+  "vaughan",
+  "venice",
+  "victoria-bc",
+  "vienna",
+  "vn-all",
+  "warsaw",
+  "washington-dc",
+  "wellington",
+  "windsor-on",
+  "winnipeg",
+  "wolverhampton",
+  "xian",
+  "xining",
+  "yokohama",
+  "za-all",
+  "zagreb",
+  "zurich"
+ ],
+ "groups": [
+  {
+   "files": [
+    "/mnt/work/asia_india.halal.osm.pbf",
+    "/mnt/work/asia_sri-lanka.halal.osm.pbf",
+    "/mnt/work/asia_nepal.halal.osm.pbf",
+    "/mnt/work/asia_thailand.halal.osm.pbf",
+    "/mnt/work/asia_vietnam.halal.osm.pbf",
+    "/mnt/work/asia_cambodia.halal.osm.pbf",
+    "/mnt/work/asia_philippines.halal.osm.pbf",
+    "/mnt/work/asia_china.halal.osm.pbf",
+    "/mnt/work/asia_malaysia-singapore-brunei.halal.osm.pbf"
+   ],
+   "tagged": 3436,
+   "without_point": 3,
+   "areas": [
+    {
+     "key": "beijing",
+     "country": "CN",
+     "places": 67
+    },
+    {
+     "key": "chengdu",
+     "country": "CN",
+     "places": 7
+    },
+    {
+     "key": "guangzhou",
+     "country": "CN",
+     "places": 16
+    },
+    {
+     "key": "hangzhou",
+     "country": "CN",
+     "places": 5
+    },
+    {
+     "key": "lanzhou",
+     "country": "CN",
+     "places": 18
+    },
+    {
+     "key": "shanghai",
+     "country": "CN",
+     "places": 13
+    },
+    {
+     "key": "shenzhen",
+     "country": "CN",
+     "places": 11
+    },
+    {
+     "key": "xian",
+     "country": "CN",
+     "places": 2
+    },
+    {
+     "key": "xining",
+     "country": "CN",
+     "places": 0
+    },
+    {
+     "key": "ahmedabad",
+     "country": "IN",
+     "places": 0
+    },
+    {
+     "key": "bangalore",
+     "country": "IN",
+     "places": 39
+    },
+    {
+     "key": "chennai",
+     "country": "IN",
+     "places": 4
+    },
+    {
+     "key": "delhi",
+     "country": "IN",
+     "places": 21
+    },
+    {
+     "key": "goa",
+     "country": "IN",
+     "places": 0
+    },
+    {
+     "key": "hyderabad-in",
+     "country": "IN",
+     "places": 5
+    },
+    {
+     "key": "jaipur",
+     "country": "IN",
+     "places": 0
+    },
+    {
+     "key": "kochi",
+     "country": "IN",
+     "places": 163
+    },
+    {
+     "key": "kolkata",
+     "country": "IN",
+     "places": 6
+    },
+    {
+     "key": "lucknow",
+     "country": "IN",
+     "places": 3
+    },
+    {
+     "key": "mumbai",
+     "country": "IN",
+     "places": 16
+    },
+    {
+     "key": "pune",
+     "country": "IN",
+     "places": 7
+    },
+    {
+     "key": "phnom-penh",
+     "country": "KH",
+     "places": 5
+    },
+    {
+     "key": "siem-reap",
+     "country": "KH",
+     "places": 3
+    },
+    {
+     "key": "colombo",
+     "country": "LK",
+     "places": 13
+    },
+    {
+     "key": "kathmandu",
+     "country": "NP",
+     "places": 0
+    },
+    {
+     "key": "cebu",
+     "country": "PH",
+     "places": 0
+    },
+    {
+     "key": "manila",
+     "country": "PH",
+     "places": 22
+    },
+    {
+     "key": "singapore",
+     "country": "SG",
+     "places": 311
+    },
+    {
+     "key": "bangkok",
+     "country": "TH",
+     "places": 21
+    },
+    {
+     "key": "chiang-mai",
+     "country": "TH",
+     "places": 6
+    },
+    {
+     "key": "hat-yai",
+     "country": "TH",
+     "places": 4
+    },
+    {
+     "key": "pattaya",
+     "country": "TH",
+     "places": 3
+    },
+    {
+     "key": "phuket",
+     "country": "TH",
+     "places": 12
+    },
+    {
+     "key": "da-nang",
+     "country": "VN",
+     "places": 3
+    },
+    {
+     "key": "hanoi",
+     "country": "VN",
+     "places": 8
+    },
+    {
+     "key": "ho-chi-minh",
+     "country": "VN",
+     "places": 146
+    },
+    {
+     "key": "cn-all",
+     "country": "CN",
+     "places": 344
+    },
+    {
+     "key": "in-all",
+     "country": "IN",
+     "places": 308
+    },
+    {
+     "key": "kh-all",
+     "country": "KH",
+     "places": 2
+    },
+    {
+     "key": "lk-all",
+     "country": "LK",
+     "places": 9
+    },
+    {
+     "key": "np-all",
+     "country": "NP",
+     "places": 0
+    },
+    {
+     "key": "ph-all",
+     "country": "PH",
+     "places": 72
+    },
+    {
+     "key": "sg-all",
+     "country": "SG",
+     "places": 1586
+    },
+    {
+     "key": "th-all",
+     "country": "TH",
+     "places": 110
+    },
+    {
+     "key": "vn-all",
+     "country": "VN",
+     "places": 46
+    }
+   ]
+  },
+  {
+   "files": [
+    "/mnt/work/north-america_canada_ontario.halal.osm.pbf",
+    "/mnt/work/north-america_canada_quebec.halal.osm.pbf",
+    "/mnt/work/north-america_canada_british-columbia.halal.osm.pbf",
+    "/mnt/work/north-america_canada_alberta.halal.osm.pbf",
+    "/mnt/work/north-america_canada_saskatchewan.halal.osm.pbf",
+    "/mnt/work/north-america_canada_manitoba.halal.osm.pbf",
+    "/mnt/work/north-america_canada_nova-scotia.halal.osm.pbf",
+    "/mnt/work/north-america_canada_new-brunswick.halal.osm.pbf",
+    "/mnt/work/north-america_canada_newfoundland-and-labrador.halal.osm.pbf",
+    "/mnt/work/north-america_canada_prince-edward-island.halal.osm.pbf"
+   ],
+   "tagged": 399,
+   "without_point": 0,
+   "areas": [
+    {
+     "key": "abbotsford",
+     "country": "CA",
+     "places": 1
+    },
+    {
+     "key": "barrie",
+     "country": "CA",
+     "places": 1
+    },
+    {
+     "key": "brampton",
+     "country": "CA",
+     "places": 6
+    },
+    {
+     "key": "brantford",
+     "country": "CA",
+     "places": 1
+    },
+    {
+     "key": "burlington",
+     "country": "CA",
+     "places": 5
+    },
+    {
+     "key": "calgary",
+     "country": "CA",
+     "places": 36
+    },
+    {
+     "key": "cambridge-on",
+     "country": "CA",
+     "places": 3
+    },
+    {
+     "key": "charlottetown",
+     "country": "CA",
+     "places": 0
+    },
+    {
+     "key": "durham",
+     "country": "CA",
+     "places": 9
+    },
+    {
+     "key": "edmonton",
+     "country": "CA",
+     "places": 11
+    },
+    {
+     "key": "fort-mcmurray",
+     "country": "CA",
+     "places": 0
+    },
+    {
+     "key": "fredericton",
+     "country": "CA",
+     "places": 0
+    },
+    {
+     "key": "guelph",
+     "country": "CA",
+     "places": 5
+    },
+    {
+     "key": "halifax",
+     "country": "CA",
+     "places": 5
+    },
+    {
+     "key": "hamilton",
+     "country": "CA",
+     "places": 10
+    },
+    {
+     "key": "kelowna",
+     "country": "CA",
+     "places": 0
+    },
+    {
+     "key": "kingston",
+     "country": "CA",
+     "places": 0
+    },
+    {
+     "key": "kitchener",
+     "country": "CA",
+     "places": 10
+    },
+    {
+     "key": "laval",
+     "country": "CA",
+     "places": 8
+    },
+    {
+     "key": "lethbridge",
+     "country": "CA",
+     "places": 2
+    },
+    {
+     "key": "london-on",
+     "country": "CA",
+     "places": 7
+    },
+    {
+     "key": "markham",
+     "country": "CA",
+     "places": 8
+    },
+    {
+     "key": "milton",
+     "country": "CA",
+     "places": 3
+    },
+    {
+     "key": "mississauga",
+     "country": "CA",
+     "places": 63
+    },
+    {
+     "key": "moncton",
+     "country": "CA",
+     "places": 0
+    },
+    {
+     "key": "montreal",
+     "country": "CA",
+     "places": 68
+    },
+    {
+     "key": "niagara",
+     "country": "CA",
+     "places": 4
+    },
+    {
+     "key": "oakville",
+     "country": "CA",
+     "places": 8
+    },
+    {
+     "key": "ottawa",
+     "country": "CA",
+     "places": 10
+    },
+    {
+     "key": "peterborough",
+     "country": "CA",
+     "places": 0
+    },
+    {
+     "key": "quebec-city",
+     "country": "CA",
+     "places": 0
+    },
+    {
+     "key": "red-deer",
+     "country": "CA",
+     "places": 0
+    },
+    {
+     "key": "regina",
+     "country": "CA",
+     "places": 3
+    },
+    {
+     "key": "sarnia",
+     "country": "CA",
+     "places": 0
+    },
+    {
+     "key": "saskatoon",
+     "country": "CA",
+     "places": 0
+    },
+    {
+     "key": "scarborough",
+     "country": "CA",
+     "places": 10
+    },
+    {
+     "key": "sherbrooke",
+     "country": "CA",
+     "places": 0
+    },
+    {
+     "key": "st-johns",
+     "country": "CA",
+     "places": 0
+    },
+    {
+     "key": "sudbury",
+     "country": "CA",
+     "places": 0
+    },
+    {
+     "key": "surrey-bc",
+     "country": "CA",
+     "places": 11
+    },
+    {
+     "key": "thunder-bay",
+     "country": "CA",
+     "places": 0
+    },
+    {
+     "key": "toronto",
+     "country": "CA",
+     "places": 67
+    },
+    {
+     "key": "vancouver",
+     "country": "CA",
+     "places": 46
+    },
+    {
+     "key": "vaughan",
+     "country": "CA",
+     "places": 6
+    },
+    {
+     "key": "victoria-bc",
+     "country": "CA",
+     "places": 1
+    },
+    {
+     "key": "windsor-on",
+     "country": "CA",
+     "places": 3
+    },
+    {
+     "key": "winnipeg",
+     "country": "CA",
+     "places": 5
+    },
+    {
+     "key": "ca-all",
+     "country": "CA",
+     "places": 36
+    }
+   ]
+  },
+  {
+   "files": [
+    "/mnt/work/europe_sweden.halal.osm.pbf",
+    "/mnt/work/europe_norway.halal.osm.pbf",
+    "/mnt/work/europe_finland.halal.osm.pbf",
+    "/mnt/work/europe_iceland.halal.osm.pbf",
+    "/mnt/work/europe_poland.halal.osm.pbf",
+    "/mnt/work/europe_czech-republic.halal.osm.pbf",
+    "/mnt/work/europe_hungary.halal.osm.pbf",
+    "/mnt/work/europe_serbia.halal.osm.pbf",
+    "/mnt/work/europe_romania.halal.osm.pbf",
+    "/mnt/work/europe_bulgaria.halal.osm.pbf",
+    "/mnt/work/europe_greece.halal.osm.pbf",
+    "/mnt/work/europe_cyprus.halal.osm.pbf",
+    "/mnt/work/europe_georgia.halal.osm.pbf",
+    "/mnt/work/russia_central-fed-district.halal.osm.pbf",
+    "/mnt/work/russia_northwestern-fed-district.halal.osm.pbf"
+   ],
+   "tagged": 408,
+   "without_point": 1,
+   "areas": [
+    {
+     "key": "sofia",
+     "country": "BG",
+     "places": 14
+    },
+    {
+     "key": "limassol",
+     "country": "CY",
+     "places": 0
+    },
+    {
+     "key": "prague",
+     "country": "CZ",
+     "places": 5
+    },
+    {
+     "key": "helsinki",
+     "country": "FI",
+     "places": 16
+    },
+    {
+     "key": "tbilisi",
+     "country": "GE",
+     "places": 14
+    },
+    {
+     "key": "athens",
+     "country": "GR",
+     "places": 12
+    },
+    {
+     "key": "thessaloniki",
+     "country": "GR",
+     "places": 3
+    },
+    {
+     "key": "budapest",
+     "country": "HU",
+     "places": 9
+    },
+    {
+     "key": "reykjavik",
+     "country": "IS",
+     "places": 0
+    },
+    {
+     "key": "oslo",
+     "country": "NO",
+     "places": 16
+    },
+    {
+     "key": "krakow",
+     "country": "PL",
+     "places": 4
+    },
+    {
+     "key": "warsaw",
+     "country": "PL",
+     "places": 12
+    },
+    {
+     "key": "bucharest",
+     "country": "RO",
+     "places": 24
+    },
+    {
+     "key": "belgrade",
+     "country": "RS",
+     "places": 9
+    },
+    {
+     "key": "moscow",
+     "country": "RU",
+     "places": 42
+    },
+    {
+     "key": "st-petersburg",
+     "country": "RU",
+     "places": 13
+    },
+    {
+     "key": "gothenburg",
+     "country": "SE",
+     "places": 4
+    },
+    {
+     "key": "malmo",
+     "country": "SE",
+     "places": 2
+    },
+    {
+     "key": "stockholm",
+     "country": "SE",
+     "places": 6
+    },
+    {
+     "key": "bg-all",
+     "country": "BG",
+     "places": 8
+    },
+    {
+     "key": "cy-all",
+     "country": "CY",
+     "places": 12
+    },
+    {
+     "key": "cz-all",
+     "country": "CZ",
+     "places": 8
+    },
+    {
+     "key": "fi-all",
+     "country": "FI",
+     "places": 12
+    },
+    {
+     "key": "ge-all",
+     "country": "GE",
+     "places": 28
+    },
+    {
+     "key": "gr-all",
+     "country": "GR",
+     "places": 5
+    },
+    {
+     "key": "hu-all",
+     "country": "HU",
+     "places": 4
+    },
+    {
+     "key": "is-all",
+     "country": "IS",
+     "places": 2
+    },
+    {
+     "key": "no-all",
+     "country": "NO",
+     "places": 13
+    },
+    {
+     "key": "pl-all",
+     "country": "PL",
+     "places": 16
+    },
+    {
+     "key": "ro-all",
+     "country": "RO",
+     "places": 28
+    },
+    {
+     "key": "rs-all",
+     "country": "RS",
+     "places": 13
+    },
+    {
+     "key": "ru-all",
+     "country": "RU",
+     "places": 34
+    },
+    {
+     "key": "se-all",
+     "country": "SE",
+     "places": 20
+    }
+   ]
+  },
+  {
+   "files": [
+    "/mnt/work/south-america_brazil.halal.osm.pbf",
+    "/mnt/work/south-america_argentina.halal.osm.pbf",
+    "/mnt/work/south-america_chile.halal.osm.pbf",
+    "/mnt/work/south-america_colombia.halal.osm.pbf",
+    "/mnt/work/south-america_peru.halal.osm.pbf",
+    "/mnt/work/south-america_suriname.halal.osm.pbf",
+    "/mnt/work/south-america_guyana.halal.osm.pbf",
+    "/mnt/work/north-america_mexico.halal.osm.pbf",
+    "/mnt/work/central-america_panama.halal.osm.pbf",
+    "/mnt/work/africa_south-africa.halal.osm.pbf",
+    "/mnt/work/africa_kenya.halal.osm.pbf",
+    "/mnt/work/africa_tanzania.halal.osm.pbf",
+    "/mnt/work/africa_uganda.halal.osm.pbf",
+    "/mnt/work/africa_nigeria.halal.osm.pbf",
+    "/mnt/work/africa_ghana.halal.osm.pbf",
+    "/mnt/work/africa_ethiopia.halal.osm.pbf",
+    "/mnt/work/africa_ivory-coast.halal.osm.pbf",
+    "/mnt/work/africa_mozambique.halal.osm.pbf",
+    "/mnt/work/africa_rwanda.halal.osm.pbf",
+    "/mnt/work/africa_mauritius.halal.osm.pbf"
+   ],
+   "tagged": 167,
+   "without_point": 0,
+   "areas": [
+    {
+     "key": "buenos-aires",
+     "country": "AR",
+     "places": 0
+    },
+    {
+     "key": "foz-do-iguacu",
+     "country": "BR",
+     "places": 0
+    },
+    {
+     "key": "rio",
+     "country": "BR",
+     "places": 0
+    },
+    {
+     "key": "sao-paulo",
+     "country": "BR",
+     "places": 5
+    },
+    {
+     "key": "abidjan",
+     "country": "CI",
+     "places": 5
+    },
+    {
+     "key": "santiago",
+     "country": "CL",
+     "places": 1
+    },
+    {
+     "key": "bogota",
+     "country": "CO",
+     "places": 1
+    },
+    {
+     "key": "addis-ababa",
+     "country": "ET",
+     "places": 0
+    },
+    {
+     "key": "accra",
+     "country": "GH",
+     "places": 4
+    },
+    {
+     "key": "georgetown",
+     "country": "GY",
+     "places": 1
+    },
+    {
+     "key": "mombasa",
+     "country": "KE",
+     "places": 1
+    },
+    {
+     "key": "nairobi",
+     "country": "KE",
+     "places": 6
+    },
+    {
+     "key": "port-louis",
+     "country": "MU",
+     "places": 2
+    },
+    {
+     "key": "cancun",
+     "country": "MX",
+     "places": 0
+    },
+    {
+     "key": "mexico-city",
+     "country": "MX",
+     "places": 1
+    },
+    {
+     "key": "maputo",
+     "country": "MZ",
+     "places": 5
+    },
+    {
+     "key": "abuja",
+     "country": "NG",
+     "places": 1
+    },
+    {
+     "key": "lagos",
+     "country": "NG",
+     "places": 0
+    },
+    {
+     "key": "panama-city",
+     "country": "PA",
+     "places": 0
+    },
+    {
+     "key": "lima",
+     "country": "PE",
+     "places": 0
+    },
+    {
+     "key": "kigali",
+     "country": "RW",
+     "places": 0
+    },
+    {
+     "key": "paramaribo",
+     "country": "SR",
+     "places": 1
+    },
+    {
+     "key": "dar-es-salaam",
+     "country": "TZ",
+     "places": 8
+    },
+    {
+     "key": "kampala",
+     "country": "UG",
+     "places": 6
+    },
+    {
+     "key": "cape-town",
+     "country": "ZA",
+     "places": 7
+    },
+    {
+     "key": "durban",
+     "country": "ZA",
+     "places": 1
+    },
+    {
+     "key": "gqeberha",
+     "country": "ZA",
+     "places": 0
+    },
+    {
+     "key": "johannesburg",
+     "country": "ZA",
+     "places": 6
+    },
+    {
+     "key": "pretoria",
+     "country": "ZA",
+     "places": 1
+    },
+    {
+     "key": "ar-all",
+     "country": "AR",
+     "places": 5
+    },
+    {
+     "key": "br-all",
+     "country": "BR",
+     "places": 7
+    },
+    {
+     "key": "ci-all",
+     "country": "CI",
+     "places": 0
+    },
+    {
+     "key": "cl-all",
+     "country": "CL",
+     "places": 0
+    },
+    {
+     "key": "co-all",
+     "country": "CO",
+     "places": 1
+    },
+    {
+     "key": "et-all",
+     "country": "ET",
+     "places": 1
+    },
+    {
+     "key": "gh-all",
+     "country": "GH",
+     "places": 10
+    },
+    {
+     "key": "gy-all",
+     "country": "GY",
+     "places": 2
+    },
+    {
+     "key": "ke-all",
+     "country": "KE",
+     "places": 4
+    },
+    {
+     "key": "mu-all",
+     "country": "MU",
+     "places": 2
+    },
+    {
+     "key": "mx-all",
+     "country": "MX",
+     "places": 3
+    },
+    {
+     "key": "mz-all",
+     "country": "MZ",
+     "places": 1
+    },
+    {
+     "key": "ng-all",
+     "country": "NG",
+     "places": 3
+    },
+    {
+     "key": "pa-all",
+     "country": "PA",
+     "places": 1
+    },
+    {
+     "key": "pe-all",
+     "country": "PE",
+     "places": 15
+    },
+    {
+     "key": "rw-all",
+     "country": "RW",
+     "places": 0
+    },
+    {
+     "key": "sr-all",
+     "country": "SR",
+     "places": 0
+    },
+    {
+     "key": "tz-all",
+     "country": "TZ",
+     "places": 15
+    },
+    {
+     "key": "ug-all",
+     "country": "UG",
+     "places": 1
+    },
+    {
+     "key": "za-all",
+     "country": "ZA",
+     "places": 33
+    }
+   ]
+  },
+  {
+   "files": [
+    "/mnt/work/north-america_us_new-mexico.halal.osm.pbf",
+    "/mnt/work/north-america_us_california.halal.osm.pbf",
+    "/mnt/work/north-america_us_michigan.halal.osm.pbf",
+    "/mnt/work/north-america_us_georgia.halal.osm.pbf",
+    "/mnt/work/north-america_us_texas.halal.osm.pbf",
+    "/mnt/work/north-america_us_maryland.halal.osm.pbf",
+    "/mnt/work/north-america_us_massachusetts.halal.osm.pbf",
+    "/mnt/work/north-america_us_illinois.halal.osm.pbf",
+    "/mnt/work/north-america_us_new-york.halal.osm.pbf",
+    "/mnt/work/north-america_us_new-jersey.halal.osm.pbf",
+    "/mnt/work/north-america_us_north-carolina.halal.osm.pbf",
+    "/mnt/work/north-america_us_ohio.halal.osm.pbf",
+    "/mnt/work/north-america_us_colorado.halal.osm.pbf",
+    "/mnt/work/north-america_us_virginia.halal.osm.pbf",
+    "/mnt/work/north-america_us_district-of-columbia.halal.osm.pbf",
+    "/mnt/work/north-america_us_connecticut.halal.osm.pbf",
+    "/mnt/work/north-america_us_hawaii.halal.osm.pbf",
+    "/mnt/work/north-america_us_indiana.halal.osm.pbf",
+    "/mnt/work/north-america_us_florida.halal.osm.pbf",
+    "/mnt/work/north-america_us_missouri.halal.osm.pbf",
+    "/mnt/work/north-america_us_kansas.halal.osm.pbf",
+    "/mnt/work/north-america_us_nevada.halal.osm.pbf",
+    "/mnt/work/north-america_us_kentucky.halal.osm.pbf",
+    "/mnt/work/north-america_us_tennessee.halal.osm.pbf",
+    "/mnt/work/north-america_us_wisconsin.halal.osm.pbf",
+    "/mnt/work/north-america_us_minnesota.halal.osm.pbf",
+    "/mnt/work/north-america_us_louisiana.halal.osm.pbf",
+    "/mnt/work/north-america_us_nebraska.halal.osm.pbf",
+    "/mnt/work/north-america_us_pennsylvania.halal.osm.pbf",
+    "/mnt/work/north-america_us_arizona.halal.osm.pbf",
+    "/mnt/work/north-america_us_oregon.halal.osm.pbf",
+    "/mnt/work/north-america_us_washington.halal.osm.pbf",
+    "/mnt/work/north-america_us_utah.halal.osm.pbf"
+   ],
+   "tagged": 1681,
+   "without_point": 2,
+   "areas": [
+    {
+     "key": "albuquerque",
+     "country": "US",
+     "places": 0
+    },
+    {
+     "key": "anaheim",
+     "country": "US",
+     "places": 5
+    },
+    {
+     "key": "ann-arbor",
+     "country": "US",
+     "places": 13
+    },
+    {
+     "key": "atlanta",
+     "country": "US",
+     "places": 17
+    },
+    {
+     "key": "austin",
+     "country": "US",
+     "places": 14
+    },
+    {
+     "key": "baltimore",
+     "country": "US",
+     "places": 28
+    },
+    {
+     "key": "bay-area",
+     "country": "US",
+     "places": 10
+    },
+    {
+     "key": "boston",
+     "country": "US",
+     "places": 14
+    },
+    {
+     "key": "bridgeview",
+     "country": "US",
+     "places": 22
+    },
+    {
+     "key": "bronx",
+     "country": "US",
+     "places": 27
+    },
+    {
+     "key": "buffalo",
+     "country": "US",
+     "places": 3
+    },
+    {
+     "key": "charlotte",
+     "country": "US",
+     "places": 3
+    },
+    {
+     "key": "chicago",
+     "country": "US",
+     "places": 72
+    },
+    {
+     "key": "cincinnati",
+     "country": "US",
+     "places": 1
+    },
+    {
+     "key": "cleveland",
+     "country": "US",
+     "places": 5
+    },
+    {
+     "key": "columbus-oh",
+     "country": "US",
+     "places": 10
+    },
+    {
+     "key": "dallas",
+     "country": "US",
+     "places": 41
+    },
+    {
+     "key": "dearborn",
+     "country": "US",
+     "places": 11
+    },
+    {
+     "key": "denver",
+     "country": "US",
+     "places": 7
+    },
+    {
+     "key": "fairfax",
+     "country": "US",
+     "places": 21
+    },
+    {
+     "key": "hamtramck",
+     "country": "US",
+     "places": 2
+    },
+    {
+     "key": "hartford",
+     "country": "US",
+     "places": 1
+    },
+    {
+     "key": "honolulu",
+     "country": "US",
+     "places": 0
+    },
+    {
+     "key": "houston",
+     "country": "US",
+     "places": 15
+    },
+    {
+     "key": "indianapolis",
+     "country": "US",
+     "places": 0
+    },
+    {
+     "key": "irvine",
+     "country": "US",
+     "places": 4
+    },
+    {
+     "key": "jacksonville",
+     "country": "US",
+     "places": 1
+    },
+    {
+     "key": "kansas-city",
+     "country": "US",
+     "places": 3
+    },
+    {
+     "key": "katy",
+     "country": "US",
+     "places": 1
+    },
+    {
+     "key": "las-vegas",
+     "country": "US",
+     "places": 2
+    },
+    {
+     "key": "los-angeles",
+     "country": "US",
+     "places": 13
+    },
+    {
+     "key": "louisville",
+     "country": "US",
+     "places": 2
+    },
+    {
+     "key": "memphis",
+     "country": "US",
+     "places": 0
+    },
+    {
+     "key": "miami",
+     "country": "US",
+     "places": 3
+    },
+    {
+     "key": "milwaukee",
+     "country": "US",
+     "places": 5
+    },
+    {
+     "key": "minneapolis",
+     "country": "US",
+     "places": 7
+    },
+    {
+     "key": "nashville",
+     "country": "US",
+     "places": 2
+    },
+    {
+     "key": "new-orleans",
+     "country": "US",
+     "places": 3
+    },
+    {
+     "key": "new-york",
+     "country": "US",
+     "places": 406
+    },
+    {
+     "key": "omaha",
+     "country": "US",
+     "places": 1
+    },
+    {
+     "key": "orlando",
+     "country": "US",
+     "places": 3
+    },
+    {
+     "key": "paterson",
+     "country": "US",
+     "places": 4
+    },
+    {
+     "key": "philadelphia",
+     "country": "US",
+     "places": 21
+    },
+    {
+     "key": "phoenix",
+     "country": "US",
+     "places": 5
+    },
+    {
+     "key": "pittsburgh",
+     "country": "US",
+     "places": 11
+    },
+    {
+     "key": "portland-or",
+     "country": "US",
+     "places": 7
+    },
+    {
+     "key": "queens",
+     "country": "US",
+     "places": 118
+    },
+    {
+     "key": "raleigh",
+     "country": "US",
+     "places": 4
+    },
+    {
+     "key": "richmond-va",
+     "country": "US",
+     "places": 2
+    },
+    {
+     "key": "sacramento",
+     "country": "US",
+     "places": 1
+    },
+    {
+     "key": "salt-lake-city",
+     "country": "US",
+     "places": 14
+    },
+    {
+     "key": "san-antonio",
+     "country": "US",
+     "places": 4
+    },
+    {
+     "key": "san-diego",
+     "country": "US",
+     "places": 6
+    },
+    {
+     "key": "san-francisco",
+     "country": "US",
+     "places": 28
+    },
+    {
+     "key": "san-jose",
+     "country": "US",
+     "places": 30
+    },
+    {
+     "key": "schaumburg",
+     "country": "US",
+     "places": 1
+    },
+    {
+     "key": "seattle",
+     "country": "US",
+     "places": 17
+    },
+    {
+     "key": "st-louis",
+     "country": "US",
+     "places": 2
+    },
+    {
+     "key": "sugar-land",
+     "country": "US",
+     "places": 7
+    },
+    {
+     "key": "tampa",
+     "country": "US",
+     "places": 1
+    },
+    {
+     "key": "toledo",
+     "country": "US",
+     "places": 0
+    },
+    {
+     "key": "washington-dc",
+     "country": "US",
+     "places": 34
+    },
+    {
+     "key": "us-all",
+     "country": "US",
+     "places": 616
+    }
+   ]
+  },
+  {
+   "files": [
+    "/mnt/work/europe_germany.halal.osm.pbf",
+    "/mnt/work/europe_denmark.halal.osm.pbf"
+   ],
+   "tagged": 1659,
+   "without_point": 0,
+   "areas": [
+    {
+     "key": "berlin",
+     "country": "DE",
+     "places": 187
+    },
+    {
+     "key": "bremen",
+     "country": "DE",
+     "places": 25
+    },
+    {
+     "key": "cologne",
+     "country": "DE",
+     "places": 30
+    },
+    {
+     "key": "dortmund",
+     "country": "DE",
+     "places": 13
+    },
+    {
+     "key": "dusseldorf",
+     "country": "DE",
+     "places": 19
+    },
+    {
+     "key": "essen",
+     "country": "DE",
+     "places": 20
+    },
+    {
+     "key": "frankfurt",
+     "country": "DE",
+     "places": 66
+    },
+    {
+     "key": "hamburg",
+     "country": "DE",
+     "places": 61
+    },
+    {
+     "key": "hanover",
+     "country": "DE",
+     "places": 37
+    },
+    {
+     "key": "leipzig",
+     "country": "DE",
+     "places": 20
+    },
+    {
+     "key": "mannheim",
+     "country": "DE",
+     "places": 16
+    },
+    {
+     "key": "munich",
+     "country": "DE",
+     "places": 81
+    },
+    {
+     "key": "nuremberg",
+     "country": "DE",
+     "places": 36
+    },
+    {
+     "key": "stuttgart",
+     "country": "DE",
+     "places": 24
+    },
+    {
+     "key": "aarhus",
+     "country": "DK",
+     "places": 1
+    },
+    {
+     "key": "copenhagen",
+     "country": "DK",
+     "places": 22
+    },
+    {
+     "key": "de-all",
+     "country": "DE",
+     "places": 983
+    },
+    {
+     "key": "dk-all",
+     "country": "DK",
+     "places": 18
+    }
+   ]
+  },
+  {
+   "files": [
+    "/mnt/work/europe_italy.halal.osm.pbf",
+    "/mnt/work/europe_switzerland.halal.osm.pbf",
+    "/mnt/work/europe_austria.halal.osm.pbf",
+    "/mnt/work/europe_malta.halal.osm.pbf",
+    "/mnt/work/europe_slovenia.halal.osm.pbf",
+    "/mnt/work/europe_croatia.halal.osm.pbf"
+   ],
+   "tagged": 481,
+   "without_point": 0,
+   "areas": [
+    {
+     "key": "graz",
+     "country": "AT",
+     "places": 6
+    },
+    {
+     "key": "linz",
+     "country": "AT",
+     "places": 5
+    },
+    {
+     "key": "vienna",
+     "country": "AT",
+     "places": 110
+    },
+    {
+     "key": "basel",
+     "country": "CH",
+     "places": 0
+    },
+    {
+     "key": "bern",
+     "country": "CH",
+     "places": 6
+    },
+    {
+     "key": "geneva",
+     "country": "CH",
+     "places": 5
+    },
+    {
+     "key": "interlaken",
+     "country": "CH",
+     "places": 2
+    },
+    {
+     "key": "lausanne",
+     "country": "CH",
+     "places": 10
+    },
+    {
+     "key": "lucerne",
+     "country": "CH",
+     "places": 1
+    },
+    {
+     "key": "zurich",
+     "country": "CH",
+     "places": 8
+    },
+    {
+     "key": "zagreb",
+     "country": "HR",
+     "places": 2
+    },
+    {
+     "key": "bologna",
+     "country": "IT",
+     "places": 7
+    },
+    {
+     "key": "florence",
+     "country": "IT",
+     "places": 11
+    },
+    {
+     "key": "milan",
+     "country": "IT",
+     "places": 12
+    },
+    {
+     "key": "naples",
+     "country": "IT",
+     "places": 1
+    },
+    {
+     "key": "rome",
+     "country": "IT",
+     "places": 16
+    },
+    {
+     "key": "turin",
+     "country": "IT",
+     "places": 3
+    },
+    {
+     "key": "venice",
+     "country": "IT",
+     "places": 5
+    },
+    {
+     "key": "valletta",
+     "country": "MT",
+     "places": 6
+    },
+    {
+     "key": "ljubljana",
+     "country": "SI",
+     "places": 5
+    },
+    {
+     "key": "at-all",
+     "country": "AT",
+     "places": 39
+    },
+    {
+     "key": "ch-all",
+     "country": "CH",
+     "places": 27
+    },
+    {
+     "key": "hr-all",
+     "country": "HR",
+     "places": 8
+    },
+    {
+     "key": "it-all",
+     "country": "IT",
+     "places": 182
+    },
+    {
+     "key": "mt-all",
+     "country": "MT",
+     "places": 0
+    },
+    {
+     "key": "si-all",
+     "country": "SI",
+     "places": 4
+    }
+   ]
+  },
+  {
+   "files": [
+    "/mnt/work/australia-oceania_australia.halal.osm.pbf",
+    "/mnt/work/australia-oceania_new-zealand.halal.osm.pbf",
+    "/mnt/work/australia-oceania_fiji.halal.osm.pbf",
+    "/mnt/work/asia_japan.halal.osm.pbf",
+    "/mnt/work/asia_south-korea.halal.osm.pbf",
+    "/mnt/work/asia_taiwan.halal.osm.pbf"
+   ],
+   "tagged": 478,
+   "without_point": 0,
+   "areas": [
+    {
+     "key": "adelaide",
+     "country": "AU",
+     "places": 1
+    },
+    {
+     "key": "auburn-lakemba",
+     "country": "AU",
+     "places": 13
+    },
+    {
+     "key": "brisbane",
+     "country": "AU",
+     "places": 7
+    },
+    {
+     "key": "broadmeadows",
+     "country": "AU",
+     "places": 10
+    },
+    {
+     "key": "canberra",
+     "country": "AU",
+     "places": 5
+    },
+    {
+     "key": "darwin",
+     "country": "AU",
+     "places": 0
+    },
+    {
+     "key": "gold-coast",
+     "country": "AU",
+     "places": 3
+    },
+    {
+     "key": "hobart",
+     "country": "AU",
+     "places": 1
+    },
+    {
+     "key": "melbourne",
+     "country": "AU",
+     "places": 24
+    },
+    {
+     "key": "perth",
+     "country": "AU",
+     "places": 6
+    },
+    {
+     "key": "sydney",
+     "country": "AU",
+     "places": 18
+    },
+    {
+     "key": "suva",
+     "country": "FJ",
+     "places": 1
+    },
+    {
+     "key": "fukuoka",
+     "country": "JP",
+     "places": 0
+    },
+    {
+     "key": "hiroshima",
+     "country": "JP",
+     "places": 3
+    },
+    {
+     "key": "kobe",
+     "country": "JP",
+     "places": 2
+    },
+    {
+     "key": "kyoto",
+     "country": "JP",
+     "places": 0
+    },
+    {
+     "key": "nagoya",
+     "country": "JP",
+     "places": 2
+    },
+    {
+     "key": "naha",
+     "country": "JP",
+     "places": 0
+    },
+    {
+     "key": "osaka",
+     "country": "JP",
+     "places": 4
+    },
+    {
+     "key": "sapporo",
+     "country": "JP",
+     "places": 1
+    },
+    {
+     "key": "tokyo",
+     "country": "JP",
+     "places": 43
+    },
+    {
+     "key": "yokohama",
+     "country": "JP",
+     "places": 1
+    },
+    {
+     "key": "busan",
+     "country": "KR",
+     "places": 2
+    },
+    {
+     "key": "incheon",
+     "country": "KR",
+     "places": 4
+    },
+    {
+     "key": "jeju",
+     "country": "KR",
+     "places": 0
+    },
+    {
+     "key": "seoul",
+     "country": "KR",
+     "places": 17
+    },
+    {
+     "key": "auckland",
+     "country": "NZ",
+     "places": 143
+    },
+    {
+     "key": "christchurch",
+     "country": "NZ",
+     "places": 22
+    },
+    {
+     "key": "hamilton-nz",
+     "country": "NZ",
+     "places": 5
+    },
+    {
+     "key": "wellington",
+     "country": "NZ",
+     "places": 9
+    },
+    {
+     "key": "taipei",
+     "country": "TW",
+     "places": 5
+    },
+    {
+     "key": "au-all",
+     "country": "AU",
+     "places": 49
+    },
+    {
+     "key": "fj-all",
+     "country": "FJ",
+     "places": 0
+    },
+    {
+     "key": "jp-all",
+     "country": "JP",
+     "places": 34
+    },
+    {
+     "key": "kr-all",
+     "country": "KR",
+     "places": 6
+    },
+    {
+     "key": "nz-all",
+     "country": "NZ",
+     "places": 42
+    },
+    {
+     "key": "tw-all",
+     "country": "TW",
+     "places": 5
+    }
+   ]
+  },
+  {
+   "files": [
+    "/mnt/work/europe_great-britain.halal.osm.pbf",
+    "/mnt/work/europe_ireland-and-northern-ireland.halal.osm.pbf",
+    "/mnt/work/europe_spain.halal.osm.pbf",
+    "/mnt/work/europe_portugal.halal.osm.pbf"
+   ],
+   "tagged": 1364,
+   "without_point": 2,
+   "areas": [
+    {
+     "key": "alicante",
+     "country": "ES",
+     "places": 0
+    },
+    {
+     "key": "barcelona",
+     "country": "ES",
+     "places": 20
+    },
+    {
+     "key": "granada",
+     "country": "ES",
+     "places": 22
+    },
+    {
+     "key": "madrid",
+     "country": "ES",
+     "places": 10
+    },
+    {
+     "key": "malaga",
+     "country": "ES",
+     "places": 7
+    },
+    {
+     "key": "palma",
+     "country": "ES",
+     "places": 1
+    },
+    {
+     "key": "seville",
+     "country": "ES",
+     "places": 4
+    },
+    {
+     "key": "valencia",
+     "country": "ES",
+     "places": 3
+    },
+    {
+     "key": "aberdeen",
+     "country": "GB",
+     "places": 6
+    },
+    {
+     "key": "belfast",
+     "country": "GB",
+     "places": 5
+    },
+    {
+     "key": "birmingham",
+     "country": "GB",
+     "places": 68
+    },
+    {
+     "key": "blackburn",
+     "country": "GB",
+     "places": 10
+    },
+    {
+     "key": "bolton",
+     "country": "GB",
+     "places": 3
+    },
+    {
+     "key": "bradford",
+     "country": "GB",
+     "places": 9
+    },
+    {
+     "key": "brighton",
+     "country": "GB",
+     "places": 2
+    },
+    {
+     "key": "bristol",
+     "country": "GB",
+     "places": 4
+    },
+    {
+     "key": "burnley",
+     "country": "GB",
+     "places": 0
+    },
+    {
+     "key": "cambridge-uk",
+     "country": "GB",
+     "places": 14
+    },
+    {
+     "key": "cardiff",
+     "country": "GB",
+     "places": 1
+    },
+    {
+     "key": "coventry",
+     "country": "GB",
+     "places": 3
+    },
+    {
+     "key": "derby",
+     "country": "GB",
+     "places": 15
+    },
+    {
+     "key": "edinburgh",
+     "country": "GB",
+     "places": 17
+    },
+    {
+     "key": "glasgow",
+     "country": "GB",
+     "places": 24
+    },
+    {
+     "key": "kirklees",
+     "country": "GB",
+     "places": 1
+    },
+    {
+     "key": "leeds",
+     "country": "GB",
+     "places": 35
+    },
+    {
+     "key": "leicester",
+     "country": "GB",
+     "places": 25
+    },
+    {
+     "key": "liverpool",
+     "country": "GB",
+     "places": 5
+    },
+    {
+     "key": "london-uk",
+     "country": "GB",
+     "places": 434
+    },
+    {
+     "key": "luton",
+     "country": "GB",
+     "places": 7
+    },
+    {
+     "key": "manchester",
+     "country": "GB",
+     "places": 38
+    },
+    {
+     "key": "milton-keynes",
+     "country": "GB",
+     "places": 1
+    },
+    {
+     "key": "newcastle",
+     "country": "GB",
+     "places": 21
+    },
+    {
+     "key": "nottingham",
+     "country": "GB",
+     "places": 20
+    },
+    {
+     "key": "oxford",
+     "country": "GB",
+     "places": 20
+    },
+    {
+     "key": "peterborough-uk",
+     "country": "GB",
+     "places": 14
+    },
+    {
+     "key": "preston",
+     "country": "GB",
+     "places": 4
+    },
+    {
+     "key": "reading",
+     "country": "GB",
+     "places": 7
+    },
+    {
+     "key": "rochdale",
+     "country": "GB",
+     "places": 2
+    },
+    {
+     "key": "sheffield",
+     "country": "GB",
+     "places": 17
+    },
+    {
+     "key": "slough",
+     "country": "GB",
+     "places": 1
+    },
+    {
+     "key": "southampton",
+     "country": "GB",
+     "places": 1
+    },
+    {
+     "key": "stoke",
+     "country": "GB",
+     "places": 3
+    },
+    {
+     "key": "swansea",
+     "country": "GB",
+     "places": 0
+    },
+    {
+     "key": "wolverhampton",
+     "country": "GB",
+     "places": 3
+    },
+    {
+     "key": "cork",
+     "country": "IE",
+     "places": 1
+    },
+    {
+     "key": "dublin",
+     "country": "IE",
+     "places": 16
+    },
+    {
+     "key": "lisbon",
+     "country": "PT",
+     "places": 17
+    },
+    {
+     "key": "porto",
+     "country": "PT",
+     "places": 8
+    },
+    {
+     "key": "es-all",
+     "country": "ES",
+     "places": 170
+    },
+    {
+     "key": "pt-all",
+     "country": "PT",
+     "places": 9
+    }
+   ]
+  },
+  {
+   "files": [
+    "/mnt/work/south-america_argentina.halal.osm.pbf",
+    "/mnt/work/south-america_chile.halal.osm.pbf",
+    "/mnt/work/south-america_colombia.halal.osm.pbf",
+    "/mnt/work/south-america_peru.halal.osm.pbf",
+    "/mnt/work/south-america_suriname.halal.osm.pbf",
+    "/mnt/work/south-america_guyana.halal.osm.pbf",
+    "/mnt/work/north-america_mexico.halal.osm.pbf",
+    "/mnt/work/central-america_panama.halal.osm.pbf",
+    "/mnt/work/africa_south-africa.halal.osm.pbf",
+    "/mnt/work/africa_kenya.halal.osm.pbf",
+    "/mnt/work/africa_tanzania.halal.osm.pbf",
+    "/mnt/work/africa_uganda.halal.osm.pbf",
+    "/mnt/work/africa_nigeria.halal.osm.pbf",
+    "/mnt/work/africa_ghana.halal.osm.pbf",
+    "/mnt/work/africa_ethiopia.halal.osm.pbf",
+    "/mnt/work/africa_ivory-coast.halal.osm.pbf",
+    "/mnt/work/africa_mozambique.halal.osm.pbf",
+    "/mnt/work/africa_rwanda.halal.osm.pbf",
+    "/mnt/work/africa_mauritius.halal.osm.pbf"
+   ],
+   "tagged": 149,
+   "without_point": 0,
+   "areas": [
+    {
+     "key": "buenos-aires",
+     "country": "AR",
+     "places": 0
+    },
+    {
+     "key": "abidjan",
+     "country": "CI",
+     "places": 5
+    },
+    {
+     "key": "santiago",
+     "country": "CL",
+     "places": 1
+    },
+    {
+     "key": "bogota",
+     "country": "CO",
+     "places": 1
+    },
+    {
+     "key": "addis-ababa",
+     "country": "ET",
+     "places": 0
+    },
+    {
+     "key": "accra",
+     "country": "GH",
+     "places": 4
+    },
+    {
+     "key": "georgetown",
+     "country": "GY",
+     "places": 1
+    },
+    {
+     "key": "mombasa",
+     "country": "KE",
+     "places": 1
+    },
+    {
+     "key": "nairobi",
+     "country": "KE",
+     "places": 6
+    },
+    {
+     "key": "port-louis",
+     "country": "MU",
+     "places": 2
+    },
+    {
+     "key": "cancun",
+     "country": "MX",
+     "places": 0
+    },
+    {
+     "key": "mexico-city",
+     "country": "MX",
+     "places": 0
+    },
+    {
+     "key": "maputo",
+     "country": "MZ",
+     "places": 5
+    },
+    {
+     "key": "abuja",
+     "country": "NG",
+     "places": 1
+    },
+    {
+     "key": "lagos",
+     "country": "NG",
+     "places": 0
+    },
+    {
+     "key": "panama-city",
+     "country": "PA",
+     "places": 0
+    },
+    {
+     "key": "lima",
+     "country": "PE",
+     "places": 0
+    },
+    {
+     "key": "kigali",
+     "country": "RW",
+     "places": 0
+    },
+    {
+     "key": "paramaribo",
+     "country": "SR",
+     "places": 1
+    },
+    {
+     "key": "dar-es-salaam",
+     "country": "TZ",
+     "places": 8
+    },
+    {
+     "key": "kampala",
+     "country": "UG",
+     "places": 6
+    },
+    {
+     "key": "cape-town",
+     "country": "ZA",
+     "places": 7
+    },
+    {
+     "key": "durban",
+     "country": "ZA",
+     "places": 1
+    },
+    {
+     "key": "gqeberha",
+     "country": "ZA",
+     "places": 0
+    },
+    {
+     "key": "johannesburg",
+     "country": "ZA",
+     "places": 5
+    },
+    {
+     "key": "pretoria",
+     "country": "ZA",
+     "places": 1
+    },
+    {
+     "key": "ar-all",
+     "country": "AR",
+     "places": 5
+    },
+    {
+     "key": "ci-all",
+     "country": "CI",
+     "places": 0
+    },
+    {
+     "key": "cl-all",
+     "country": "CL",
+     "places": 0
+    },
+    {
+     "key": "co-all",
+     "country": "CO",
+     "places": 1
+    },
+    {
+     "key": "et-all",
+     "country": "ET",
+     "places": 1
+    },
+    {
+     "key": "gh-all",
+     "country": "GH",
+     "places": 10
+    },
+    {
+     "key": "gy-all",
+     "country": "GY",
+     "places": 2
+    },
+    {
+     "key": "ke-all",
+     "country": "KE",
+     "places": 2
+    },
+    {
+     "key": "mu-all",
+     "country": "MU",
+     "places": 2
+    },
+    {
+     "key": "mx-all",
+     "country": "MX",
+     "places": 3
+    },
+    {
+     "key": "mz-all",
+     "country": "MZ",
+     "places": 1
+    },
+    {
+     "key": "ng-all",
+     "country": "NG",
+     "places": 3
+    },
+    {
+     "key": "pa-all",
+     "country": "PA",
+     "places": 1
+    },
+    {
+     "key": "pe-all",
+     "country": "PE",
+     "places": 15
+    },
+    {
+     "key": "rw-all",
+     "country": "RW",
+     "places": 0
+    },
+    {
+     "key": "sr-all",
+     "country": "SR",
+     "places": 0
+    },
+    {
+     "key": "tz-all",
+     "country": "TZ",
+     "places": 14
+    },
+    {
+     "key": "ug-all",
+     "country": "UG",
+     "places": 1
+    },
+    {
+     "key": "za-all",
+     "country": "ZA",
+     "places": 32
+    }
+   ]
+  },
+  {
+   "files": [
+    "/mnt/work/europe_france.halal.osm.pbf",
+    "/mnt/work/europe_belgium.halal.osm.pbf",
+    "/mnt/work/europe_netherlands.halal.osm.pbf",
+    "/mnt/work/europe_luxembourg.halal.osm.pbf"
+   ],
+   "tagged": 3441,
+   "without_point": 1,
+   "areas": [
+    {
+     "key": "antwerp",
+     "country": "BE",
+     "places": 28
+    },
+    {
+     "key": "brussels",
+     "country": "BE",
+     "places": 96
+    },
+    {
+     "key": "ghent",
+     "country": "BE",
+     "places": 27
+    },
+    {
+     "key": "liege",
+     "country": "BE",
+     "places": 24
+    },
+    {
+     "key": "bordeaux",
+     "country": "FR",
+     "places": 73
+    },
+    {
+     "key": "lille",
+     "country": "FR",
+     "places": 75
+    },
+    {
+     "key": "lyon",
+     "country": "FR",
+     "places": 186
+    },
+    {
+     "key": "marseille",
+     "country": "FR",
+     "places": 59
+    },
+    {
+     "key": "montpellier",
+     "country": "FR",
+     "places": 40
+    },
+    {
+     "key": "nantes",
+     "country": "FR",
+     "places": 87
+    },
+    {
+     "key": "nice",
+     "country": "FR",
+     "places": 14
+    },
+    {
+     "key": "paris",
+     "country": "FR",
+     "places": 719
+    },
+    {
+     "key": "strasbourg",
+     "country": "FR",
+     "places": 38
+    },
+    {
+     "key": "toulouse",
+     "country": "FR",
+     "places": 71
+    },
+    {
+     "key": "luxembourg",
+     "country": "LU",
+     "places": 2
+    },
+    {
+     "key": "amsterdam",
+     "country": "NL",
+     "places": 66
+    },
+    {
+     "key": "eindhoven",
+     "country": "NL",
+     "places": 6
+    },
+    {
+     "key": "rotterdam",
+     "country": "NL",
+     "places": 24
+    },
+    {
+     "key": "the-hague",
+     "country": "NL",
+     "places": 19
+    },
+    {
+     "key": "utrecht",
+     "country": "NL",
+     "places": 10
+    },
+    {
+     "key": "be-all",
+     "country": "BE",
+     "places": 76
+    },
+    {
+     "key": "fr-all",
+     "country": "FR",
+     "places": 1555
+    },
+    {
+     "key": "lu-all",
+     "country": "LU",
+     "places": 2
+    },
+    {
+     "key": "nl-all",
+     "country": "NL",
+     "places": 144
+    }
+   ]
+  }
+ ]
+}

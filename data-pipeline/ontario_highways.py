@@ -47,9 +47,12 @@ def main():
     out = pathlib.Path(sys.argv[1]) / 'highways'
     out.mkdir(parents=True, exist_ok=True)
     result = {}
+    # Cities and towns in southern Ontario once (a plain box query is cheap), then the roads one at a time.
+    towns_all = [e for e in ask('[out:json][timeout:120];node["place"~"^(city|town)$"](41.6,-83.3,46.6,-74.3);out;')['elements'] if e.get('tags', {}).get('name')]
+    print(len(towns_all), 'cities and towns in the box', flush=True)
     for ref in ('401', 'QEW', '400'):
-        q = f'[out:json][timeout:200];rel["type"="route"]["route"="road"]["network"~"^CA:ON"]["ref"="{ref}"]->.r;way(r.r)->.w;.w out geom;node(around.w:6000)["place"~"^(city|town)$"]->.t;.t out;'
-        j = ask(q)
+        time.sleep(15)
+        j = ask(f'[out:json][timeout:180];rel["type"="route"]["route"="road"]["network"~"^CA:ON"]["ref"="{ref}"];way(r);out geom;')
         ways = [[(round(g['lat'], 5), round(g['lon'], 5)) for g in e.get('geometry', [])] for e in j['elements'] if e['type'] == 'way' and e.get('geometry')]
         # One point a kilometre per way, and a way already covered (the other carriageway, within 300 m) is skipped.
         kept = []
@@ -58,11 +61,14 @@ def main():
             if len(t) >= 2 and kept and all(min(km(p, q2) for line in kept for q2 in line) < 0.3 for p in t[:: max(1, len(t) // 5)]):
                 continue
             kept.append(t)
-        towns = sorted({(e['tags'].get('name'), e['tags'].get('place'), round(e['lat'], 4), round(e['lon'], 4)) for e in j['elements'] if e['type'] == 'node' and e.get('tags', {}).get('name')})
-        result[ref] = {'name': NAMES[ref], 'lines': [[list(p) for p in line] for line in kept],
-                       'towns': [{'name': n, 'kind': k, 'lat': la, 'lng': lo} for n, k, la, lo in towns]}
-        print(ref, len(ways), 'ways ->', len(kept), 'lines,', sum(len(l) for l in kept), 'points,', len(towns), 'towns', flush=True)
-        time.sleep(10)
+        pts = [p for line in kept for p in line]
+        towns = []
+        for e in towns_all:
+            here = (e['lat'], e['lon'])
+            if pts and min(km(here, p) for p in pts) <= 6:
+                towns.append({'name': e['tags']['name'], 'kind': e['tags'].get('place'), 'lat': round(e['lat'], 4), 'lng': round(e['lon'], 4)})
+        result[ref] = {'name': NAMES[ref], 'lines': [[list(p) for p in line] for line in kept], 'towns': sorted(towns, key=lambda t: t['name'])}
+        print(ref, len(ways), 'ways ->', len(kept), 'lines,', len(pts), 'points,', len(towns), 'towns', flush=True)
     (out / 'ontario.json').write_text(json.dumps({'credit': '© OpenStreetMap contributors (ODbL 1.0)', 'read_on': datetime.date.today().isoformat(), 'highways': result}, ensure_ascii=False, separators=(',', ':')))
 
 

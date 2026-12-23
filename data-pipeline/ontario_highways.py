@@ -14,8 +14,8 @@ SERVERS = ['https://overpass.private.coffee/api/interpreter', 'https://overpass.
 NAMES = {'401': 'Highway 401', 'QEW': 'Queen Elizabeth Way (QEW)', '400': 'Highway 400'}
 
 
-def ask(q):
-    for s in SERVERS:
+def ask(q, must=True):
+    for s in SERVERS * 2:
         for attempt in range(2):
             try:
                 req = urllib.request.Request(s, data=urllib.parse.urlencode({'data': q}).encode(), headers={'User-Agent': UA})
@@ -23,8 +23,10 @@ def ask(q):
                     return json.load(r)
             except Exception as e:
                 print('overpass', s, type(e).__name__, getattr(e, 'code', ''), flush=True)
-                time.sleep(20)
-    sys.exit('no Overpass server answered')
+                time.sleep(30)
+    if must:
+        sys.exit('no Overpass server answered')
+    return None
 
 
 def km(a, b):
@@ -52,7 +54,10 @@ def main():
     print(len(towns_all), 'cities and towns in the box', flush=True)
     for ref in ('401', 'QEW', '400'):
         time.sleep(15)
-        j = ask(f'[out:json][timeout:180];rel["type"="route"]["route"="road"]["network"~"^CA:ON"]["ref"="{ref}"];way(r);out geom;')
+        j = ask(f'[out:json][timeout:180];rel["type"="route"]["route"="road"]["network"~"^CA:ON"]["ref"="{ref}"];way(r);out geom;', must=False)
+        if j is None:
+            print(ref, 'not read this time (servers busy); the others are kept', flush=True)
+            continue
         ways = [[(round(g['lat'], 5), round(g['lon'], 5)) for g in e.get('geometry', [])] for e in j['elements'] if e['type'] == 'way' and e.get('geometry')]
         # One point a kilometre per way, and a way already covered (the other carriageway, within 300 m) is skipped.
         kept = []

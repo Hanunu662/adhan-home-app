@@ -11,7 +11,8 @@ const CONFIG = {
 const params = new URLSearchParams(location.search);
 const DB = params.get('db') === 'staging' ? 'staging' : 'production';
 const cfg = CONFIG[DB];
-const sb = window.supabase.createClient(cfg.url, cfg.key, {
+// The private preview (window.OWNER_PREVIEW) has no sign-in and doesn't load supabase-js.
+const sb = window.OWNER_PREVIEW ? null : window.supabase.createClient(cfg.url, cfg.key, {
   auth: { storageKey: `adhanest-owner-${DB}`, persistSession: true, autoRefreshToken: true, detectSessionInUrl: true, flowType: 'pkce' },
 });
 const TZ = 'America/Toronto';
@@ -79,6 +80,7 @@ function meter(label, used, limit, note) {
 function status(kind, text) { return html`<span class="status ${kind}">${text}</span>`; }
 function why(sec) {
   if (!sec) return 'Not available.';
+  if (sec.waiting === 'preview') return 'Live numbers show on the real dashboard after you sign in. This preview only has the parts that come from the repo.';
   if (sec.waiting === 'migration') return 'Switches on once you approve the dashboard\'s database change on the live app.';
   if (sec.waiting === 'facts') return 'Comes from the repo and shows here once the dashboard\'s database change is approved and the facts are sent.';
   if (sec.missing) return 'This database doesn\'t have it.';
@@ -174,6 +176,17 @@ async function load() {
   let facts = {}; let factsState = 'ok';
   if (f.error) factsState = isMissing(f.error) ? 'missing' : 'error';
   else facts = f.data || {};
+  // Billing switch (Stripe test mode) and mosques on a paid plan, where the database has them.
+  const [billing, msubs] = await Promise.all([
+    fetch(`${cfg.url}/functions/v1/billing/status`).then((r) => r.json()).catch(() => null),
+    sb.from('mosque_subscriptions').select('plan_id, status, test_mode'),
+  ]);
+  dash.billing = billing;
+  if (!msubs.error && has(dash.mosques)) {
+    const live = (msubs.data || []).filter((m) => ['trialing', 'active', 'past_due'].includes(m.status));
+    dash.mosques.paying = live.filter((m) => !m.test_mode).length;
+    dash.mosques.paying_test = live.filter((m) => m.test_mode).length;
+  }
   return { dash, facts, mode, factsState };
 }
 const fact = (S, key) => (S.facts[key] && S.facts[key].data) || null;
@@ -249,7 +262,13 @@ function renderPlans(S) {
         <p class="faint">Live billing is off until you approve the launch, so everyone is on Free (with the trial). Test-mode rows come from Stripe test payments only.</p>
         ${rows.length ? table(['Plan', 'Status', 'Kind', 'Through', 'People'], rows, { numeric: [4] }) : ''}
         ${p.catalog && p.catalog.length ? html`<p class="faint">Plans in the database: ${p.catalog.map((c) => `${c.name}${c.active ? '' : ' (not on sale)'}`).join(', ')}.</p>` : ''}` : wait(p)}
-    </div></div>`;
+    </div></div>
+    <div class="card" style="margin-top:12px"><h3>Billing (Stripe test mode)</h3>
+      ${S.dash.billing ? (S.dash.billing.on ? html`<p>${status('warn', 'Test mode is on')} Payments only with Stripe's test cards; nobody can be charged.</p>
+          <button class="btn btn-ghost" type="button" id="billing-setup">Create the test products and prices</button><div id="billing-out" role="status" aria-live="polite"></div>`
+        : html`<p>${status('idle', 'Off')} ${S.dash.billing.why || 'billing is off'}. Turning test mode on needs your Stripe account and its test keys (docs/STRIPE_SETUP.md).</p>`)
+      : html`<p class="faint">The billing function didn't answer.</p>`}
+    </div>`;
 }
 
 function renderMosques(S) {
@@ -259,7 +278,7 @@ function renderMosques(S) {
     <div class="card"><h3>Mosques on Adhanest</h3>
       ${has(m) ? html`<dl class="kv" style="margin-top:10px"><dt>Claimed (have an admin)</dt><dd>${n(m.claimed_mosques)}</dd><dt>Mosque admins</dt><dd>${n(m.mosque_admins)}</dd>
         <dt>Claims, all time</dt><dd>${n(m.claims_total)}</dd><dt>Waiting for a check</dt><dd>${n(m.claims_pending)}</dd><dt>Approved</dt><dd>${n(m.claims_approved)}</dd><dt>Turned down</dt><dd>${n(m.claims_rejected)}</dd>
-        <dt>New claims, 7 days</dt><dd>${n(m.claims_7d)}</dd>${m.follows != null ? html`<dt>People following a mosque</dt><dd>${n(m.follows)}</dd><dt>Mosques followed</dt><dd>${n(m.followed_mosques)}</dd>` : ''}
+        <dt>New claims, 7 days</dt><dd>${n(m.claims_7d)}</dd>${m.paying != null ? html`<dt>On a paid mosque plan</dt><dd>${n(m.paying)}${m.paying_test ? ` (+${n(m.paying_test)} test)` : ''}</dd>` : ''}${m.follows != null ? html`<dt>People following a mosque</dt><dd>${n(m.follows)}</dd><dt>Mosques followed</dt><dd>${n(m.followed_mosques)}</dd>` : ''}
         ${m.announcements_30d != null ? html`<dt>Announcements, 30 days</dt><dd>${n(m.announcements_30d)}</dd>` : ''}</dl>
         ${m.partial ? html`<p class="faint">Followers and announcements switch on with the database change.</p>` : ''}` : wait(m)}
     </div>
@@ -506,6 +525,19 @@ $('btn-google').addEventListener('click', async () => {
 });
 $('signout').addEventListener('click', async () => { await sb.auth.signOut(); STATE = null; $('content').innerHTML = ''; show('signin'); });
 $('refresh').addEventListener('click', refresh);
+document.addEventListener('click', async (e) => {
+  if (e.target.id !== 'billing-setup') return;
+  e.target.disabled = true;
+  const out = $('billing-out');
+  const { data } = await sb.auth.getSession();
+  try {
+    const r = await fetch(`${cfg.url}/functions/v1/billing/setup`, { method: 'POST', headers: { Authorization: `Bearer ${data.session?.access_token}`, apikey: cfg.key, 'Content-Type': 'application/json' }, body: '{}' });
+    const j = await r.json();
+    out.innerHTML = put(html`<div class="notice ${r.ok ? 'info' : 'bad'}">${r.ok ? `Done: ${(j.made || []).length} made, ${(j.kept || []).length} already there.` : j.error || 'Stripe said no.'}</div>`);
+  } catch (err) {
+    out.innerHTML = put(html`<div class="notice bad">${err.message}</div>`);
+  } finally { e.target.disabled = false; }
+});
 $('db-chip').textContent = cfg.label;
 if (DB === 'staging') $('db-chip').classList.add('staging');
 
@@ -528,8 +560,19 @@ document.addEventListener('pointermove', tipAt);
 document.addEventListener('pointerdown', tipAt);
 
 let started = false;
-sb.auth.onAuthStateChange((event, session) => {
+if (window.OWNER_PREVIEW) {
+  // A private preview of the repo sections (market, pricing, business, progress), built by
+  // tools/owner/build_page.py --preview. Never published to the public site.
+  const P = { waiting: 'preview' };
+  STATE = { dash: { generated_at: window.OWNER_PREVIEW.build?.updated_at, opens: P, accounts: P, signups: P, trials: P, plans: P, mosques: P, coverage: P, cron: P, upkeep: P, job_runs: P, size: P, billing: null },
+    facts: window.OWNER_PREVIEW, mode: 'preview', factsState: 'ok' };
+  show('app');
+  $('hero-actions').hidden = true;
+  $('loading').hidden = true;
+  renderAll();
+  $('hero-sub').textContent = 'Preview of the repo sections. Sign in on the dashboard link for live numbers.';
+} else sb.auth.onAuthStateChange((event, session) => {
   if (session && !started) { started = true; show('app'); refresh(); }
   if (!session) { started = false; show('signin'); }
 });
-sb.auth.getSession().then(({ data }) => { if (!data.session) show('signin'); });
+if (!window.OWNER_PREVIEW) sb.auth.getSession().then(({ data }) => { if (!data.session) show('signin'); });

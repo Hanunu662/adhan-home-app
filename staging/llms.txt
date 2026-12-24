@@ -126,6 +126,7 @@ Seerah, Arabic, languages, hadith and books. Start: https://hanunu662.github.io/
 
 ### Your learning
 
+- [Deen study paths](https://hanunu662.github.io/adhan-home-app/staging/study): Aqeedah, Tafsir, Seerah, Hadith and Fiqh, book by book
 - [My learning plan](https://hanunu662.github.io/adhan-home-app/staging/plan): A weekly plan for Quran, Arabic and study, with reminders
 
 ### Books and library

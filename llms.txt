@@ -1,6 +1,6 @@
 # Adhanest
 
-> A free Islamic companion app (web app, installable on a phone): prayer times and the adhan, the Quran with many reciters, word-by-word highlighting, tafsir and memorization, hadith collections, duas and dhikr, Arabic and 14 other languages, the Seerah, an Islamic library, mosques, halal food, events, Hajj and Umrah, and Ask Adhanest. Version 185.
+> A free Islamic companion app (web app, installable on a phone): prayer times and the adhan, the Quran with many reciters, word-by-word highlighting, tafsir and memorization, hadith collections, duas and dhikr, Arabic and 14 other languages, the Seerah, an Islamic library, mosques, halal food, events, Hajj and Umrah, and Ask Adhanest. Version 186.
 
 ## How to look at it
 
@@ -118,12 +118,15 @@ Seerah, Arabic, languages, hadith and books. Start: https://hanunu662.github.io/
 - [Adhkar](https://hanunu662.github.io/adhan-home-app/adhkar): Daily remembrance: morning, evening and after salah
 - [Hadith](https://hanunu662.github.io/adhan-home-app/hadith): From al-Bukhari, Muslim and more
 - [Six Kalimas](https://hanunu662.github.io/adhan-home-app/kalimas): With meanings, to memorize
+- [How to make wudu](https://hanunu662.github.io/adhan-home-app/wudu-guide): The washing before prayer, step by step
+- [How to pray](https://hanunu662.github.io/adhan-home-app/prayer-guide): Step by step for every school, with what to say
 - [What works where](https://hanunu662.github.io/adhan-home-app/what-works): Reminders, the adhan, Fajr alarm, Ayah lock and more on a website, an installed web app and the phone apps
 - [Sunnah and wellbeing](https://hanunu662.github.io/adhan-home-app/wellbeing): Black seed, honey, dates, miswak, with sources
 - [Khutbahs](https://hanunu662.github.io/adhan-home-app/books/khutbahs): Short Friday reminders
 
 ### Your learning
 
+- [Deen study paths](https://hanunu662.github.io/adhan-home-app/study): Aqeedah, Tafsir, Seerah, Hadith and Fiqh, book by book
 - [My learning plan](https://hanunu662.github.io/adhan-home-app/plan): A weekly plan for Quran, Arabic and study, with reminders
 
 ### Books and library
@@ -165,6 +168,13 @@ Calendar, mosques, events, Hajj and Umrah. Start: https://hanunu662.github.io/ad
 ### Hajj, Umrah and travel
 
 - [Umrah guide](https://hanunu662.github.io/adhan-home-app/umrah): Every step, with tawaf and sa’i counters
+- [Umrah, step by step](https://hanunu662.github.io/adhan-home-app/umrah/guide): Animated, from ihram to the last step, for every school
+- [Do it with me](https://hanunu662.github.io/adhan-home-app/umrah/with-me): Big round counter for tawaf and sa’i, works offline
+- [Masjid al-Haram in 3D](https://hanunu662.github.io/adhan-home-app/umrah/view-3d): Turn the mosque and follow the tawaf and sa’i
+- [Rules of ihram](https://hanunu662.github.io/adhan-home-app/umrah/rules): Allowed and not allowed, and what if a rule is broken
+- [Visiting Madinah](https://hanunu662.github.io/adhan-home-app/umrah/madinah): The Prophet’s Mosque, the Rawdah, Quba and Uhud
+- [Around Makkah and Madinah](https://hanunu662.github.io/adhan-home-app/umrah/around): Places, getting around, food, heat and safety
+- [Umrah checklists](https://hanunu662.github.io/adhan-home-app/umrah/checklists): Packing, documents and health, and a summary to print
 - [Hajj guide](https://hanunu662.github.io/adhan-home-app/hajj): Day by day, from Mina to the farewell tawaf
 - [Plan an Umrah trip](https://hanunu662.github.io/adhan-home-app/umrah/trip): Dates, flights, hotels and agencies on one screen
 - [Travel](https://hanunu662.github.io/adhan-home-app/travel): Search flights and explore destinations

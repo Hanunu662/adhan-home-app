@@ -1,6 +1,6 @@
 # Adhanest
 
-> A free Islamic companion app (web app, installable on a phone): prayer times and the adhan, the Quran with many reciters, word-by-word highlighting, tafsir and memorization, hadith collections, duas and dhikr, Arabic and 14 other languages, the Seerah, an Islamic library, mosques, halal food, events, Hajj and Umrah, and Ask Adhanest. Version 186.
+> A free Islamic companion app (web app, installable on a phone): prayer times and the adhan, the Quran with many reciters, word-by-word highlighting, tafsir and memorization, hadith collections, duas and dhikr, Arabic and 14 other languages, the Seerah, an Islamic library, mosques, halal food, events, Hajj and Umrah, and Ask Adhanest. Version 187.
 
 ## How to look at it
 
@@ -120,6 +120,7 @@ Seerah, Arabic, languages, hadith and books. Start: https://hanunu662.github.io/
 - [Six Kalimas](https://hanunu662.github.io/adhan-home-app/kalimas): With meanings, to memorize
 - [How to make wudu](https://hanunu662.github.io/adhan-home-app/wudu-guide): The washing before prayer, step by step
 - [How to pray](https://hanunu662.github.io/adhan-home-app/prayer-guide): Step by step for every school, with what to say
+- [Learn the adhan](https://hanunu662.github.io/adhan-home-app/adhan-learn): Each line with its meaning, a muadhin to listen to, and the order to practise
 - [What works where](https://hanunu662.github.io/adhan-home-app/what-works): Reminders, the adhan, Fajr alarm, Ayah lock and more on a website, an installed web app and the phone apps
 - [Sunnah and wellbeing](https://hanunu662.github.io/adhan-home-app/wellbeing): Black seed, honey, dates, miswak, with sources
 - [Khutbahs](https://hanunu662.github.io/adhan-home-app/books/khutbahs): Short Friday reminders

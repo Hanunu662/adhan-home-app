@@ -1,0 +1,10 @@
+Adhanest
+Copyright (c) 2026 Hannan Khan. All rights reserved.
+
+The Adhanest app, its code, design, drawings, icons, lessons and written content are the property of Hannan Khan.
+No part of it may be copied, modified, republished, sold or used to build another product without written permission.
+
+Third-party material (Quran text and translations, recitations, adhan recordings, fonts and open-source libraries)
+belongs to its own owners and is used under their licences. See the Licences page in the app and /licenses.
+
+Contact: adhanest@gmail.com

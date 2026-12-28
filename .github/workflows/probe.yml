@@ -1,5 +1,5 @@
 name: voice probe
-on: { push: { branches: [a, b, c, d, e, f] } }
+on: { push: { branches: [voice-render], paths: ['exp.*', '.github/workflows/probe.yml'] } }
 permissions: { contents: read }
 jobs:
   probe:

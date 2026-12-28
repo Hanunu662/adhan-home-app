@@ -1,5 +1,5 @@
 name: voice probe
-on: { push: { branches: [voice-render], paths: ['exp.*', '.github/workflows/probe.yml'] } }
+on: { push: { branches: [a, b, c, d, e, f] } }
 permissions: { contents: read }
 jobs:
   probe:
@@ -7,7 +7,7 @@ jobs:
     timeout-minutes: 60
     strategy:
       fail-fast: false
-      matrix: { v: [am_puck, af_heart], s: [base, open, mis, mis2, ahh] }
+      matrix: { v: [am_puck, af_heart], s: [a, b, c, d, e, f] }
     env: { V: '${{ matrix.v }}', S: '${{ matrix.s }}' }
     steps:
       - uses: actions/checkout@v4

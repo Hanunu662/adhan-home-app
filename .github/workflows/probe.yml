@@ -1,0 +1,8 @@
+name: voice probe
+on: { push: { branches: [voice-render], paths: ['.github/workflows/probe.yml'] } }
+permissions: { contents: read }
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - run: nproc; free -g; curl -sI https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/resolve/main/onnx/model.onnx | head -3

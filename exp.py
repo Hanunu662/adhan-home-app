@@ -6,8 +6,8 @@ P=KPipeline(lang_code='a',repo_id='hexgrad/Kokoro-82M')
 M=whisper.load_model(os.environ.get('W','large-v3-turbo'))
 bare=lambda s:re.sub(r'[^\u0621-\u064a ]','',re.sub(r'[\u064b-\u0652\u0670]','',s)).replace('أ','ا').replace('إ','ا').replace('آ','ا').replace('ى','ا').replace('ة','ه').strip()
 out=[]
-for v in ['am_puck','af_heart','am_fenrir']:
-  for var,items in J.items():
+for v in [os.environ['V']]:
+  for var,items in [(k,x) for k,x in J.items() if k.split('-')[0]==os.environ['S']]:
     tot=[];det=[]
     for ar,ipa in items:
       a=np.concatenate([r.audio.numpy() for r in P(f'[x](/{ipa}/).',voice=v,speed=0.9)])

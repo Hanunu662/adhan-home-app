@@ -4,10 +4,14 @@ permissions: { contents: read }
 jobs:
   probe:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix: { v: [am_puck, af_heart], s: [base, open, mis, mis2, ahh] }
+    env: { V: '${{ matrix.v }}', S: '${{ matrix.s }}' }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: '3.11' }
       - run: sudo apt-get install -y -q espeak-ng ffmpeg >/dev/null; pip install -q "torch==2.7.1" --index-url https://download.pytorch.org/whl/cpu; pip install -q "kokoro>=0.9.4" soundfile openai-whisper
-      - run: python exp.py 2>&1 | grep -v Warning
+      - run: python -u exp.py

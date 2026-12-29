@@ -1,7 +1,6 @@
 import json,re,difflib,os,numpy as np,soundfile as sf
 from kokoro import KPipeline
 import whisper
-from scipy.signal import lfilter
 J=json.load(open('exp.json'));v=os.environ['V'];S=os.environ['S']
 P=KPipeline(lang_code='a',repo_id='hexgrad/Kokoro-82M');M=whisper.load_model('large-v3-turbo')
 bare=lambda s:re.sub(r'[^\u0621-\u064a]','',re.sub(r'[\u064b-\u0652\u0670]','',s)).replace('أ','ا').replace('إ','ا').replace('آ','ا').replace('ى','ا').replace('ة','ه')
